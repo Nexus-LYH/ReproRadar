@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-28T11:17:14Z",
+  "total_papers": 24,
+  "verified_weights_count": 6,
+  "commercial_ok_count": 19,
+  "tags": [
+    {
+      "slug": "agent-framework",
+      "label": "Agent 框架与工具调用",
+      "count": 9
+    },
+    {
+      "slug": "reasoning-alignment",
+      "label": "推理与对齐",
+      "count": 8
+    },
+    {
+      "slug": "llm-architecture",
+      "label": "基础模型与架构",
+      "count": 5
+    },
+    {
+      "slug": "long-context",
+      "label": "长上下文",
+      "count": 2
+    },
+    {
+      "slug": "rag-memory",
+      "label": "RAG 与记忆机制",
+      "count": 6
+    },
+    {
+      "slug": "inference-opt",
+      "label": "推理加速与压缩优化",
+      "count": 3
+    },
+    {
+      "slug": "small-local-llm",
+      "label": "端侧与本地小模型",
+      "count": 9
+    },
+    {
+      "slug": "eval-benchmark",
+      "label": "评测与基准测试",
+      "count": 13
+    }
+  ]
+}
