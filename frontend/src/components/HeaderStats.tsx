@@ -19,42 +19,41 @@ function formatShanghai(iso: string): string {
 
 export function HeaderStats({ index }: { index: IndexFile | null }) {
   return (
-    <header className="rounded-3xl border border-white/10 bg-[#0d1b27]/85 p-5 md:p-8">
-      <p className="text-xs tracking-[0.28em] text-teal-200/80 uppercase">PaperRadar</p>
-      <div className="mt-3 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
-        <div>
-          <h1 className="text-3xl font-semibold text-white md:text-4xl">
-            LLM & Agent 可复现论文与开源权重雷达
-          </h1>
-          <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-300">
-            每日聚合 Hugging Face Daily Papers 与 arXiv，拦截 Coming Soon 空壳仓库，只展示通过真开源校验的论文。
-          </p>
-        </div>
+    <header className="border-b border-[#ddd4c6] pb-8">
+      <div className="flex items-center justify-between gap-4">
+        <p className="text-[11px] font-semibold tracking-[0.32em] text-[#9a3412] uppercase">PaperRadar</p>
         <a
           href="./feed.xml"
-          className="inline-flex min-h-10 w-fit items-center gap-2 rounded-full border border-amber-200/30 px-4 py-2 text-sm text-amber-100"
+          className="inline-flex min-h-10 items-center gap-2 rounded-full border border-[#ddd4c6] bg-[#fffdf8] px-4 text-sm text-[#1c1915]"
         >
-          <Rss size={16} />
-          订阅 RSS
+          <Rss size={15} />
+          RSS
         </a>
       </div>
+      <h1 className="serif mt-4 max-w-3xl text-4xl leading-[1.15] text-[#1c1915] md:text-5xl">
+        可复现的 LLM 与 Agent 论文
+      </h1>
+      <p className="mt-4 max-w-2xl text-[15px] leading-7 text-[#5c5348]">
+        每日核对 Hugging Face 与 arXiv。只有代码或权重真正可获取的论文会进入这份雷达。
+      </p>
       {index ? (
-        <div className="mt-6 grid grid-cols-2 gap-3 md:grid-cols-4">
-          <Stat label="最近更新（北京时间）" value={formatShanghai(index.generated_at)} />
-          <Stat label="收录总数" value={String(index.total_papers)} />
-          <Stat label="已放权重" value={String(index.verified_weights_count)} />
-          <Stat label="可商用" value={String(index.commercial_ok_count)} />
-        </div>
+        <dl className="mt-8 grid grid-cols-2 gap-6 md:grid-cols-4">
+          <Stat label="最近更新" value={formatShanghai(index.generated_at)} hint="北京时间" />
+          <Stat label="收录" value={String(index.total_papers)} hint="篇论文" />
+          <Stat label="已放权重" value={String(index.verified_weights_count)} hint="可下载" />
+          <Stat label="可商用" value={String(index.commercial_ok_count)} hint="协议明确" />
+        </dl>
       ) : null}
     </header>
   )
 }
 
-function Stat({ label, value }: { label: string; value: string }) {
+function Stat({ label, value, hint }: { label: string; value: string; hint: string }) {
   return (
-    <div className="rounded-2xl border border-white/10 bg-black/20 px-4 py-3">
-      <p className="text-xs text-slate-400">{label}</p>
-      <p className="mt-1 text-lg font-semibold text-white md:text-2xl">{value}</p>
+    <div>
+      <dt className="text-xs tracking-wide text-[#5c5348]">{label}</dt>
+      <dd className="serif mt-1 text-2xl text-[#1c1915] md:text-3xl">{value}</dd>
+      <p className="mt-1 text-xs text-[#5c5348]">{hint}</p>
     </div>
   )
 }

@@ -99,8 +99,9 @@ export default function App() {
   }, [papers, query, tags, weightsOnly, commercialOnly, timeRange, sortKey])
 
   return (
-    <div className="mx-auto min-h-screen max-w-6xl px-4 py-6 md:px-6 md:py-10">
+    <div className="mx-auto min-h-screen max-w-6xl px-4 py-8 md:px-8 md:py-12">
       <HeaderStats index={index} />
+      <div className="mt-8 grid gap-8 lg:grid-cols-[280px_minmax(0,1fr)]">
       <FilterBar
         index={index}
         query={query}
@@ -117,6 +118,7 @@ export default function App() {
         onCommercialOnly={setCommercialOnly}
         onTimeRange={setTimeRange}
         onSortKey={setSortKey}
+        resultCount={visible.length}
         onReset={() => {
           setQuery('')
           setTags([])
@@ -126,7 +128,7 @@ export default function App() {
           setSortKey('hot')
         }}
       />
-      <main className="mt-6 grid gap-4 md:grid-cols-2">
+      <main>
         {status === 'loading' ? <State text="正在加载雷达数据…" /> : null}
         {status === 'error' ? <State text={error} /> : null}
         {status === 'ready' && visible.length === 0 ? <State text="没有符合条件的论文，可重置筛选后再试。" /> : null}
@@ -134,11 +136,12 @@ export default function App() {
           ? visible.map((paper) => <PaperCard key={paper.id} paper={paper} onOpen={() => setActive(paper)} />)
           : null}
       </main>
+      </div>
       {active ? <PaperDetailModal paper={active} onClose={() => setActive(null)} /> : null}
     </div>
   )
 }
 
 function State({ text }: { text: string }) {
-  return <div className="rounded-2xl border border-dashed border-white/15 p-8 text-center text-slate-300 md:col-span-2">{text}</div>
+  return <div className="border-b border-[#e4d9c8] py-16 text-center text-[#5c5348]">{text}</div>
 }

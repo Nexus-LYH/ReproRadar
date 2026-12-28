@@ -1,19 +1,36 @@
 @import "tailwindcss";
 
 :root {
-  color-scheme: dark;
+  color-scheme: light;
+  --paper: #f4efe6;
+  --ink: #1c1915;
+  --muted: #5c5348;
+  --line: #ddd4c6;
+  --card: #fffdf8;
+  --accent: #9a3412;
+  --accent-soft: #f3e0d4;
+}
+
+* {
+  box-sizing: border-box;
 }
 
 body {
   margin: 0;
   min-height: 100vh;
-  background: #071018;
-  color: #d7e6f2;
-  font-family: "IBM Plex Sans", "Noto Sans SC", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(154, 52, 18, 0.08), transparent 28%),
+    var(--paper);
+  color: var(--ink);
+  font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", sans-serif;
 }
 
 button,
 input,
 select {
   font: inherit;
+}
+
+.serif {
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Songti SC", "Noto Serif SC", serif;
 }
