@@ -7,13 +7,24 @@
   --muted: #5c5348;
   --line: #ddd4c6;
   --card: #fffdf8;
+  --soft: #f3ece1;
   --accent: #9a3412;
   --accent-soft: #f3e0d4;
 }
 
-* {
-  box-sizing: border-box;
+html.dark {
+  color-scheme: dark;
+  --paper: #161310;
+  --ink: #f6f0e6;
+  --muted: #cbbfaf;
+  --line: #3a332c;
+  --card: #211c18;
+  --soft: #2b241e;
+  --accent: #f0a27a;
+  --accent-soft: #3a271f;
 }
+
+* { box-sizing: border-box; }
 
 body {
   margin: 0;
@@ -25,11 +36,7 @@ body {
   font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", sans-serif;
 }
 
-button,
-input,
-select {
-  font: inherit;
-}
+button, input, select { font: inherit; }
 
 .serif {
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Songti SC", "Noto Serif SC", serif;

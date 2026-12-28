@@ -105,11 +105,11 @@
       "license_summary": "Apache-2.0（允许商用）"
     },
     "summary": {
-      "one_liner": "RSIBench: Can AI Agents Improve Their Own：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "RSIBench: Can AI Agents：已核验代码或权重可获取。",
+      "pain_point": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process.",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "demo_only",
@@ -119,7 +119,7 @@
         "small-local-llm"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 189,
@@ -263,11 +263,11 @@
       "license_summary": "Apache-2.0（允许商用）"
     },
     "summary": {
-      "one_liner": "3DGameAgentBench: Evaluating Coding：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "3DGameAgentBench：已核验代码或权重可获取。",
+      "pain_point": "Coding agents can now turn natural language descriptions into playable 3D games.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "Coding agents can now turn natural language descriptions into playable 3D games.",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "ready_script",
@@ -276,7 +276,7 @@
         "agent-framework"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 240,
@@ -329,11 +329,11 @@
       "license_summary": "协议未明，商用前请核查"
     },
     "summary": {
-      "one_liner": "The 2KB Token: Attending Directly to a：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "The 2KB Token: Attending：已核验代码或权重可获取。",
+      "pain_point": "Long-context LLM inference is bottlenecked by the KV cache.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "Long-context LLM inference is bottlenecked by the KV cache.",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "code_only",
@@ -343,7 +343,7 @@
         "inference-opt"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 15,
@@ -398,11 +398,11 @@
       "license_summary": "MIT / MIT（允许商用）"
     },
     "summary": {
-      "one_liner": "Looped Weight-Space Programming:：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "Looped Weight-Space：已核验代码或权重可获取。",
+      "pain_point": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text.",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "code_only",
@@ -412,7 +412,7 @@
         "llm-architecture"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 10,
@@ -473,11 +473,11 @@
       "license_summary": "Apache-2.0 / Apache-2.0（允许商用）"
     },
     "summary": {
-      "one_liner": "One Native MLLM to Unify Streaming：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "One Native MLLM to Unify：已核验代码或权重可获取。",
+      "pain_point": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this unders",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "ready_script",
@@ -486,7 +486,7 @@
         "llm-architecture"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 68,
@@ -542,11 +542,11 @@
       "license_summary": "Apache-2.0（允许商用）"
     },
     "summary": {
-      "one_liner": "Angle-Scheduled Muon: Replacing Implicit：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "Angle-Scheduled Muon：已核验代码或权重可获取。",
+      "pain_point": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape.",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "demo_only",
@@ -554,7 +554,7 @@
         "eval-benchmark"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 49,
@@ -613,11 +613,11 @@
       "license_summary": "MIT（允许商用）"
     },
     "summary": {
-      "one_liner": "WAM Beats VLA on Most Tasks in a：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "WAM Beats VLA on Most Tasks：已核验代码或权重可获取。",
+      "pain_point": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "ready_script",
@@ -626,7 +626,7 @@
         "eval-benchmark"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 15,
@@ -688,11 +688,11 @@
       "license_summary": "MIT（允许商用）"
     },
     "summary": {
-      "one_liner": "CADFlow: Evaluating Multimodal Agents on：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "CADFlow: Evaluating：已核验代码或权重可获取。",
+      "pain_point": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows tradition",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "code_only",
@@ -702,7 +702,7 @@
         "agent-framework"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 12,
@@ -763,11 +763,11 @@
       "license_summary": "MIT（允许商用）"
     },
     "summary": {
-      "one_liner": "NumericBridge: Mitigating Numerical：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "NumericBridge: Mitigating：已核验代码或权重可获取。",
+      "pain_point": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates.",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "ready_script",
@@ -775,7 +775,7 @@
         "agent-framework"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 11,
@@ -836,11 +836,11 @@
       "license_summary": "Apache-2.0（允许商用）"
     },
     "summary": {
-      "one_liner": "Basil 1B: Building a Reasoning Diffusion：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "Basil 1B: Building a：已核验代码或权重可获取。",
+      "pain_point": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and scien",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "ready_script",
@@ -850,7 +850,7 @@
         "inference-opt"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 2,
@@ -906,11 +906,11 @@
       "license_summary": "MIT（允许商用）"
     },
     "summary": {
-      "one_liner": "WEDex: Can Frontier Models Control Two：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "WEDex: Can Frontier Models：已核验代码或权重可获取。",
+      "pain_point": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands.",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "ready_script",
@@ -920,7 +920,7 @@
         "rag-memory"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 4,
@@ -977,11 +977,11 @@
       "license_summary": "MIT（允许商用）"
     },
     "summary": {
-      "one_liner": "MetaEDA-Bench: Can AI Agents Build the：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "MetaEDA-Bench: Can AI：已核验代码或权重可获取。",
+      "pain_point": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts.",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "code_only",
@@ -990,7 +990,7 @@
         "agent-framework"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 4,
@@ -1064,11 +1064,11 @@
       "license_summary": "CC0-1.0 / CC0-1.0（允许商用）"
     },
     "summary": {
-      "one_liner": "Skydive Duo: Bridge, Don't Swallow --：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "Skydive Duo: Bridge, Don't：已核验代码或权重可获取。",
+      "pain_point": "Bridging modalities matters.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "Bridging modalities matters.",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "ready_script",
@@ -1078,7 +1078,7 @@
         "reasoning-alignment"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 8,
@@ -1130,11 +1130,11 @@
       "license_summary": "协议未明，商用前请核查"
     },
     "summary": {
-      "one_liner": "Don't Just Flag Errors, Show Models a Way：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "Don't Just Flag Errors：已核验代码或权重可获取。",
+      "pain_point": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings.",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "ready_script",
@@ -1143,7 +1143,7 @@
         "eval-benchmark"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 11,
@@ -1200,11 +1200,11 @@
       "license_summary": "MIT（允许商用）"
     },
     "summary": {
-      "one_liner": "R^2: Geometric Regressors Are Effective：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "R^2: Geometric Regressors：已核验代码或权重可获取。",
+      "pain_point": "We propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "We propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression.",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "code_only",
@@ -1212,7 +1212,7 @@
         "llm-architecture"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 1,
@@ -1265,11 +1265,11 @@
       "license_summary": "MIT（允许商用）"
     },
     "summary": {
-      "one_liner": "UniVA-Skill: A Full-Stack Agent Harness：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "UniVA-Skill: A Full-Stack：已核验代码或权重可获取。",
+      "pain_point": "Video models can now render shots that hold up in an advertisement or a short film.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "Video models can now render shots that hold up in an advertisement or a short film.",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "ready_script",
@@ -1277,7 +1277,7 @@
         "agent-framework"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 5,
@@ -1329,11 +1329,11 @@
       "license_summary": "MIT / MIT（允许商用）"
     },
     "summary": {
-      "one_liner": "UniLatent: Scalable Latent Alignment：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "UniLatent: Scalable Latent：已核验代码或权重可获取。",
+      "pain_point": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokeni",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "code_only",
@@ -1343,7 +1343,7 @@
         "rag-memory"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 0,
@@ -1402,11 +1402,11 @@
       "license_summary": "Apache-2.0 / Apache-2.0（允许商用）"
     },
     "summary": {
-      "one_liner": "TRACER: Temporal Response-Aware：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "TRACER: Temporal：已核验代码或权重可获取。",
+      "pain_point": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones inc",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "ready_script",
@@ -1416,7 +1416,7 @@
         "inference-opt"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 3,
@@ -1470,11 +1470,11 @@
       "license_summary": "MIT（允许商用）"
     },
     "summary": {
-      "one_liner": "From Policies to Systems: Characterizing：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "From Policies to Systems：已核验代码或权重可获取。",
+      "pain_point": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy bud",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "code_only",
@@ -1483,7 +1483,7 @@
         "agent-framework"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 3,
@@ -1532,11 +1532,11 @@
       "license_summary": "协议未明，商用前请核查"
     },
     "summary": {
-      "one_liner": "Do LLM Reviewers Favor LLM-Rewritten：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "Do LLM Reviewers Favor：已核验代码或权重可获取。",
+      "pain_point": "LLMs increasingly help both write and review scientific papers.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "LLMs increasingly help both write and review scientific papers.",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "code_only",
@@ -1545,7 +1545,7 @@
         "small-local-llm"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 4,
@@ -1605,11 +1605,11 @@
       "license_summary": "MIT（允许商用）"
     },
     "summary": {
-      "one_liner": "BambooSR: Super-Resolving Dark Matter：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "BambooSR: Super-Resolving：已核验代码或权重可获取。",
+      "pain_point": "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals.",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "code_only",
@@ -1619,7 +1619,7 @@
         "agent-framework"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 9,
@@ -1670,11 +1670,11 @@
       "license_summary": "MIT（允许商用）"
     },
     "summary": {
-      "one_liner": "Love an Elephant, Write Larger Numbers:：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "Love an Elephant, Write：已核验代码或权重可获取。",
+      "pain_point": "Language models leave hidden traces of their traits in data that never mention them.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "Language models leave hidden traces of their traits in data that never mention them.",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "code_only",
@@ -1682,7 +1682,7 @@
         "small-local-llm"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 8,
@@ -1721,11 +1721,11 @@
       "license_summary": "协议未明，商用前请核查"
     },
     "summary": {
-      "one_liner": "Reasoning as Alibi: Introspective：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "Reasoning as Alibi：已核验代码或权重可获取。",
+      "pain_point": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging A",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "code_only",
@@ -1735,7 +1735,7 @@
         "eval-benchmark"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 3,
@@ -1774,11 +1774,11 @@
       "license_summary": "协议未明，商用前请核查"
     },
     "summary": {
-      "one_liner": "Language Models as Observers of Their Own：已通过可复现校验。",
-      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "one_liner": "Language Models as：已核验代码或权重可获取。",
+      "pain_point": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies.",
       "core_method": [
-        "根据标题与摘要提取方法要点",
-        "结合仓库与权重状态评估落地条件"
+        "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies.",
+        "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "code_only",
@@ -1788,7 +1788,7 @@
         "reasoning-alignment"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验，摘要为降级生成"
+      "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 3,

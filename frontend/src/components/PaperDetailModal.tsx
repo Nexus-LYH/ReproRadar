@@ -11,31 +11,31 @@ export function PaperDetailModal({ paper, onClose }: { paper: Paper; onClose: ()
   }, [onClose])
 
   return (
-    <div className="fixed inset-0 z-20 flex items-end justify-center bg-[#1c1915]/40 p-4 md:items-center" onClick={onClose}>
+    <div className="fixed inset-0 z-20 flex items-end justify-center bg-[var(--ink)]/40 p-4 md:items-center" onClick={onClose}>
       <div
         role="dialog"
         aria-modal="true"
-        className="max-h-[85vh] w-full max-w-2xl overflow-auto rounded-[28px] border border-[#ddd4c6] bg-[#fffdf8] p-6"
+        className="max-h-[85vh] w-full max-w-2xl overflow-auto rounded-[28px] border border-[var(--line)] bg-[var(--card)] p-6"
         onClick={(event) => event.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-3">
-          <h2 className="serif text-2xl leading-snug text-[#1c1915]">{paper.title}</h2>
-          <button type="button" onClick={onClose} className="min-h-10 shrink-0 whitespace-nowrap rounded-full border border-[#ddd4c6] px-3 text-sm">
+          <h2 className="serif text-2xl leading-snug text-[var(--ink)]">{paper.title}</h2>
+          <button type="button" onClick={onClose} className="min-h-10 shrink-0 whitespace-nowrap rounded-full border border-[var(--line)] px-3 text-sm">
             关闭
           </button>
         </div>
-        <p className="mt-3 text-sm leading-6 text-[#5c5348]">
+        <p className="mt-3 text-sm leading-6 text-[var(--muted)]">
           {paper.authors.length > 8
             ? `${paper.authors.slice(0, 8).join('、')} 等 ${paper.authors.length} 人`
             : paper.authors.join('、') || '作者未列出'}
         </p>
-        <section className="mt-5 space-y-4 text-[15px] leading-7 text-[#3f382f]">
+        <section className="mt-5 space-y-4 text-[15px] leading-7 text-[var(--ink)]">
           <p>
-            <span className="text-[#8a8074]">痛点 </span>
+            <span className="text-[var(--muted)]">痛点 </span>
             {paper.summary.pain_point}
           </p>
           <div>
-            <p className="text-[#8a8074]">核心方法</p>
+            <p className="text-[var(--muted)]">核心方法</p>
             <ul className="mt-1 list-disc pl-5">
               {paper.summary.core_method.map((item) => (
                 <li key={item}>{item}</li>
@@ -43,15 +43,15 @@ export function PaperDetailModal({ paper, onClose }: { paper: Paper; onClose: ()
             </ul>
           </div>
           <p>
-            <span className="text-[#8a8074]">协议 </span>
+            <span className="text-[var(--muted)]">协议 </span>
             {paper.reproducibility.license_summary}
           </p>
           <p>
-            <span className="text-[#8a8074]">推荐理由 </span>
+            <span className="text-[var(--muted)]">推荐理由 </span>
             {paper.summary.score_reason}
           </p>
           <p>
-            <span className="text-[#8a8074]">参数 / 显存 </span>
+            <span className="text-[var(--muted)]">参数 / 显存 </span>
             {paper.summary.param_vram}
           </p>
           <AssetList title="HF 模型" items={paper.huggingface.has_weights ? paper.huggingface.models : []} />
@@ -69,11 +69,11 @@ function AssetList({ title, items }: { title: string; items: string[] }) {
   }
   return (
     <div>
-      <p className="text-[#8a8074]">{title}</p>
+      <p className="text-[var(--muted)]">{title}</p>
       <ul className="mt-1 space-y-1">
         {items.map((item) => (
           <li key={item}>
-            <a href={item} target="_blank" rel="noopener noreferrer" className="break-all text-[#9a3412] underline">
+            <a href={item} target="_blank" rel="noopener noreferrer" className="break-all text-[var(--accent)] underline">
               {item}
             </a>
           </li>

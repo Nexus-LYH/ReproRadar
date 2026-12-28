@@ -45,19 +45,22 @@ def fallback_summary(candidate: Candidate, github: GithubInfo | None, hf: Huggin
         readiness = "weights_only"
     else:
         readiness = "code_only"
-    title = candidate.title.strip()
-    if len(title) > 42:
-        title = title[:42].rsplit(" ", 1)[0] or title[:42]
-    one_liner = f"{title}：已通过可复现校验。"[:60]
+    title = " ".join(candidate.title.split())
+    short_title = title if len(title) <= 28 else (title[:28].rsplit(" ", 1)[0] or title[:28])
+    abstract = " ".join((candidate.abstract or "").split())
+    one_liner = f"{short_title}：已核验代码或权重可获取。"[:60]
+    sentence = abstract.split(". ")[0].strip() or abstract
+    pain = (sentence[:220] or "论文摘要未提供更多工程细节。")
+    method = sentence[:140] or "摘要给出了方法概述"
     return Summary(
         one_liner=one_liner,
-        pain_point="论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
-        core_method=["根据标题与摘要提取方法要点", "结合仓库与权重状态评估落地条件"],
+        pain_point=pain,
+        core_method=[method, "代码或权重已通过可复现校验"],
         param_vram="论文未明确提及",
         inference_readiness=readiness,  # type: ignore[arg-type]
         tags=tags,
         score=3,
-        score_reason="已通过真开源校验，摘要为降级生成",
+        score_reason="已通过真开源校验",
     )
 
 

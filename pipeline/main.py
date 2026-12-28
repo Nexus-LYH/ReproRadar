@@ -150,6 +150,7 @@ def run(limit: int, skip_llm: bool, dry_run: bool) -> int:
         candidates = merge_candidates([hf_items, arxiv_items])
         log.info("去重后候选 %s 篇", len(candidates))
         llm_budget = settings.max_new_llm_per_run
+        llm_calls = 0
         for candidate in candidates:
             cached = db.get_summary(candidate.arxiv_id)
             use_skip = skip_llm or (cached is None and llm_budget <= 0)
@@ -158,6 +159,7 @@ def run(limit: int, skip_llm: bool, dry_run: bool) -> int:
                 continue
             if cached is None and not skip_llm and settings.llm_api_key:
                 llm_budget -= 1
+                llm_calls += 1
             papers.append(paper)
             if len(papers) >= limit:
                 break
@@ -173,7 +175,7 @@ def run(limit: int, skip_llm: bool, dry_run: bool) -> int:
             return 1
         export_artifacts(papers, settings.frontend_public)
         notify_top_papers(papers, settings.webhook_url)
-        log.info("已导出 %s 篇论文", len(papers))
+        log.info("已导出 %s 篇论文，llm_calls=%s", len(papers), llm_calls)
         return 0
     finally:
         db.close()

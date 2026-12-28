@@ -40,6 +40,24 @@ export default function App() {
   const [timeRange, setTimeRange] = useState<TimeRange>(initial.timeRange)
   const [sortKey, setSortKey] = useState<SortKey>(initial.sortKey)
   const [active, setActive] = useState<Paper | null>(null)
+  const [favoritesOnly, setFavoritesOnly] = useState(false)
+  const [favorites, setFavorites] = useState<string[]>(() => {
+    try {
+      return JSON.parse(localStorage.getItem('paperradar-favorites') || '[]') as string[]
+    } catch {
+      return []
+    }
+  })
+  const [dark, setDark] = useState(() => localStorage.getItem('paperradar-theme') === 'dark')
+
+  useEffect(() => {
+    document.documentElement.classList.toggle('dark', dark)
+    localStorage.setItem('paperradar-theme', dark ? 'dark' : 'light')
+  }, [dark])
+
+  useEffect(() => {
+    localStorage.setItem('paperradar-favorites', JSON.stringify(favorites))
+  }, [favorites])
 
   useEffect(() => {
     Promise.all([fetch('./data/papers.json'), fetch('./data/index.json')])
@@ -76,6 +94,7 @@ export default function App() {
       if (tags.length && !tags.some((tag) => paper.summary.tags.includes(tag))) return false
       if (weightsOnly && !paper.huggingface.has_weights) return false
       if (commercialOnly && paper.reproducibility.commercial_use !== 'yes') return false
+      if (favoritesOnly && !favorites.includes(paper.id)) return false
       if (!inTimeRange(paper.published_date, timeRange)) return false
       if (!needle) return true
       const haystack = [
@@ -96,11 +115,11 @@ export default function App() {
       }
       return b.metrics.hot_score - a.metrics.hot_score
     })
-  }, [papers, query, tags, weightsOnly, commercialOnly, timeRange, sortKey])
+  }, [papers, query, tags, weightsOnly, commercialOnly, favoritesOnly, favorites, timeRange, sortKey])
 
   return (
     <div className="mx-auto min-h-screen max-w-6xl px-4 py-8 md:px-8 md:py-12">
-      <HeaderStats index={index} />
+      <HeaderStats index={index} dark={dark} onToggleDark={() => setDark((value) => !value)} />
       <div className="mt-8 grid gap-8 lg:grid-cols-[280px_minmax(0,1fr)]">
       <FilterBar
         index={index}
@@ -108,6 +127,7 @@ export default function App() {
         tags={tags}
         weightsOnly={weightsOnly}
         commercialOnly={commercialOnly}
+        favoritesOnly={favoritesOnly}
         timeRange={timeRange}
         sortKey={sortKey}
         onQuery={setQuery}
@@ -116,6 +136,7 @@ export default function App() {
         }
         onWeightsOnly={setWeightsOnly}
         onCommercialOnly={setCommercialOnly}
+        onFavoritesOnly={setFavoritesOnly}
         onTimeRange={setTimeRange}
         onSortKey={setSortKey}
         resultCount={visible.length}
@@ -124,16 +145,29 @@ export default function App() {
           setTags([])
           setWeightsOnly(false)
           setCommercialOnly(false)
+          setFavoritesOnly(false)
           setTimeRange('all')
           setSortKey('hot')
         }}
       />
       <main>
-        {status === 'loading' ? <State text="正在加载雷达数据…" /> : null}
+        {status === 'loading' ? <Skeleton /> : null}
         {status === 'error' ? <State text={error} /> : null}
         {status === 'ready' && visible.length === 0 ? <State text="没有符合条件的论文，可重置筛选后再试。" /> : null}
         {status === 'ready'
-          ? visible.map((paper) => <PaperCard key={paper.id} paper={paper} onOpen={() => setActive(paper)} />)
+          ? visible.map((paper) => (
+              <PaperCard
+                key={paper.id}
+                paper={paper}
+                saved={favorites.includes(paper.id)}
+                onOpen={() => setActive(paper)}
+                onToggleSave={() =>
+                  setFavorites((current) =>
+                    current.includes(paper.id) ? current.filter((id) => id !== paper.id) : [...current, paper.id],
+                  )
+                }
+              />
+            ))
           : null}
       </main>
       </div>
@@ -143,5 +177,19 @@ export default function App() {
 }
 
 function State({ text }: { text: string }) {
-  return <div className="border-b border-[#e4d9c8] py-16 text-center text-[#5c5348]">{text}</div>
+  return <div className="border-b border-[var(--line)] py-16 text-center text-[var(--muted)]">{text}</div>
+}
+
+function Skeleton() {
+  return (
+    <div className="space-y-4" aria-hidden="true">
+      {[0, 1, 2].map((item) => (
+        <div key={item} className="animate-pulse border-b border-[var(--line)] py-6">
+          <div className="h-3 w-32 rounded bg-[var(--soft)]" />
+          <div className="mt-3 h-7 w-4/5 rounded bg-[var(--soft)]" />
+          <div className="mt-3 h-4 w-full rounded bg-[var(--soft)]" />
+        </div>
+      ))}
+    </div>
+  )
 }
