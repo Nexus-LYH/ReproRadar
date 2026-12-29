@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -39,16 +41,49 @@ jobs:
 
       - name: Commit refreshed artifacts
         run: |
+          set -euo pipefail
           git config user.name "paperradar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/radar.db frontend/public/data/papers.json frontend/public/data/index.json frontend/public/feed.xml
-          git pull --rebase origin main
+
+          artifacts=(
+            data/radar.db
+            frontend/public/data/papers.json
+            frontend/public/data/index.json
+            frontend/public/feed.xml
+          )
+          git add -- "${artifacts[@]}"
+
           if git diff --cached --quiet; then
             echo "No artifact changes"
-          else
-            git commit -m "chore: refresh PaperRadar static data"
-            git push
+            exit 0
           fi
+
+          # Commit before rebasing. export_artifacts() rewrites index.json
+          # generated_at on every run, so git add always leaves a dirty index
+          # and `git pull --rebase` fails with uncommitted/staged changes.
+          git commit -m "chore: refresh PaperRadar static data"
+
+          git fetch origin "${GITHUB_REF_NAME}"
+          if ! git rebase "origin/${GITHUB_REF_NAME}"; then
+            conflicted="$(git diff --name-only --diff-filter=U)"
+            extra="$(printf '%s\n' "$conflicted" | grep -vxF \
+              -e data/radar.db \
+              -e frontend/public/data/papers.json \
+              -e frontend/public/data/index.json \
+              -e frontend/public/feed.xml || true)"
+            if [ -n "${extra}" ]; then
+              echo "Rebase conflicted outside generated artifacts:"
+              printf '%s\n' "$conflicted"
+              git rebase --abort
+              exit 1
+            fi
+            # During rebase, --theirs is the refresh commit being replayed.
+            git checkout --theirs -- "${artifacts[@]}"
+            git add -- "${artifacts[@]}"
+            GIT_EDITOR=true git rebase --continue
+          fi
+
+          git push origin "HEAD:${GITHUB_REF_NAME}"
 
       - uses: actions/setup-node@v4
         with:
