@@ -1,5 +1,163 @@
 [
   {
+    "id": "2612.41291",
+    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "authors": [
+      "Yuanhang Xiao",
+      "Weijia Zhang",
+      "Qiyi Wang",
+      "Dongming Zhang",
+      "Zetao Lian",
+      "Ruiqi Chen",
+      "Yuhang Tian",
+      "Haozhe Wang",
+      "Haotian Ren",
+      "Honglin Lin",
+      "Huanxuan Liao",
+      "Zichen Xu",
+      "Xiatao Sun",
+      "Shuo Lu",
+      "Yunyi Yang",
+      "Juanxi Tian",
+      "Runkun Chen",
+      "Liyang Li",
+      "Jianyong Xia",
+      "Guangyue Peng",
+      "Cheng Yang",
+      "Fanjunduo Wei",
+      "Shijie Guo",
+      "Ellis Xu",
+      "Qiuhe Hong",
+      "Yanjie Liang",
+      "Chenxin Li",
+      "Ming Xu",
+      "Shubo Li",
+      "Zequn Xie",
+      "Haoyang Zhang",
+      "Guanyu Jiang",
+      "Qiliang Liang",
+      "Shuwen Xu",
+      "Haodong Li",
+      "Zhenheng Tang",
+      "Yanjun Zhao",
+      "Hao Wang",
+      "Bo Yue",
+      "Xianpan Zhou",
+      "Dubing Chen",
+      "Zihan Wang",
+      "Weijie Wang",
+      "Pyuyi Chufeng Huang",
+      "Yifan Zhou",
+      "Hongbo Wang",
+      "Tianfu Wang",
+      "Hongshan Lin",
+      "Junwei He",
+      "Jianye Pang",
+      "Junyi Zhu",
+      "Yunhao Zhuang",
+      "Zenghao Guan",
+      "Wei Feng",
+      "Chunji Lv",
+      "Songhan Zuo",
+      "Xinyi Huang",
+      "Yuchen Li",
+      "Xiuyuan Zhu",
+      "Zihao Ji",
+      "Muzhen Cai",
+      "Siyuan Liang",
+      "Yuan Liu",
+      "Hao Wang",
+      "Haoning Xu",
+      "Xuanyi Liu",
+      "Junlong Li",
+      "Wenkui Yang",
+      "Yuzhe Zhang",
+      "Liyang Gao",
+      "Quan He",
+      "Siyuan Qiu",
+      "Juntao Li",
+      "Yupu Wang",
+      "Meng Liu",
+      "Ziyi Guo",
+      "Dehan Li",
+      "Jun Feng",
+      "Xiao Cui",
+      "Chenyue Wang",
+      "Junhao Shi",
+      "Bizhe Bai",
+      "Dongyang Chen",
+      "Jialin Zhang",
+      "Yuzheng Xu",
+      "Yifan Jiang",
+      "Jiehang Zhong",
+      "Diandian Zhang",
+      "Donghao Zhou",
+      "Yanzhe Liang",
+      "Chen Huang",
+      "Yucong Sun",
+      "Haojie Hu",
+      "Youxin Jiang"
+    ],
+    "published_date": "2026-12-27",
+    "fetched_at": "2026-12-29T07:55:23Z",
+    "sources": [
+      "hf_daily"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.41291",
+    "hf_paper_url": "https://huggingface.co/papers/2612.41291",
+    "github": {
+      "url": "https://github.com/suyoumo/3DGameAgentBench",
+      "repo_full_name": "suyoumo/3DGameAgentBench",
+      "stars": 56,
+      "forks": 2,
+      "star_velocity_daily": 14.0,
+      "license_spdx": "Apache-2.0",
+      "has_inference_script": true,
+      "code_files_count": 244,
+      "verified": true,
+      "placeholder": false,
+      "pushed_at": "2026-12-25T09:35:38Z"
+    },
+    "huggingface": {
+      "models": [],
+      "datasets": [],
+      "spaces": [
+        "https://huggingface.co/spaces/VIDraft/AI-Model-Market",
+        "https://huggingface.co/spaces/tardellirs/paper-pulse"
+      ],
+      "has_weights": false,
+      "has_demo": false,
+      "verified": false,
+      "license": null
+    },
+    "reproducibility": {
+      "status": "verified_code",
+      "commercial_use": "yes",
+      "license_summary": "Apache-2.0（允许商用）"
+    },
+    "summary": {
+      "one_liner": "3DGameAgentBench: Evaluating Coding Agen：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "core_method": [
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
+      ],
+      "param_vram": "论文未明确提及",
+      "inference_readiness": "ready_script",
+      "tags": [
+        "eval-benchmark",
+        "agent-framework"
+      ],
+      "score": 3,
+      "score_reason": "已通过真开源校验，摘要为降级生成"
+    },
+    "metrics": {
+      "hf_upvotes": 243,
+      "hot_score": 41.484
+    },
+    "abstract": "Coding agents now build playable 3D games over many turns of dialogue, where users add new requirements and revise or withdraw earlier ones. When a feature disappears, the agent may have followed a request to remove it or broken it while adding something else. Testing only the latest request can miss the loss. Reusing every earlier test can penalize a change the user requested.\n  We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. We track when each requirement takes effect, changes or expires. The rules still in force at each saved build determine what to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist.\n  Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We evaluated 1,525 builds with both earlier and final-turn tests. Of the 53 that passed every final-turn test, 25 failed at least one earlier test. We traced the failures in 18 of these 25 builds back through earlier versions: in 17, the defect persisted from the first checkpoint we tested through delivery. None of these replays confirmed a regression. In a separate study of 19 rule changes, 72 of 76 runs met the new rule when it took effect. All 72 met it at every subsequent check through delivery."
+  },
+  {
     "id": "2612.41450",
     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
     "authors": [
@@ -67,7 +225,7 @@
       "Kelsey R. Allen"
     ],
     "published_date": "2026-12-24",
-    "fetched_at": "2026-12-28T11:17:02Z",
+    "fetched_at": "2026-12-29T07:55:15Z",
     "sources": [
       "hf_daily"
     ],
@@ -76,9 +234,9 @@
     "github": {
       "url": "https://github.com/AgentExams/RSIBench",
       "repo_full_name": "AgentExams/RSIBench",
-      "stars": 68,
+      "stars": 81,
       "forks": 9,
-      "star_velocity_daily": 22.667,
+      "star_velocity_daily": 27.0,
       "license_spdx": "Apache-2.0",
       "has_inference_script": false,
       "code_files_count": 145,
@@ -92,6 +250,7 @@
         "https://huggingface.co/datasets/muse26/rsibench-first-attempt"
       ],
       "spaces": [
+        "https://huggingface.co/spaces/VIDraft/AI-Model-Market",
         "https://huggingface.co/spaces/tardellirs/paper-pulse"
       ],
       "has_weights": false,
@@ -105,11 +264,11 @@
       "license_summary": "Apache-2.0（允许商用）"
     },
     "summary": {
-      "one_liner": "RSIBench: Can AI Agents：已核验代码或权重可获取。",
-      "pain_point": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process.",
+      "one_liner": "RSIBench: Can AI Agents Improve Their Ow：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
       "core_method": [
-        "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process.",
-        "代码或权重已通过可复现校验"
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "demo_only",
@@ -119,170 +278,96 @@
         "small-local-llm"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验"
+      "score_reason": "已通过真开源校验，摘要为降级生成"
     },
     "metrics": {
-      "hf_upvotes": 189,
-      "hot_score": 37.72
+      "hf_upvotes": 194,
+      "hot_score": 36.464
     },
     "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/"
   },
   {
-    "id": "2612.41291",
-    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "id": "2612.41456",
+    "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
     "authors": [
-      "Yuanhang Xiao",
-      "Weijia Zhang",
-      "Qiyi Wang",
-      "Dongming Zhang",
-      "Zetao Lian",
-      "Ruiqi Chen",
-      "Yuhang Tian",
-      "Haozhe Wang",
-      "Haotian Ren",
-      "Honglin Lin",
-      "Huanxuan Liao",
-      "Zichen Xu",
-      "Xiatao Sun",
-      "Shuo Lu",
-      "Yunyi Yang",
-      "Juanxi Tian",
-      "Runkun Chen",
-      "Liyang Li",
-      "Jianyong Xia",
-      "Guangyue Peng",
-      "Cheng Yang",
-      "Fanjunduo Wei",
-      "Shijie Guo",
-      "Ellis Xu",
-      "Qiuhe Hong",
-      "Yanjie Liang",
-      "Chenxin Li",
-      "Ming Xu",
-      "Shubo Li",
-      "Zequn Xie",
-      "Haoyang Zhang",
-      "Guanyu Jiang",
-      "Qiliang Liang",
-      "Shuwen Xu",
-      "Haodong Li",
-      "Zhenheng Tang",
-      "Yanjun Zhao",
-      "Hao Wang",
-      "Xianpan Zhou",
-      "Dubing Chen",
-      "Zihan Wang",
-      "Weijie Wang",
-      "Pyuyi Chufeng Huang",
-      "Yifan Zhou",
-      "Hongbo Wang",
-      "Tianfu Wang",
-      "Hongshan Lin",
-      "Junwei He",
-      "Jianye Pang",
-      "Junyi Zhu",
-      "Yunhao Zhuang",
-      "Zenghao Guan",
-      "Wei Feng",
-      "Chunji Lv",
-      "Songhan Zuo",
-      "Xinyi Huang",
-      "Yuchen Li",
-      "Xiuyuan Zhu",
-      "Zihao Ji",
-      "Muzhen Cai",
-      "Siyuan Liang",
-      "Yuan Liu",
-      "Hao Wang",
-      "Haoning Xu",
-      "Xuanyi Liu",
-      "Junlong Li",
-      "Wenkui Yang",
-      "Yuzhe Zhang",
-      "Liyang Gao",
-      "Quan He",
-      "Siyuan Qiu",
-      "Juntao Li",
-      "Yupu Wang",
-      "Meng Liu",
-      "Ziyi Guo",
-      "Dehan Li",
-      "Jun Feng",
-      "Xiao Cui",
-      "Chenyue Wang",
-      "Junhao Shi",
-      "Bizhe Bai",
-      "Dongyang Chen",
-      "Jialin Zhang",
-      "Yuzheng Xu",
-      "Yifan Jiang",
-      "Jiehang Zhong",
-      "Diandian Zhang",
-      "Donghao Zhou",
-      "Yanzhe Liang",
-      "Chen Huang",
-      "Yucong Sun",
-      "Haojie Hu",
-      "Youxin Jiang"
+      "Yiran Guan",
+      "Cheng Wang",
+      "Yuhan Liu",
+      "Pei Fu",
+      "Zhenbo Luo",
+      "Jian Luan",
+      "Dingkang Liang",
+      "Xiang Bai"
     ],
     "published_date": "2026-12-24",
-    "fetched_at": "2026-12-28T11:17:09Z",
+    "fetched_at": "2026-12-29T07:55:10Z",
     "sources": [
       "hf_daily"
     ],
-    "arxiv_url": "https://arxiv.org/abs/2612.41291",
-    "hf_paper_url": "https://huggingface.co/papers/2612.41291",
+    "arxiv_url": "https://arxiv.org/abs/2612.41456",
+    "hf_paper_url": "https://huggingface.co/papers/2612.41456",
     "github": {
-      "url": "https://github.com/suyoumo/3DGameAgentBench",
-      "repo_full_name": "suyoumo/3DGameAgentBench",
-      "stars": 44,
+      "url": "https://github.com/H-EmbodVis/Uspace",
+      "repo_full_name": "H-EmbodVis/Uspace",
+      "stars": 101,
       "forks": 2,
-      "star_velocity_daily": 11.0,
+      "star_velocity_daily": 8.417,
       "license_spdx": "Apache-2.0",
       "has_inference_script": true,
-      "code_files_count": 244,
+      "code_files_count": 174,
       "verified": true,
       "placeholder": false,
-      "pushed_at": "2026-12-25T09:35:38Z"
+      "pushed_at": "2026-12-25T04:14:04Z"
     },
     "huggingface": {
-      "models": [],
-      "datasets": [],
-      "spaces": [
-        "https://huggingface.co/spaces/VIDraft/AI-Model-Market",
-        "https://huggingface.co/spaces/tardellirs/paper-pulse"
+      "models": [
+        "https://huggingface.co/Catalan258/Uspace-4B",
+        "https://huggingface.co/Catalan258/Uspace-9B"
       ],
-      "has_weights": false,
-      "has_demo": false,
-      "verified": false,
-      "license": null
+      "datasets": [
+        "https://huggingface.co/datasets/wpwakanda/aevov"
+      ],
+      "spaces": [
+        "https://huggingface.co/spaces/hugging-apps/uspace",
+        "https://huggingface.co/spaces/wpwakanda/aevov-site",
+        "https://huggingface.co/spaces/wpwakanda/spatial-delineations",
+        "https://huggingface.co/spaces/wpwakanda/yang-mills-priority",
+        "https://huggingface.co/spaces/wpwakanda/auf-library",
+        "https://huggingface.co/spaces/wpwakanda/universal-brain-model-library",
+        "https://huggingface.co/spaces/wpwakanda/opensi",
+        "https://huggingface.co/spaces/wpwakanda/geometric-reasoning"
+      ],
+      "has_weights": true,
+      "has_demo": true,
+      "verified": true,
+      "license": "Apache-2.0"
     },
     "reproducibility": {
-      "status": "verified_code",
+      "status": "verified_both",
       "commercial_use": "yes",
-      "license_summary": "Apache-2.0（允许商用）"
+      "license_summary": "Apache-2.0 / Apache-2.0（允许商用）"
     },
     "summary": {
-      "one_liner": "3DGameAgentBench：已核验代码或权重可获取。",
-      "pain_point": "Coding agents can now turn natural language descriptions into playable 3D games.",
+      "one_liner": "One Native MLLM to Unify Streaming Spati：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
       "core_method": [
-        "Coding agents can now turn natural language descriptions into playable 3D games.",
-        "代码或权重已通过可复现校验"
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "ready_script",
       "tags": [
-        "eval-benchmark",
-        "agent-framework"
+        "reasoning-alignment",
+        "llm-architecture"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验"
+      "score_reason": "已通过真开源校验，摘要为降级生成"
     },
     "metrics": {
-      "hf_upvotes": 240,
-      "hot_score": 35.204
+      "hf_upvotes": 91,
+      "hot_score": 33.356
     },
-    "abstract": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We evaluated 1,525 builds with both earlier and final-turn tests. Of the 53 that passed every final-turn test, 25 failed at least one earlier test. In a separate study of 19 rule changes, 72 of 76 runs met the new rule when it took effect. All 72 met it at every subsequent check through delivery."
+    "abstract": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconstructor. Since online geometry relies on correspondence across frames while standard ViTs process frames independently, we introduce StreamLink, which adds early temporal modeling to the vision encoder and links each frame to past frames before its tokens enter the LLM. We train Uspace on a mixture of geometric and spatial instruction data, and find that geometric supervision in turn improves spatial reasoning. Uspace-4B matches the streaming reconstruction model CUT3R in Co3Dv2 pose and surpasses it in KITTI video depth, while the same weights reach 74.2 on VSI-Bench, the best among the compared spatial MLLMs. It further attains an answer-timing accuracy of 96.1% on Stream3D-Bench and processes each streamed frame in about 33 ms on a single GPU. These results suggest that 3D reconstruction and spatial reasoning, long handled by separate models, can be served by one simple MLLM."
   },
   {
     "id": "2612.40502",
@@ -291,7 +376,7 @@
       "Lucian Bicsi"
     ],
     "published_date": "2026-12-24",
-    "fetched_at": "2026-12-28T11:17:08Z",
+    "fetched_at": "2026-12-29T07:55:21Z",
     "sources": [
       "hf_daily"
     ],
@@ -300,15 +385,15 @@
     "github": {
       "url": "https://github.com/hashgrid-labs/kvbits",
       "repo_full_name": "hashgrid-labs/kvbits",
-      "stars": 86,
-      "forks": 16,
-      "star_velocity_daily": 21.5,
+      "stars": 115,
+      "forks": 18,
+      "star_velocity_daily": 23.0,
       "license_spdx": null,
       "has_inference_script": false,
       "code_files_count": 21,
       "verified": true,
       "placeholder": false,
-      "pushed_at": "2026-12-27T14:27:45Z"
+      "pushed_at": "2026-12-29T00:48:58Z"
     },
     "huggingface": {
       "models": [
@@ -329,11 +414,11 @@
       "license_summary": "协议未明，商用前请核查"
     },
     "summary": {
-      "one_liner": "The 2KB Token: Attending：已核验代码或权重可获取。",
-      "pain_point": "Long-context LLM inference is bottlenecked by the KV cache.",
+      "one_liner": "The 2KB Token: Attending Directly to a S：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
       "core_method": [
-        "Long-context LLM inference is bottlenecked by the KV cache.",
-        "代码或权重已通过可复现校验"
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "code_only",
@@ -343,11 +428,11 @@
         "inference-opt"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验"
+      "score_reason": "已通过真开源校验，摘要为降级生成"
     },
     "metrics": {
       "hf_upvotes": 15,
-      "hot_score": 34.191
+      "hot_score": 33.169
     },
     "abstract": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights frozen, we train the lightweight linear encoder and decoder offline in a few hours on one GPU by self-distilled KL healing. Across Qwen3-4B and Llama-3.1-8B-Instruct, our 2 KB token retains 98.8-99.3% of exact bf16 on 8-task LongBench, matches bf16 on 32k RULER needle retrieval, and composes with SnapKV to reach 1 KB/token (144x) with zero accuracy drop. On one 24 GB L4, decoding is faster than FlashDecoding bf16 at matched batch sizes (7.9-9.0x faster than reconstructing K/V per layer) and unlocks 21-32x larger batches: up to 64 concurrent 32k sequences (over 2M cached tokens) and 2.0-5.25x higher peak throughput."
   },
@@ -362,7 +447,7 @@
       "Salman Khan"
     ],
     "published_date": "2026-12-24",
-    "fetched_at": "2026-12-28T11:17:09Z",
+    "fetched_at": "2026-12-29T07:55:22Z",
     "sources": [
       "hf_daily"
     ],
@@ -371,9 +456,9 @@
     "github": {
       "url": "https://github.com/mbzuai-oryx/LoopedWSP",
       "repo_full_name": "mbzuai-oryx/LoopedWSP",
-      "stars": 239,
-      "forks": 41,
-      "star_velocity_daily": 6.829,
+      "stars": 251,
+      "forks": 43,
+      "star_velocity_daily": 6.972,
       "license_spdx": "MIT",
       "has_inference_script": false,
       "code_files_count": 24,
@@ -398,11 +483,11 @@
       "license_summary": "MIT / MIT（允许商用）"
     },
     "summary": {
-      "one_liner": "Looped Weight-Space：已核验代码或权重可获取。",
-      "pain_point": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text.",
+      "one_liner": "Looped Weight-Space Programming: LLM-Wri：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
       "core_method": [
-        "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text.",
-        "代码或权重已通过可复现校验"
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "code_only",
@@ -412,87 +497,13 @@
         "llm-architecture"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验"
+      "score_reason": "已通过真开源校验，摘要为降级生成"
     },
     "metrics": {
-      "hf_upvotes": 10,
-      "hot_score": 33.891
+      "hf_upvotes": 11,
+      "hot_score": 32.264
     },
     "abstract": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP."
-  },
-  {
-    "id": "2612.41456",
-    "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-    "authors": [
-      "Yiran Guan",
-      "Cheng Wang",
-      "Yuhan Liu",
-      "Pei Fu",
-      "Zhenbo Luo",
-      "Jian Luan",
-      "Dingkang Liang",
-      "Xiang Bai"
-    ],
-    "published_date": "2026-12-24",
-    "fetched_at": "2026-12-28T11:16:58Z",
-    "sources": [
-      "hf_daily"
-    ],
-    "arxiv_url": "https://arxiv.org/abs/2612.41456",
-    "hf_paper_url": "https://huggingface.co/papers/2612.41456",
-    "github": {
-      "url": "https://github.com/H-EmbodVis/Uspace",
-      "repo_full_name": "H-EmbodVis/Uspace",
-      "stars": 66,
-      "forks": 0,
-      "star_velocity_daily": 6.0,
-      "license_spdx": "Apache-2.0",
-      "has_inference_script": true,
-      "code_files_count": 174,
-      "verified": true,
-      "placeholder": false,
-      "pushed_at": "2026-12-25T04:14:04Z"
-    },
-    "huggingface": {
-      "models": [
-        "https://huggingface.co/Catalan258/Uspace-4B",
-        "https://huggingface.co/Catalan258/Uspace-9B"
-      ],
-      "datasets": [],
-      "spaces": [
-        "https://huggingface.co/spaces/hugging-apps/uspace"
-      ],
-      "has_weights": true,
-      "has_demo": true,
-      "verified": true,
-      "license": "Apache-2.0"
-    },
-    "reproducibility": {
-      "status": "verified_both",
-      "commercial_use": "yes",
-      "license_summary": "Apache-2.0 / Apache-2.0（允许商用）"
-    },
-    "summary": {
-      "one_liner": "One Native MLLM to Unify：已核验代码或权重可获取。",
-      "pain_point": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit.",
-      "core_method": [
-        "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this unders",
-        "代码或权重已通过可复现校验"
-      ],
-      "param_vram": "论文未明确提及",
-      "inference_readiness": "ready_script",
-      "tags": [
-        "reasoning-alignment",
-        "llm-architecture"
-      ],
-      "score": 3,
-      "score_reason": "已通过真开源校验"
-    },
-    "metrics": {
-      "hf_upvotes": 68,
-      "hot_score": 32.963
-    },
-    "abstract": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconstructor. Since online geometry relies on correspondence across frames while standard ViTs process frames independently, we introduce StreamLink, which adds early temporal modeling to the vision encoder and links each frame to past frames before its tokens enter the LLM. We train Uspace on a mixture of geometric and spatial instruction data, and find that geometric supervision in turn improves spatial reasoning. Uspace-4B matches the streaming reconstruction model CUT3R in Co3Dv2 pose and surpasses it in KITTI video depth, while the same weights reach 74.2 on VSI-Bench, the best among the compared spatial MLLMs. It further attains an answer-timing accuracy of 96.1% on Stream3D-Bench and processes each streamed frame in about 33 ms on a single GPU. These results suggest that 3D reconstruction and spatial reasoning, long handled by separate models, can be served by one simple MLLM."
   },
   {
     "id": "2612.34357",
@@ -506,7 +517,7 @@
       "Piotr Koniusz"
     ],
     "published_date": "2026-12-21",
-    "fetched_at": "2026-12-28T11:16:59Z",
+    "fetched_at": "2026-12-29T07:55:11Z",
     "sources": [
       "hf_daily"
     ],
@@ -515,15 +526,15 @@
     "github": {
       "url": "https://github.com/AMAP-ML/ASM",
       "repo_full_name": "AMAP-ML/ASM",
-      "stars": 60,
+      "stars": 63,
       "forks": 0,
-      "star_velocity_daily": 12.0,
+      "star_velocity_daily": 10.5,
       "license_spdx": "Apache-2.0",
       "has_inference_script": false,
-      "code_files_count": 16,
+      "code_files_count": 17,
       "verified": true,
       "placeholder": false,
-      "pushed_at": "2026-12-28T08:43:34Z"
+      "pushed_at": "2026-12-29T06:38:50Z"
     },
     "huggingface": {
       "models": [],
@@ -542,11 +553,11 @@
       "license_summary": "Apache-2.0（允许商用）"
     },
     "summary": {
-      "one_liner": "Angle-Scheduled Muon：已核验代码或权重可获取。",
-      "pain_point": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape.",
+      "one_liner": "Angle-Scheduled Muon: Replacing Implicit：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
       "core_method": [
-        "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape.",
-        "代码或权重已通过可复现校验"
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "demo_only",
@@ -554,161 +565,88 @@
         "eval-benchmark"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验"
+      "score_reason": "已通过真开源校验，摘要为降级生成"
     },
     "metrics": {
-      "hf_upvotes": 49,
-      "hot_score": 28.507
+      "hf_upvotes": 56,
+      "hot_score": 27.158
     },
     "abstract": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the weight norm, decays at a rate dictated by weight growth rather than by the learning-rate schedule. Based on this insight, we propose Angle-Scheduled Muon (ASM), which replaces implicit step decay with an explicit schedule. ASM keeps Muon's orthogonalized update direction and sets each update's length to a prescribed fraction of the current weight norm, so that every weight matrix follows the same angular-step schedule. Crucially, ASM is a drop-in modification of Muon that adds only norm computations, requiring no additional orthogonalization or gradient evaluations. Experiments on language modeling and image classification show that ASM consistently improves over Muon and recent Muon variants with limited overhead."
   },
   {
-    "id": "2612.41454",
-    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "id": "2612.37545",
+    "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
     "authors": [
-      "Ying Wu",
-      "Boxuan Dong",
-      "Heshuai Li",
-      "Xuanchen Liu",
-      "Yuanhao Guo",
-      "Junyi Hu",
-      "Weijia Wu",
-      "Zhenxiong Tan",
-      "Weihao Yu"
+      "Andrea Miele",
+      "Riccardo Tripodi",
+      "Robin Faro",
+      "Kimon Protopapas",
+      "Aurelien Lucchi",
+      "Ilija Bogunovic"
     ],
-    "published_date": "2026-12-24",
-    "fetched_at": "2026-12-28T11:17:14Z",
+    "published_date": "2026-12-22",
+    "fetched_at": "2026-12-29T07:55:06Z",
     "sources": [
       "hf_daily"
     ],
-    "arxiv_url": "https://arxiv.org/abs/2612.41454",
-    "hf_paper_url": "https://huggingface.co/papers/2612.41454",
+    "arxiv_url": "https://arxiv.org/abs/2612.37545",
+    "hf_paper_url": "https://huggingface.co/papers/2612.37545",
     "github": {
-      "url": "https://github.com/iPPLab/WAM-vs-VLA",
-      "repo_full_name": "iPPLab/WAM-vs-VLA",
-      "stars": 21,
-      "forks": 0,
-      "star_velocity_daily": 4.2,
-      "license_spdx": "MIT",
+      "url": "https://github.com/Rhine-AI-Lab/basil",
+      "repo_full_name": "Rhine-AI-Lab/basil",
+      "stars": 54,
+      "forks": 5,
+      "star_velocity_daily": 2.7,
+      "license_spdx": null,
       "has_inference_script": true,
-      "code_files_count": 77,
+      "code_files_count": 106,
       "verified": true,
       "placeholder": false,
-      "pushed_at": "2026-12-25T04:52:34Z"
+      "pushed_at": "2026-12-28T14:42:51Z"
     },
     "huggingface": {
       "models": [
-        "https://huggingface.co/ipplab/WAM-vs-VLA"
+        "https://huggingface.co/Rhine-AI/basil-1b",
+        "https://huggingface.co/Rhine-AI/basil-1b-tsd",
+        "https://huggingface.co/Rhine-AI/basil-1b-checkpoints"
       ],
-      "datasets": [],
+      "datasets": [
+        "https://huggingface.co/datasets/Rhine-AI/basil-1b-data",
+        "https://huggingface.co/datasets/Rhine-AI/basil-1b-post-training-traces"
+      ],
       "spaces": [],
-      "has_weights": false,
+      "has_weights": true,
       "has_demo": false,
-      "verified": false,
-      "license": null
+      "verified": true,
+      "license": "Apache-2.0"
     },
     "reproducibility": {
-      "status": "verified_code",
+      "status": "verified_both",
       "commercial_use": "yes",
-      "license_summary": "MIT（允许商用）"
+      "license_summary": "Apache-2.0（允许商用）"
     },
     "summary": {
-      "one_liner": "WAM Beats VLA on Most Tasks：已核验代码或权重可获取。",
-      "pain_point": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data.",
+      "one_liner": "Basil 1B: Building a Reasoning Diffusion：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
       "core_method": [
-        "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones",
-        "代码或权重已通过可复现校验"
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "ready_script",
       "tags": [
         "small-local-llm",
-        "eval-benchmark"
+        "reasoning-alignment",
+        "inference-opt"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验"
+      "score_reason": "已通过真开源校验，摘要为降级生成"
     },
     "metrics": {
       "hf_upvotes": 15,
-      "hot_score": 26.619
+      "hot_score": 24.045
     },
-    "abstract": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa, with 20 ties, and achieves higher overall success on all three benchmarks. Under perturbations, it wins 29 of 40 tasks on LIBERO-Plus and 32 of 40 on LIBERO-Pro, and its lead in overall success grows from 1.05 percentage points on LIBERO to 6.43 and 9.08, respectively. Across four real-world tasks, W-WAM completes 78% of standard trials versus 72% for Q-VLA, and 40% versus 26.67% with distractors. The gap also widens with more data: on RoboCasa, doubling the demonstrations while halving the epochs raises W-WAM success from 60.25% to 64.92%, while Q-VLA declines from 57.25% to 51.50%. The advantage comes from video supervision: it raises success by 10.65-16.00 points across six benchmark and data-scale settings, and without it W-WAM trails Q-VLA in all six. Letting W-WAM's action expert also attend to future video tokens during both training and inference adds a further 0.50-4.67 points over standard W-WAM. Code repository: https://github.com/iPPLab/WAM-vs-VLA"
-  },
-  {
-    "id": "2612.41332",
-    "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
-    "authors": [
-      "Yuchi Wang",
-      "Xinyu Fang",
-      "Rongyao Fang",
-      "Tiancheng Gu",
-      "Weihao Yu",
-      "Xilin Wei",
-      "Yizhou Wang",
-      "Dayiheng Liu",
-      "Hongsheng Li",
-      "Shuai Bai"
-    ],
-    "published_date": "2026-12-24",
-    "fetched_at": "2026-12-28T11:17:13Z",
-    "sources": [
-      "hf_daily"
-    ],
-    "arxiv_url": "https://arxiv.org/abs/2612.41332",
-    "hf_paper_url": "https://huggingface.co/papers/2612.41332",
-    "github": {
-      "url": "https://github.com/wangyuchi369/CADFlow_Bench",
-      "repo_full_name": "wangyuchi369/CADFlow_Bench",
-      "stars": 14,
-      "forks": 3,
-      "star_velocity_daily": 4.667,
-      "license_spdx": "MIT",
-      "has_inference_script": false,
-      "code_files_count": 29,
-      "verified": true,
-      "placeholder": false,
-      "pushed_at": "2026-12-25T05:36:58Z"
-    },
-    "huggingface": {
-      "models": [],
-      "datasets": [
-        "https://huggingface.co/datasets/YuchiWang/CADFlow_Bench"
-      ],
-      "spaces": [
-        "https://huggingface.co/spaces/jiangjin/Awesome-Multimodal-Agentic-Coding"
-      ],
-      "has_weights": false,
-      "has_demo": false,
-      "verified": true,
-      "license": null
-    },
-    "reproducibility": {
-      "status": "verified_both",
-      "commercial_use": "yes",
-      "license_summary": "MIT（允许商用）"
-    },
-    "summary": {
-      "one_liner": "CADFlow: Evaluating：已核验代码或权重可获取。",
-      "pain_point": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows tradition",
-      "core_method": [
-        "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances",
-        "代码或权重已通过可复现校验"
-      ],
-      "param_vram": "论文未明确提及",
-      "inference_readiness": "code_only",
-      "tags": [
-        "llm-architecture",
-        "eval-benchmark",
-        "agent-framework"
-      ],
-      "score": 3,
-      "score_reason": "已通过真开源校验"
-    },
-    "metrics": {
-      "hf_upvotes": 12,
-      "hot_score": 25.387
-    },
-    "abstract": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignments spanning five domains, from mechanical design and architecture to circuit and PCB design. Each assignment pairs a detailed engineering brief with heterogeneous materials, such as drawings, specifications, and existing native CAD projects, requiring agents to coordinate interdependent operations in native CAD environments to deliver a coherent design. To evaluate these open-ended deliverables, we combine programmatic checks of explicit constraints with independent agent inspection, scoring functional correctness, engineering quality, and visual quality separately. Experiments across twelve frontier (M)LLMs show that even the strongest agent reaches only 71.93 out of 100, and most score below 50. While current models can often construct plausible basic geometry, they struggle to maintain coherence across long-horizon workflows and satisfy professional assembly and manufacturing requirements."
+    "abstract": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with reinforcement learning, train three domain experts and merge them, rescaling each merged update so that the sum does not break the model. On four reasoning benchmarks, Basil matches diffusion models of 1.7B to 8B parameters trained with 55 to 185 times more compute, and outperforms autoregressive models of its size. Self-speculative decoders and a dedicated inference engine let it commit several tokens per forward pass: it generates about 900 tokens per second on one H200 at its best accuracy, and more than 1,400 in FP8. We describe the full recipe: the training mixtures, what each stage cost, and the role of each component."
   },
   {
     "id": "2612.41334",
@@ -729,7 +667,7 @@
       "Benyou Wang"
     ],
     "published_date": "2026-12-24",
-    "fetched_at": "2026-12-28T11:16:56Z",
+    "fetched_at": "2026-12-29T07:55:08Z",
     "sources": [
       "hf_daily"
     ],
@@ -738,15 +676,15 @@
     "github": {
       "url": "https://github.com/FreedomIntelligence/NumericBridge",
       "repo_full_name": "FreedomIntelligence/NumericBridge",
-      "stars": 26,
+      "stars": 27,
       "forks": 3,
-      "star_velocity_daily": 0.333,
+      "star_velocity_daily": 0.342,
       "license_spdx": "MIT",
       "has_inference_script": true,
-      "code_files_count": 150,
+      "code_files_count": 151,
       "verified": true,
       "placeholder": false,
-      "pushed_at": "2026-12-28T06:33:14Z"
+      "pushed_at": "2026-12-29T03:41:27Z"
     },
     "huggingface": {
       "models": [],
@@ -763,11 +701,11 @@
       "license_summary": "MIT（允许商用）"
     },
     "summary": {
-      "one_liner": "NumericBridge: Mitigating：已核验代码或权重可获取。",
-      "pain_point": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates.",
+      "one_liner": "NumericBridge: Mitigating Numerical Disc：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
       "core_method": [
-        "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates.",
-        "代码或权重已通过可复现校验"
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "ready_script",
@@ -775,54 +713,61 @@
         "agent-framework"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验"
+      "score_reason": "已通过真开源校验，摘要为降级生成"
     },
     "metrics": {
-      "hf_upvotes": 11,
-      "hot_score": 23.376
+      "hf_upvotes": 15,
+      "hot_score": 22.601
     },
     "abstract": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can autonomously adapt both environments, run experiments, identify the cause, implement and verify a fix, and draft an upstream pull request. We also establish an open community where developers extend shared cases with new measurements, tests, and fixes that agents can reuse in later investigations. By December 2026, the NumericBridge community had documented 1,109 cases, 677 issues, and 279 validated repairs. Contributors had also submitted 45 pull and merge requests to 21 upstream projects, with three already merged."
   },
   {
-    "id": "2612.37545",
-    "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+    "id": "2612.41890",
+    "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
     "authors": [
-      "Andrea Miele",
-      "Riccardo Tripodi",
-      "Robin Faro",
-      "Kimon Protopapas",
-      "Aurelien Lucchi",
-      "Ilija Bogunovic"
+      "Yangzhuo Li",
+      "Yifu Chen",
+      "Shengpeng Ji",
+      "Shangyue Jia",
+      "Hongchen Pan",
+      "Changhao Pan",
+      "Jingyu Lu",
+      "Tianle Liang",
+      "Haorong Ying",
+      "Wenrui Liu",
+      "Fei Liu",
+      "Sitong Cheng",
+      "Liumeng Xue",
+      "Lin Li",
+      "Qingyang Hong"
     ],
-    "published_date": "2026-12-22",
-    "fetched_at": "2026-12-28T11:16:55Z",
+    "published_date": "2026-12-25",
+    "fetched_at": "2026-12-29T07:55:03Z",
     "sources": [
       "hf_daily"
     ],
-    "arxiv_url": "https://arxiv.org/abs/2612.37545",
-    "hf_paper_url": "https://huggingface.co/papers/2612.37545",
+    "arxiv_url": "https://arxiv.org/abs/2612.41890",
+    "hf_paper_url": "https://huggingface.co/papers/2612.41890",
     "github": {
-      "url": "https://github.com/Rhine-AI-Lab/basil",
-      "repo_full_name": "Rhine-AI-Lab/basil",
-      "stars": 54,
-      "forks": 5,
-      "star_velocity_daily": 2.842,
+      "url": "https://github.com/NARUTO-2024/Chronicle",
+      "repo_full_name": "NARUTO-2024/Chronicle",
+      "stars": 10,
+      "forks": 0,
+      "star_velocity_daily": 1.667,
       "license_spdx": null,
       "has_inference_script": true,
-      "code_files_count": 106,
+      "code_files_count": 2905,
       "verified": true,
       "placeholder": false,
-      "pushed_at": "2026-12-27T08:41:03Z"
+      "pushed_at": "2026-12-29T02:35:18Z"
     },
     "huggingface": {
       "models": [
-        "https://huggingface.co/Rhine-AI/basil-1b",
-        "https://huggingface.co/Rhine-AI/basil-1b-tsd",
-        "https://huggingface.co/Rhine-AI/basil-1b-checkpoints"
+        "https://huggingface.co/li-Chronicle/Chronicle-Gander"
       ],
       "datasets": [
-        "https://huggingface.co/datasets/Rhine-AI/basil-1b-post-training-traces",
-        "https://huggingface.co/datasets/Rhine-AI/basil-1b-data"
+        "https://huggingface.co/datasets/li-Chronicle/WavAgentBench",
+        "https://huggingface.co/datasets/li-Chronicle/Chronicle_stage1.2.3_dataset"
       ],
       "spaces": [],
       "has_weights": true,
@@ -836,27 +781,27 @@
       "license_summary": "Apache-2.0（允许商用）"
     },
     "summary": {
-      "one_liner": "Basil 1B: Building a：已核验代码或权重可获取。",
-      "pain_point": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science.",
+      "one_liner": "Chronicle: A Unified Data,：已核验代码或权重可获取。",
+      "pain_point": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain",
       "core_method": [
-        "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and scien",
+        "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate",
         "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "ready_script",
       "tags": [
-        "small-local-llm",
-        "reasoning-alignment",
-        "inference-opt"
+        "eval-benchmark",
+        "agent-framework",
+        "llm-architecture"
       ],
       "score": 3,
       "score_reason": "已通过真开源校验"
     },
     "metrics": {
-      "hf_upvotes": 2,
-      "hot_score": 22.972
+      "hf_upvotes": 7,
+      "hot_score": 21.835
     },
-    "abstract": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with reinforcement learning, train three domain experts and merge them, rescaling each merged update so that the sum does not break the model. On four reasoning benchmarks, Basil matches diffusion models of 1.7B to 8B parameters trained with 55 to 185 times more compute, and outperforms autoregressive models of its size. Self-speculative decoders and a dedicated inference engine let it commit several tokens per forward pass: it generates about 900 tokens per second on one H200 at its best accuracy, and more than 1,400 in FP8. We describe the full recipe: the training mixtures, what each stage cost, and the role of each component."
+    "abstract": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For data construction, we build a live-execution closed-loop collection pipeline that decouples offline user behavior specifications encoding task constraints, knowledge boundaries, and dependency-gated nodes from an online agentic user simulator equipped with read-only environment perception, asynchronous timing decisions, and first-person appraisal to generate real-time spoken instructions in live sandboxes, while further exploring a node-free simulated back-brain for low-resource training. We also explore a multi-stage post-training pipeline spanning mixed SFT and online RL, combining Predicate Graph process rewards with Sibling Branching counterfactual replay to address sparse terminal credit assignment, node-criticality differentiation, and fatal delegation error attribution across heterogeneous harnesses. Post-trained models substantially outperform their base models and match frontier closed-source realtime voice models on WavAgentBench while preserving foundational spoken and full-duplex capabilities. Finally, we conduct systematic attribution analyses over trajectory synthesis paradigms, role pools, SFT data composition, harness protocols, and RL mechanisms, and open-source the complete framework, benchmark, data, and model weights."
   },
   {
     "id": "2612.40532",
@@ -872,7 +817,7 @@
       "Yue Wang"
     ],
     "published_date": "2026-12-24",
-    "fetched_at": "2026-12-28T11:17:11Z",
+    "fetched_at": "2026-12-29T07:55:23Z",
     "sources": [
       "hf_daily"
     ],
@@ -881,9 +826,9 @@
     "github": {
       "url": "https://github.com/worldEngineDev/WEDex-Harness",
       "repo_full_name": "worldEngineDev/WEDex-Harness",
-      "stars": 14,
+      "stars": 16,
       "forks": 2,
-      "star_velocity_daily": 2.333,
+      "star_velocity_daily": 2.286,
       "license_spdx": "MIT",
       "has_inference_script": true,
       "code_files_count": 77,
@@ -906,11 +851,11 @@
       "license_summary": "MIT（允许商用）"
     },
     "summary": {
-      "one_liner": "WEDex: Can Frontier Models：已核验代码或权重可获取。",
-      "pain_point": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands.",
+      "one_liner": "WEDex: Can Frontier Models Control Two D：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
       "core_method": [
-        "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands.",
-        "代码或权重已通过可复现校验"
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "ready_script",
@@ -920,83 +865,13 @@
         "rag-memory"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验"
+      "score_reason": "已通过真开源校验，摘要为降级生成"
     },
     "metrics": {
       "hf_upvotes": 4,
-      "hot_score": 22.505
+      "hot_score": 21.526
     },
     "abstract": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider's high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does not hold up across repeated trials: the best model solves 22 tasks at least once but only 5 in all ten. Over 40% of full-harness trials complete no rubric step, and those that get further most often stall where a held object has to act on another, such as a key entering a lock. When models declare a task done, Claude Opus 5.5 is wrong in 14 of 33 cases, Gemini 4 Neon and GPT-6.3 Astra in only 3% and 5%. On 19 core tasks, removing depth perception does not lower success; removing calibration as well lowers it by 10.8 percentage points, and removing the library of hand postures lowers it by 6.8 points on average, though not for the best model. Three of the models also ran at lower and higher reasoning settings, in 1,045 more trials: at their highest settings two of them spend most of their trial time waiting for replies and succeed less often. Task cards, trial videos and the data behind each chart are on the project blog (https://worldengine.ai/wedex/), and the harness code is available at https://github.com/worldEngineDev/WEDex-Harness."
-  },
-  {
-    "id": "2612.35130",
-    "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
-    "authors": [
-      "Yi Ren",
-      "Zhihang Yuan",
-      "Chenhao Xue",
-      "Shenglu Hua",
-      "Bingzhe Wu",
-      "Runsheng Wang",
-      "Yuan Xie",
-      "Yibo Lin",
-      "Guangyu Sun"
-    ],
-    "published_date": "2026-12-22",
-    "fetched_at": "2026-12-28T11:17:05Z",
-    "sources": [
-      "hf_daily"
-    ],
-    "arxiv_url": "https://arxiv.org/abs/2612.35130",
-    "hf_paper_url": "https://huggingface.co/papers/2612.35130",
-    "github": {
-      "url": "https://github.com/hahnyuan/MetaEDA-Bench",
-      "repo_full_name": "hahnyuan/MetaEDA-Bench",
-      "stars": 19,
-      "forks": 0,
-      "star_velocity_daily": 3.167,
-      "license_spdx": "MIT",
-      "has_inference_script": false,
-      "code_files_count": 52,
-      "verified": true,
-      "placeholder": false,
-      "pushed_at": "2026-12-23T12:35:16Z"
-    },
-    "huggingface": {
-      "models": [],
-      "datasets": [],
-      "spaces": [],
-      "has_weights": false,
-      "has_demo": false,
-      "verified": false,
-      "license": null
-    },
-    "reproducibility": {
-      "status": "verified_code",
-      "commercial_use": "yes",
-      "license_summary": "MIT（允许商用）"
-    },
-    "summary": {
-      "one_liner": "MetaEDA-Bench: Can AI：已核验代码或权重可获取。",
-      "pain_point": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts.",
-      "core_method": [
-        "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts.",
-        "代码或权重已通过可复现校验"
-      ],
-      "param_vram": "论文未明确提及",
-      "inference_readiness": "code_only",
-      "tags": [
-        "eval-benchmark",
-        "agent-framework"
-      ],
-      "score": 3,
-      "score_reason": "已通过真开源校验"
-    },
-    "metrics": {
-      "hf_upvotes": 4,
-      "hot_score": 21.302
-    },
-    "abstract": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA.\n  We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 standalone tasks and 15 end-to-end tasks. The standalone tasks cover register-transfer level (RTL) design, gate-level netlist construction, placement, clock tree synthesis, detailed routing and repair of design-rule violations. End-to-end tasks span specification to layout. The MetaEDA Score measures delivery and resource use against fixed references.\n  Tools written by GPT-6.3 Astra and DeepSeek-V4.1-Flash-1214 delivered accepted layouts for 15 and seven circuits, respectively. GPT and DeepSeek both delivered RV32IM layouts despite failing to route a fixed implementation of the same specification. Neither used its exported RTL to select gates. On all five circuits with paired commercial results for both agents, commercial tools used less cell area when they started from GPT's gate-level netlist than when they synthesized its RTL.\n  These results show that AI agents can develop circuit-specific EDA tools and jointly optimize circuits and their implementation tools to explore design alternatives beyond conventional design flows. Detailed benchmark results and design files are available at https://metaeda-bench.com/."
   },
   {
     "id": "2612.27098",
@@ -1026,7 +901,7 @@
       "Shuchang Zhou"
     ],
     "published_date": "2026-12-21",
-    "fetched_at": "2026-12-28T11:16:56Z",
+    "fetched_at": "2026-12-29T07:55:07Z",
     "sources": [
       "hf_daily"
     ],
@@ -1035,9 +910,9 @@
     "github": {
       "url": "https://github.com/Skywalker-yqz/SkydiveDuo",
       "repo_full_name": "Skywalker-yqz/SkydiveDuo",
-      "stars": 11,
-      "forks": 0,
-      "star_velocity_daily": 2.2,
+      "stars": 17,
+      "forks": 1,
+      "star_velocity_daily": 2.833,
       "license_spdx": "CC0-1.0",
       "has_inference_script": true,
       "code_files_count": 44,
@@ -1064,11 +939,11 @@
       "license_summary": "CC0-1.0 / CC0-1.0（允许商用）"
     },
     "summary": {
-      "one_liner": "Skydive Duo: Bridge, Don't：已核验代码或权重可获取。",
-      "pain_point": "Bridging modalities matters.",
+      "one_liner": "Skydive Duo: Bridge, Don't Swallow -- Di：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
       "core_method": [
-        "Bridging modalities matters.",
-        "代码或权重已通过可复现校验"
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "ready_script",
@@ -1078,13 +953,162 @@
         "reasoning-alignment"
       ],
       "score": 3,
+      "score_reason": "已通过真开源校验，摘要为降级生成"
+    },
+    "metrics": {
+      "hf_upvotes": 14,
+      "hot_score": 20.269
+    },
+    "abstract": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic prior across separate causal histories, we introduce Skydive Duo, a differentiable latent bridging framework. Skydive Duo couples a frozen LLM with a lightweight speech tower via layer-wise low-rank additive projections, and reuses that single frozen LLM and shared speech tower across four state-isolated lockstep streams trained on natural two-track dialogues with non-destructive silence gating. Across frozen 27B and 313B Mixture-of-Experts (MoE) backbones, it updates under 1% of parameters with zero text-path drift for 4.30x real-time unified speech understanding and synthesis, while full-duplex weight symmetry cuts trainable parameters by 44.7% and delivers 160 ms first-audible responses. Even with listening-stream text emission shut off, where text relays fail, latent bridging answers unseen spoken queries, composes frozen speech experts to surpass the 130B monolith Chimera-130B, and couples frozen Wan2.1 video diffusion with a 100% frozen pi0.5 policy (15.0% lower LIBERO error), showing that foundation models need not swallow every modality when differentiable latent bridging can grow specialist organs around drift-free anchors."
+  },
+  {
+    "id": "2612.35130",
+    "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+    "authors": [
+      "Yi Ren",
+      "Zhihang Yuan",
+      "Chenhao Xue",
+      "Shenglu Hua",
+      "Bingzhe Wu",
+      "Runsheng Wang",
+      "Yuan Xie",
+      "Yibo Lin",
+      "Guangyu Sun"
+    ],
+    "published_date": "2026-12-22",
+    "fetched_at": "2026-12-29T07:55:18Z",
+    "sources": [
+      "hf_daily"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.35130",
+    "hf_paper_url": "https://huggingface.co/papers/2612.35130",
+    "github": {
+      "url": "https://github.com/hahnyuan/MetaEDA-Bench",
+      "repo_full_name": "hahnyuan/MetaEDA-Bench",
+      "stars": 20,
+      "forks": 0,
+      "star_velocity_daily": 2.857,
+      "license_spdx": "MIT",
+      "has_inference_script": false,
+      "code_files_count": 52,
+      "verified": true,
+      "placeholder": false,
+      "pushed_at": "2026-12-23T12:35:16Z"
+    },
+    "huggingface": {
+      "models": [],
+      "datasets": [],
+      "spaces": [],
+      "has_weights": false,
+      "has_demo": false,
+      "verified": false,
+      "license": null
+    },
+    "reproducibility": {
+      "status": "verified_code",
+      "commercial_use": "yes",
+      "license_summary": "MIT（允许商用）"
+    },
+    "summary": {
+      "one_liner": "MetaEDA-Bench: Can AI Agents Build the T：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "core_method": [
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
+      ],
+      "param_vram": "论文未明确提及",
+      "inference_readiness": "code_only",
+      "tags": [
+        "eval-benchmark",
+        "agent-framework"
+      ],
+      "score": 3,
+      "score_reason": "已通过真开源校验，摘要为降级生成"
+    },
+    "metrics": {
+      "hf_upvotes": 4,
+      "hot_score": 20.167
+    },
+    "abstract": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA.\n  We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 standalone tasks and 15 end-to-end tasks. The standalone tasks cover register-transfer level (RTL) design, gate-level netlist construction, placement, clock tree synthesis, detailed routing and repair of design-rule violations. End-to-end tasks span specification to layout. The MetaEDA Score measures delivery and resource use against fixed references.\n  Tools written by GPT-6.3 Astra and DeepSeek-V4.1-Flash-1214 delivered accepted layouts for 15 and seven circuits, respectively. GPT and DeepSeek both delivered RV32IM layouts despite failing to route a fixed implementation of the same specification. Neither used its exported RTL to select gates. On all five circuits with paired commercial results for both agents, commercial tools used less cell area when they started from GPT's gate-level netlist than when they synthesized its RTL.\n  These results show that AI agents can develop circuit-specific EDA tools and jointly optimize circuits and their implementation tools to explore design alternatives beyond conventional design flows. Detailed benchmark results and design files are available at https://metaeda-bench.com/."
+  },
+  {
+    "id": "2612.42483",
+    "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+    "authors": [
+      "Jianxing Liu",
+      "Wan Huang",
+      "Siqi Meng",
+      "Yilin Xiao",
+      "Yu Liu",
+      "Lihong Wang",
+      "Xixi Rao",
+      "Xiangkun Wang",
+      "Chaofan Pan",
+      "Xuemei Cao",
+      "Chuang Zhou",
+      "Junnan Dong",
+      "Shengyuan Chen",
+      "Qinggang Zhang",
+      "Xiao Huang",
+      "Xin Yang",
+      "Lingfei Ren"
+    ],
+    "published_date": "2026-12-26",
+    "fetched_at": "2026-12-29T07:54:59Z",
+    "sources": [
+      "hf_daily"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.42483",
+    "hf_paper_url": "https://huggingface.co/papers/2612.42483",
+    "github": {
+      "url": "https://github.com/hw082/awesome-team-agents",
+      "repo_full_name": "hw082/awesome-team-agents",
+      "stars": 6,
+      "forks": 0,
+      "star_velocity_daily": 0.273,
+      "license_spdx": null,
+      "has_inference_script": true,
+      "code_files_count": 0,
+      "verified": true,
+      "placeholder": false,
+      "pushed_at": "2026-12-29T05:05:18Z"
+    },
+    "huggingface": {
+      "models": [],
+      "datasets": [],
+      "spaces": [],
+      "has_weights": false,
+      "has_demo": false,
+      "verified": false,
+      "license": null
+    },
+    "reproducibility": {
+      "status": "verified_code",
+      "commercial_use": "unknown",
+      "license_summary": "协议未明，商用前请核查"
+    },
+    "summary": {
+      "one_liner": "Team Agents for Multi-User：已核验代码或权重可获取。",
+      "pain_point": "Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority",
+      "core_method": [
+        "Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals,",
+        "代码或权重已通过可复现校验"
+      ],
+      "param_vram": "论文未明确提及",
+      "inference_readiness": "ready_script",
+      "tags": [
+        "eval-benchmark",
+        "agent-framework",
+        "rag-memory"
+      ],
+      "score": 3,
       "score_reason": "已通过真开源校验"
     },
     "metrics": {
-      "hf_upvotes": 8,
-      "hot_score": 19.232
+      "hf_upvotes": 4,
+      "hot_score": 19.093
     },
-    "abstract": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic prior across separate causal histories, we introduce Skydive Duo, a differentiable latent bridging framework. Skydive Duo couples a frozen LLM with a lightweight speech tower via layer-wise low-rank additive projections, and reuses that single frozen LLM and shared speech tower across four state-isolated lockstep streams trained on natural two-track dialogues with non-destructive silence gating. Across frozen 27B and 313B Mixture-of-Experts (MoE) backbones, it updates under 1% of parameters with zero text-path drift for 4.30x real-time unified speech understanding and synthesis, while full-duplex weight symmetry cuts trainable parameters by 44.7% and delivers 160 ms first-audible responses. Even with listening-stream text emission shut off, where text relays fail, latent bridging answers unseen spoken queries, composes frozen speech experts to surpass the 130B monolith Chimera-130B, and couples frozen Wan2.1 video diffusion with a 100% frozen pi0.5 policy (15.0% lower LIBERO error), showing that foundation models need not swallow every modality when differentiable latent bridging can grow specialist organs around drift-free anchors."
+    "abstract": "Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or more software agents to help interdependent human members coordinate information, shared state, and joint action. Yet adding agents does not guarantee better teamwork: without cross-stage governance, they can lose attribution and approval status, leak private context across channels, and shift checking and repair onto humans. Prior surveys examine group interaction, agent communication, multi-principal authority, and privacy separately, rarely tracing cross-stage transitions or evaluation boundaries. This survey makes three contributions. First, we formalize the multi-user setting, team agent, and team-agent task. We distinguish the number of human users from the number of software agents and organize the literature around six themes. Second, we compare mechanisms for information sharing, team memory, requirement processing and task planning, collaborative execution, privacy and permission governance, and result verification and feedback reuse. We distinguish evidence from real teams, single-human studies, simulated multi-user settings, and pure-agent benchmarks, and catalog selected code and data resources. Third, we examine how locally successful mechanisms can fail across stages and outline open problems in decision-state tracking, permission continuity, commitment stability under replanning, and joint human--machine cost evaluation. This synthesis provides a basis for designing, governing, and evaluating team agents. All the related resources, including research papers, open-source data, and projects, are collected for the community in https://github.com/hw082/awesome-team-agents."
   },
   {
     "id": "2612.39241",
@@ -1096,7 +1120,7 @@
       "Gagandeep Singh"
     ],
     "published_date": "2026-12-23",
-    "fetched_at": "2026-12-28T11:17:01Z",
+    "fetched_at": "2026-12-29T07:55:13Z",
     "sources": [
       "hf_daily"
     ],
@@ -1105,9 +1129,9 @@
     "github": {
       "url": "https://github.com/uiuc-focal-lab/steergen",
       "repo_full_name": "uiuc-focal-lab/steergen",
-      "stars": 5,
+      "stars": 6,
       "forks": 0,
-      "star_velocity_daily": 0.714,
+      "star_velocity_daily": 0.75,
       "license_spdx": null,
       "has_inference_script": true,
       "code_files_count": 288,
@@ -1130,11 +1154,11 @@
       "license_summary": "协议未明，商用前请核查"
     },
     "summary": {
-      "one_liner": "Don't Just Flag Errors：已核验代码或权重可获取。",
-      "pain_point": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings.",
+      "one_liner": "Don't Just Flag Errors, Show Models a Wa：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
       "core_method": [
-        "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings.",
-        "代码或权重已通过可复现校验"
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "ready_script",
@@ -1143,13 +1167,144 @@
         "eval-benchmark"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验"
+      "score_reason": "已通过真开源校验，摘要为降级生成"
     },
     "metrics": {
-      "hf_upvotes": 11,
-      "hot_score": 18.543
+      "hf_upvotes": 16,
+      "hot_score": 18.493
     },
     "abstract": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language, write-once temporal data logic (WO-TDL), for expressing rules about the order of actions and relationships between their data values. Our design builds on the observation that important facts, such as an authenticated user identity or an order price, often remain fixed throughout a transaction. We prove that, for every WO-TDL policy, we can decide whether a proposed action preserves the possibility of a policy-compliant completion. We precompute these checks to make online monitoring efficient. When an action is rejected, our algorithms generate actionable feedback, including alternative arguments, short sequences of prerequisite actions, and explanations of when a desired action is impossible. We also extend our approach to adversarial tool responses, deciding whether the agent can guarantee a compliant ending regardless of which tool responses the environment chooses. We implement these techniques in SteerGen and evaluate it on τ^2-bench and MANTRA using frontier GPT models and an open-weight model. SteerGen improves task-completion accuracy over the strongest baseline by up to 18.4 percentage points."
+  },
+  {
+    "id": "2612.40750",
+    "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+    "authors": [
+      "Zihao He",
+      "Songhua Liu"
+    ],
+    "published_date": "2026-12-24",
+    "fetched_at": "2026-12-29T07:55:05Z",
+    "sources": [
+      "hf_daily"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.40750",
+    "hf_paper_url": "https://huggingface.co/papers/2612.40750",
+    "github": {
+      "url": "https://github.com/RedRoman/unilatent",
+      "repo_full_name": "RedRoman/unilatent",
+      "stars": 9,
+      "forks": 0,
+      "star_velocity_daily": 0.45,
+      "license_spdx": "MIT",
+      "has_inference_script": false,
+      "code_files_count": 82,
+      "verified": true,
+      "placeholder": false,
+      "pushed_at": "2026-12-29T01:43:26Z"
+    },
+    "huggingface": {
+      "models": [
+        "https://huggingface.co/RedRoman/UniLatent"
+      ],
+      "datasets": [],
+      "spaces": [],
+      "has_weights": true,
+      "has_demo": false,
+      "verified": true,
+      "license": "MIT"
+    },
+    "reproducibility": {
+      "status": "verified_both",
+      "commercial_use": "yes",
+      "license_summary": "MIT / MIT（允许商用）"
+    },
+    "summary": {
+      "one_liner": "UniLatent: Scalable Latent Alignment Acr：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "core_method": [
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
+      ],
+      "param_vram": "论文未明确提及",
+      "inference_readiness": "code_only",
+      "tags": [
+        "small-local-llm",
+        "reasoning-alignment",
+        "rag-memory"
+      ],
+      "score": 3,
+      "score_reason": "已通过真开源校验，摘要为降级生成"
+    },
+    "metrics": {
+      "hf_upvotes": 3,
+      "hot_score": 17.836
+    },
+    "abstract": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unseen tokenizers onboard to one canonical space U from anchor tuples via analytic phase cores, symmetric grafting, and offline spectral pullback. Folding per-codec LoRA into one frozen backbone cuts backbone storage 3.14times (and nearly halves small standalone copies at compact rank) at zero merged overhead. Two-hop routing matches full-budget pairwise bridges on unseen video and leads editing by +7.59 dB. It speeds video up to 4.12times on NPU (and across all 3D routes on A800) with native compositing."
+  },
+  {
+    "id": "2612.37753",
+    "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+    "authors": [
+      "Minghui Guo",
+      "Linghao Liu",
+      "Meng Luo",
+      "Bobo Li",
+      "Hao Fei"
+    ],
+    "published_date": "2026-12-22",
+    "fetched_at": "2026-12-29T07:55:09Z",
+    "sources": [
+      "hf_daily"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.37753",
+    "hf_paper_url": "https://huggingface.co/papers/2612.37753",
+    "github": {
+      "url": "https://github.com/UniVA-Verse/Univa-Skill",
+      "repo_full_name": "UniVA-Verse/Univa-Skill",
+      "stars": 14,
+      "forks": 0,
+      "star_velocity_daily": 0.103,
+      "license_spdx": "MIT",
+      "has_inference_script": true,
+      "code_files_count": 174,
+      "verified": true,
+      "placeholder": false,
+      "pushed_at": "2026-12-24T10:01:42Z"
+    },
+    "huggingface": {
+      "models": [],
+      "datasets": [],
+      "spaces": [],
+      "has_weights": false,
+      "has_demo": false,
+      "verified": false,
+      "license": null
+    },
+    "reproducibility": {
+      "status": "verified_code",
+      "commercial_use": "yes",
+      "license_summary": "MIT（允许商用）"
+    },
+    "summary": {
+      "one_liner": "UniVA-Skill: A Full-Stack Agent Harness ：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "core_method": [
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
+      ],
+      "param_vram": "论文未明确提及",
+      "inference_readiness": "ready_script",
+      "tags": [
+        "agent-framework"
+      ],
+      "score": 3,
+      "score_reason": "已通过真开源校验，摘要为降级生成"
+    },
+    "metrics": {
+      "hf_upvotes": 8,
+      "hot_score": 17.552
+    },
+    "abstract": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production. The harness packages production knowledge as 99 Skills and seven Pipelines over 33 media tools. One protocol serves coding agents, a resumable service, and a Web timeline editor. Two mechanisms carry a creator's decisions from brief to film. Skill-to-Workflow Planning turns the brief into a storyboard for review, an execution contract with frozen prompts, and checks for the output. Approval-Bound Execution lets a media call run only if it matches the plan version that a person approved. In two paired Seedance 2.5 examples, the planned films meet 16 of 16 brief criteria and direct generations meet 11 of 16. Only the planned films show the pursuit across cuts and the camera entering a noodle bar. The same records also locate a failure. At 12.75 s, the chase film cuts within a camera move that the plan and the request both specify as continuous."
   },
   {
     "id": "2612.37025",
@@ -1164,7 +1319,7 @@
       "Shaoyi Du"
     ],
     "published_date": "2026-12-22",
-    "fetched_at": "2026-12-28T11:17:04Z",
+    "fetched_at": "2026-12-29T07:55:17Z",
     "sources": [
       "hf_daily"
     ],
@@ -1175,7 +1330,7 @@
       "repo_full_name": "DengH293/R2",
       "stars": 13,
       "forks": 0,
-      "star_velocity_daily": 2.167,
+      "star_velocity_daily": 1.857,
       "license_spdx": "MIT",
       "has_inference_script": false,
       "code_files_count": 61,
@@ -1200,11 +1355,11 @@
       "license_summary": "MIT（允许商用）"
     },
     "summary": {
-      "one_liner": "R^2: Geometric Regressors：已核验代码或权重可获取。",
-      "pain_point": "We propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression.",
+      "one_liner": "R^2: Geometric Regressors Are Effective ：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
       "core_method": [
-        "We propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression.",
-        "代码或权重已通过可复现校验"
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "code_only",
@@ -1212,144 +1367,161 @@
         "llm-architecture"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验"
+      "score_reason": "已通过真开源校验，摘要为降级生成"
     },
     "metrics": {
       "hf_upvotes": 1,
-      "hot_score": 18.438
+      "hot_score": 17.278
     },
     "abstract": "We propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression. Instead of learning explicit correspondences or descriptors, R^2 predicts a shared, pair-conditioned canonical space for both partial observations. Using a compact set of geometric anchors, R^2 assigns canonical coordinates to sampled points from both views, including points outside the overlapping regions. Correspondences are then derived naturally from the predicted canonical geometry through mutual nearest-neighbor matching, and the rigid transformation is recovered in the original Euclidean space using a closed-form SVD-based Kabsch solver. To improve canonicalization under partial overlap, we introduce a cross-view geometric coupling loss that complements the coordinate regression loss with relational supervision. The resulting framework requires only pairwise pose supervision to construct canonical targets and does not rely on annotated point-wise correspondence labels. Experiments on 3DMatch and 3DLoMatch demonstrate that R^2 achieves competitive registration accuracy with a simple RANSAC-free inference pipeline and favorable speed--accuracy trade-offs."
   },
   {
-    "id": "2612.37753",
-    "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+    "id": "2612.27445",
+    "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
     "authors": [
-      "Minghui Guo",
-      "Linghao Liu",
-      "Meng Luo",
-      "Bobo Li",
-      "Hao Fei"
+      "Dwip Dalal",
+      "Chahit Jain",
+      "Aditya Potnis",
+      "Paul Pamichev",
+      "Yanlin Chen",
+      "Svetlana Lazebnik",
+      "Unnat Jain"
     ],
     "published_date": "2026-12-22",
-    "fetched_at": "2026-12-28T11:16:57Z",
+    "fetched_at": "2026-12-29T07:55:00Z",
     "sources": [
       "hf_daily"
     ],
-    "arxiv_url": "https://arxiv.org/abs/2612.37753",
-    "hf_paper_url": "https://huggingface.co/papers/2612.37753",
+    "arxiv_url": "https://arxiv.org/abs/2612.27445",
+    "hf_paper_url": "https://huggingface.co/papers/2612.27445",
     "github": {
-      "url": "https://github.com/UniVA-Verse/Univa-Skill",
-      "repo_full_name": "UniVA-Verse/Univa-Skill",
-      "stars": 10,
-      "forks": 0,
-      "star_velocity_daily": 0.074,
+      "url": "https://github.com/dwipddalal/ContrastFlow",
+      "repo_full_name": "dwipddalal/ContrastFlow",
+      "stars": 12,
+      "forks": 3,
+      "star_velocity_daily": 0.324,
       "license_spdx": "MIT",
-      "has_inference_script": true,
-      "code_files_count": 174,
+      "has_inference_script": false,
+      "code_files_count": 27,
       "verified": true,
       "placeholder": false,
-      "pushed_at": "2026-12-24T10:01:42Z"
+      "pushed_at": "2026-12-29T03:54:39Z"
     },
     "huggingface": {
-      "models": [],
+      "models": [
+        "https://huggingface.co/Dwipz/ContrastFlow"
+      ],
       "datasets": [],
       "spaces": [],
       "has_weights": false,
       "has_demo": false,
       "verified": false,
-      "license": null
+      "license": "MIT"
     },
     "reproducibility": {
       "status": "verified_code",
       "commercial_use": "yes",
-      "license_summary": "MIT（允许商用）"
+      "license_summary": "MIT / MIT（允许商用）"
     },
     "summary": {
-      "one_liner": "UniVA-Skill: A Full-Stack：已核验代码或权重可获取。",
-      "pain_point": "Video models can now render shots that hold up in an advertisement or a short film.",
+      "one_liner": "Improving Generalist：已核验代码或权重可获取。",
+      "pain_point": "Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs",
       "core_method": [
-        "Video models can now render shots that hold up in an advertisement or a short film.",
+        "Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current o",
         "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
-      "inference_readiness": "ready_script",
+      "inference_readiness": "code_only",
       "tags": [
-        "agent-framework"
+        "reasoning-alignment",
+        "llm-architecture",
+        "eval-benchmark"
       ],
       "score": 3,
       "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 5,
-      "hot_score": 17.051
+      "hot_score": 17.02
     },
-    "abstract": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production. The harness packages production knowledge as 99 Skills and seven Pipelines over 33 media tools. One protocol serves coding agents, a resumable service, and a Web timeline editor. Two mechanisms carry a creator's decisions from brief to film. Skill-to-Workflow Planning turns the brief into a storyboard for review, an execution contract with frozen prompts, and checks for the output. Approval-Bound Execution lets a media call run only if it matches the plan version that a person approved. In two paired Seedance 2.5 examples, the planned films meet 16 of 16 brief criteria and direct generations meet 11 of 16. Only the planned films show the pursuit across cuts and the camera entering a noodle bar. The same records also locate a failure. At 12.75 s, the chase film cuts within a camera move that the plan and the request both specify as continuous."
+    "abstract": "Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already localizes the action-relevant visual regions in its text-to-vision attention, yet the generated actions remain under-conditioned on those regions. To ground the actions in these regions, we propose ContrastFlow, a test-time method that needs no additional training and no auxiliary models. ContrastFlow masks the attended visual tokens to obtain a negative reference from the policy itself, and amplifies the contrast between the velocity predictions with and without those tokens during flow integration. We show that ContrastFlow substantially improves the vision-language-action model π_{0.5} and the world action model Cosmos3 on the out-of-distribution tests of LIBERO-PRO and the 120 tasks of RoboLab in simulation. In real-world evaluations across four fine-grained manipulation tasks, our method improves the performance of five models (π_{0.5}, MolmoAct2, Anchor-Align, Cosmos3-Edge, and Qwen-GR00T) spanning three architectures while incurring minimal inference overhead. We further show, through a detailed analysis, that ContrastFlow shifts action plans toward the target and reduces their variance by about half. Project Page: contrastflow.github.io"
   },
   {
-    "id": "2612.40750",
-    "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+    "id": "2612.44071",
+    "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
     "authors": [
-      "Zihao He",
-      "Songhua Liu"
+      "Zhuoyu Wu",
+      "Wenhui Ou",
+      "Yixing Zhang",
+      "Dongjun Wu",
+      "Xuhong Qiu",
+      "Jiachi Zhang",
+      "Pei-Sze Tan",
+      "Mingze Sun",
+      "Yu Sen To",
+      "Wenqi Fang",
+      "Dong Liu",
+      "Chuan Qin",
+      "Heshan Li"
     ],
-    "published_date": "2026-12-24",
-    "fetched_at": "2026-12-28T11:16:54Z",
+    "published_date": "2026-12-28",
+    "fetched_at": "2026-12-29T07:54:58Z",
     "sources": [
       "hf_daily"
     ],
-    "arxiv_url": "https://arxiv.org/abs/2612.40750",
-    "hf_paper_url": "https://huggingface.co/papers/2612.40750",
+    "arxiv_url": "https://arxiv.org/abs/2612.44071",
+    "hf_paper_url": "https://huggingface.co/papers/2612.44071",
     "github": {
-      "url": "https://github.com/RedRoman/unilatent",
-      "repo_full_name": "RedRoman/unilatent",
-      "stars": 6,
+      "url": "https://github.com/ReaganWu/TouchOrPose",
+      "repo_full_name": "ReaganWu/TouchOrPose",
+      "stars": 1,
       "forks": 0,
-      "star_velocity_daily": 0.316,
+      "star_velocity_daily": 1.0,
       "license_spdx": "MIT",
-      "has_inference_script": false,
-      "code_files_count": 96,
+      "has_inference_script": true,
+      "code_files_count": 12,
       "verified": true,
       "placeholder": false,
-      "pushed_at": "2026-12-25T09:46:21Z"
+      "pushed_at": "2026-12-29T06:55:48Z"
     },
     "huggingface": {
-      "models": [
-        "https://huggingface.co/RedRoman/UniLatent"
-      ],
+      "models": [],
       "datasets": [],
-      "spaces": [],
-      "has_weights": true,
-      "has_demo": false,
+      "spaces": [
+        "https://huggingface.co/spaces/ReaganWZY/TouchOrPose-demo"
+      ],
+      "has_weights": false,
+      "has_demo": true,
       "verified": true,
-      "license": "MIT"
+      "license": null
     },
     "reproducibility": {
       "status": "verified_both",
       "commercial_use": "yes",
-      "license_summary": "MIT / MIT（允许商用）"
+      "license_summary": "MIT（允许商用）"
     },
     "summary": {
-      "one_liner": "UniLatent: Scalable Latent：已核验代码或权重可获取。",
-      "pain_point": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos.",
+      "one_liner": "TouchOrPose: Auditing：已核验代码或权重可获取。",
+      "pain_point": "Robots increasingly learn from human video, which shows how hands move but not how hard they press",
       "core_method": [
-        "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokeni",
+        "Robots increasingly learn from human video, which shows how hands move but not how hard they press",
         "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
-      "inference_readiness": "code_only",
+      "inference_readiness": "ready_script",
       "tags": [
-        "small-local-llm",
-        "reasoning-alignment",
-        "rag-memory"
+        "rag-memory",
+        "eval-benchmark",
+        "agent-framework"
       ],
       "score": 3,
       "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 0,
-      "hot_score": 15.37
+      "hot_score": 15.64
     },
-    "abstract": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unseen tokenizers onboard to one canonical space U from anchor tuples via analytic phase cores, symmetric grafting, and offline spectral pullback. Folding per-codec LoRA into one frozen backbone cuts backbone storage 3.14times (and nearly halves small standalone copies at compact rank) at zero merged overhead. Two-hop routing matches full-budget pairwise bridges on unseen video and leads editing by +7.59 dB. It speeds video up to 4.12times on NPU (and across all 3D routes on A800) with native compositing."
+    "abstract": "Robots increasingly learn from human video, which shows how hands move but not how hard they press. Vision-to-touch models promise to supply this missing signal by predicting pressure from egocentric video. Yet it is unclear whether what they predict is touch at all. Pressure is correlated with hand pose, since a closed hand usually presses, so a model can score well by reading pose alone. Current metrics cannot tell the difference: on EgoTouch, one constant map per hand earns 66% of the best model's overlap score. We present TouchOrPose, a diagnostic benchmark that tests whether predicted touch goes beyond hand pose. It consists of (1) 99,374 pairs of moments in which a hand has nearly the same estimated pose but presses differently, and asks which one presses harder; (2) two references, a pose-only model and each model retrained without images, to measure what the images add; and (3) a motion-capture check that exposes gains that are only pose missed by the video-based estimator. The benchmark revises what two recent models appear to do. HOPE and TouchAnything rank 70% and 75% of pairs correctly, against 55% for pose alone, and both lose accuracy without images. But where motion capture exists, averaging the pressure of the most similar recorded poses, without images, beats HOPE and is on par with TouchAnything. When captured poses match, images still help both models, but only TouchAnything clearly beats this search. We argue that a vision-to-touch model should be credited only for what it predicts better than hand pose alone. We release our toolkit so that this can be checked before predicted touch is used to train robots. Page: https://reaganwu.github.io/TouchOrPose Code: https://github.com/ReaganWu/TouchOrPose Demo: https://huggingface.co/spaces/ReaganWZY/TouchOrPose-demo"
   },
   {
     "id": "2612.35525",
@@ -1366,7 +1538,7 @@
       "Yao Yao"
     ],
     "published_date": "2026-12-21",
-    "fetched_at": "2026-12-28T11:17:00Z",
+    "fetched_at": "2026-12-29T07:55:12Z",
     "sources": [
       "hf_daily"
     ],
@@ -1402,11 +1574,11 @@
       "license_summary": "Apache-2.0 / Apache-2.0（允许商用）"
     },
     "summary": {
-      "one_liner": "TRACER: Temporal：已核验代码或权重可获取。",
-      "pain_point": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks.",
+      "one_liner": "TRACER: Temporal Response-Aware Calibrat：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
       "core_method": [
-        "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones inc",
-        "代码或权重已通过可复现校验"
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "ready_script",
@@ -1416,13 +1588,147 @@
         "inference-opt"
       ],
       "score": 3,
+      "score_reason": "已通过真开源校验，摘要为降级生成"
+    },
+    "metrics": {
+      "hf_upvotes": 4,
+      "hot_score": 14.587
+    },
+    "abstract": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video diffusion models, directly applying it to causal world models causes severe visual degradation over long-horizon rollouts. We trace this temporal drift to causal context propagation: key/value (K/V) projections commit each video chunk into the KV cache once, which is then repeatedly queried by subsequent chunks across multiple denoising steps while continuous latent rollouts progressively compound errors forward. Relying on local, chunk-independent reconstruction objectives, standard quantizers and uniform low-rank compensation overlook this cross-chunk propagation structure, reconstructing all channels equally. To address this, we propose TRACER (Temporal Response-Aware Calibration for Error Reduction), a post-quantization K/V calibration method guided by causal attention sensitivity. Specifically, TRACER quantifies how strongly future chunks' attention outputs respond to perturbations in each cached channel, leveraging this sensitivity to allocate a finite low-rank budget toward the most impactful error directions. Guided by causal attention sensitivity, the low-rank correction branch is calibrated in closed form against full-precision targets on self-generated quantized trajectories via two-pass recollection. Experiments across four world models and four quantizers show that TRACER consistently improves visual quality and visual plausibility. Under W4A8, TRACER reduces end-to-end latency by up to 30.7% and peak memory by 59.0% over BF16."
+  },
+  {
+    "id": "2612.40707",
+    "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+    "authors": [
+      "Yixuan Tang",
+      "Yi Yang"
+    ],
+    "published_date": "2026-12-24",
+    "fetched_at": "2026-12-29T07:55:04Z",
+    "sources": [
+      "hf_daily"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.40707",
+    "hf_paper_url": "https://huggingface.co/papers/2612.40707",
+    "github": {
+      "url": "https://github.com/yixuantt/BenchSage",
+      "repo_full_name": "yixuantt/BenchSage",
+      "stars": 2,
+      "forks": 0,
+      "star_velocity_daily": 0.4,
+      "license_spdx": "Apache-2.0",
+      "has_inference_script": true,
+      "code_files_count": 159,
+      "verified": true,
+      "placeholder": false,
+      "pushed_at": "2026-12-25T06:02:54Z"
+    },
+    "huggingface": {
+      "models": [],
+      "datasets": [],
+      "spaces": [],
+      "has_weights": false,
+      "has_demo": false,
+      "verified": false,
+      "license": null
+    },
+    "reproducibility": {
+      "status": "verified_code",
+      "commercial_use": "yes",
+      "license_summary": "Apache-2.0（允许商用）"
+    },
+    "summary": {
+      "one_liner": "BenchSage: Building：已核验代码或权重可获取。",
+      "pain_point": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand",
+      "core_method": [
+        "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand",
+        "代码或权重已通过可复现校验"
+      ],
+      "param_vram": "论文未明确提及",
+      "inference_readiness": "ready_script",
+      "tags": [
+        "eval-benchmark",
+        "inference-opt",
+        "agent-framework"
+      ],
+      "score": 3,
       "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 3,
-      "hot_score": 15.024
+      "hot_score": 14.486
     },
-    "abstract": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video diffusion models, directly applying it to causal world models causes severe visual degradation over long-horizon rollouts. We trace this temporal drift to causal context propagation: key/value (K/V) projections commit each video chunk into the KV cache once, which is then repeatedly queried by subsequent chunks across multiple denoising steps while continuous latent rollouts progressively compound errors forward. Relying on local, chunk-independent reconstruction objectives, standard quantizers and uniform low-rank compensation overlook this cross-chunk propagation structure, reconstructing all channels equally. To address this, we propose TRACER (Temporal Response-Aware Calibration for Error Reduction), a post-quantization K/V calibration method guided by causal attention sensitivity. Specifically, TRACER quantifies how strongly future chunks' attention outputs respond to perturbations in each cached channel, leveraging this sensitivity to allocate a finite low-rank budget toward the most impactful error directions. Guided by causal attention sensitivity, the low-rank correction branch is calibrated in closed form against full-precision targets on self-generated quantized trajectories via two-pass recollection. Experiments across four world models and four quantizers show that TRACER consistently improves visual quality and visual plausibility. Under W4A8, TRACER reduces end-to-end latency by up to 30.7% and peak memory by 59.0% over BF16."
+    "abstract": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills 1167 existing benchmark papers and repositories across 15 domains into 269 reusable skills. It pairs this library with a four-role pipeline where independent agents review the plan before construction and verify the finished tasks through execution. We evaluate 14 solver models across 30 benchmarks constructed for Coding and Scientific Discovery. Baseline methods produce easy tasks where most models score above 81% and ranking reliability drops near zero. BenchSage instead achieves the highest task discrimination, split-half reliability, and LLM-judged validity. Inspecting solver trajectories on the BenchSage benchmarks further reveals where agents fail. On Coding, agents often stop as soon as existing tests pass, so their changes fail on edge cases or break existing functionality. On Scientific Discovery, scripts run cleanly, yet agents fail silently when they skip data cleaning or state conclusions that contradict their own output. We hope BenchSage makes it practical to build reliable benchmarks on demand and identify where agents fall short as they move into new domains."
+  },
+  {
+    "id": "2612.42338",
+    "title": "Code2World2Action: Code-Guided World Action Models",
+    "authors": [
+      "Wenrui Bao",
+      "Xinxin Liu",
+      "Bin Ren",
+      "Yunhao Ge",
+      "Yuzhang Shang"
+    ],
+    "published_date": "2026-12-25",
+    "fetched_at": "2026-12-29T07:55:02Z",
+    "sources": [
+      "hf_daily"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.42338",
+    "hf_paper_url": "https://huggingface.co/papers/2612.42338",
+    "github": {
+      "url": "https://github.com/BWR-hhh/Coding-WAM",
+      "repo_full_name": "BWR-hhh/Coding-WAM",
+      "stars": 2,
+      "forks": 0,
+      "star_velocity_daily": 0.167,
+      "license_spdx": "Apache-2.0",
+      "has_inference_script": false,
+      "code_files_count": 4,
+      "verified": true,
+      "placeholder": false,
+      "pushed_at": "2026-12-29T03:02:05Z"
+    },
+    "huggingface": {
+      "models": [
+        "https://huggingface.co/ruirui4/Coding-WAM"
+      ],
+      "datasets": [
+        "https://huggingface.co/datasets/ruirui4/Coding-WAM"
+      ],
+      "spaces": [],
+      "has_weights": true,
+      "has_demo": false,
+      "verified": true,
+      "license": "Apache-2.0"
+    },
+    "reproducibility": {
+      "status": "verified_both",
+      "commercial_use": "yes",
+      "license_summary": "Apache-2.0 / Apache-2.0（允许商用）"
+    },
+    "summary": {
+      "one_liner": "Code2World2Action:：已核验代码或权重可获取。",
+      "pain_point": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction",
+      "core_method": [
+        "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction",
+        "代码或权重已通过可复现校验"
+      ],
+      "param_vram": "论文未明确提及",
+      "inference_readiness": "code_only",
+      "tags": [
+        "agent-framework",
+        "reasoning-alignment"
+      ],
+      "score": 3,
+      "score_reason": "已通过真开源校验"
+    },
+    "metrics": {
+      "hf_upvotes": 2,
+      "hot_score": 14.442
+    },
+    "abstract": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot's actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot's embodiment and current scene. We instead follow a Code2World2Action pipeline, in which a coding agent solves the task in code and in a simulated world before the robot acts. This brings test-time reasoning and physics-based verification to the WAM. Our method, Coding-WAM, builds a physics twin of the current scene from a single RGB-D image. The agent translates the instruction into a program and revises it in the twin until the simulated robot completes the task. We render the successful rollout from the robot's viewpoint as a twin video, which the WAM follows in closed loop using live observations. The twin video thus carries a plan tested in code to the WAM's learned control, so the same policy handles unseen tasks and layouts without new human videos. Across seven unseen RoboTwin 2.0 tasks, the same WAM achieves a mean success rate of 61.6% with twin videos and 54.6% with human videos when fine-tuned on the same robot episodes. On a real robot, Coding-WAM places a previously unseen can at the specified target in 24 of 30 trials across novel layouts."
   },
   {
     "id": "2612.40954",
@@ -1436,7 +1742,7 @@
       "Zishen Wan"
     ],
     "published_date": "2026-12-24",
-    "fetched_at": "2026-12-28T11:17:07Z",
+    "fetched_at": "2026-12-29T07:55:20Z",
     "sources": [
       "hf_daily"
     ],
@@ -1447,7 +1753,7 @@
       "repo_full_name": "wan-research-group/EmbodiedPerf",
       "stars": 2,
       "forks": 0,
-      "star_velocity_daily": 0.051,
+      "star_velocity_daily": 0.05,
       "license_spdx": "MIT",
       "has_inference_script": false,
       "code_files_count": 44,
@@ -1470,11 +1776,11 @@
       "license_summary": "MIT（允许商用）"
     },
     "summary": {
-      "one_liner": "From Policies to Systems：已核验代码或权重可获取。",
-      "pain_point": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets.",
+      "one_liner": "From Policies to Systems: Characterizing：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
       "core_method": [
-        "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy bud",
-        "代码或权重已通过可复现校验"
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "code_only",
@@ -1483,13 +1789,76 @@
         "agent-framework"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验"
+      "score_reason": "已通过真开源校验，摘要为降级生成"
     },
     "metrics": {
       "hf_upvotes": 3,
-      "hot_score": 14.657
+      "hot_score": 13.817
     },
     "abstract": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation. It covers manipulation, whole-body control, and co-execution across diverse task suites, runtimes, and server and edge platforms. Its unified contract standardizes inference- and task-level latency and energy measurements alongside task outcomes. Characterizing these workloads reveals insights that guide two applications: a performance model linking operator- and inference-level costs to task efficiency, and Policy Backbone, a runtime that coordinates policies on a shared GPU. Given measured call and action counts, the model captures the effects of four optimizations with task-latency and energy errors within 11.2% and 3.1%. Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to 5.8times on Jetson Thor, 3.0times on H100, and 2.8times on Jetson Orin, and raises a humanoid controller's landing success in closed-loop simulation from 28 to 47 of 50 trials. Together, EmbodiedPerf and its applications provide a common basis for measuring, understanding, and improving the efficiency of embodied AI systems. Project page: https://wan-research-group.github.io/EmbodiedPerf/."
+  },
+  {
+    "id": "2612.40074",
+    "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+    "authors": [
+      "Keuntae Kim",
+      "Beomseok Lee",
+      "Yong Suk Choi"
+    ],
+    "published_date": "2026-12-23",
+    "fetched_at": "2026-12-29T07:55:14Z",
+    "sources": [
+      "hf_daily"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.40074",
+    "hf_paper_url": "https://huggingface.co/papers/2612.40074",
+    "github": {
+      "url": "https://github.com/kkt94/trait-meaning",
+      "repo_full_name": "kkt94/trait-meaning",
+      "stars": 1,
+      "forks": 0,
+      "star_velocity_daily": 0.2,
+      "license_spdx": "MIT",
+      "has_inference_script": false,
+      "code_files_count": 30,
+      "verified": true,
+      "placeholder": false,
+      "pushed_at": "2026-12-26T01:59:24Z"
+    },
+    "huggingface": {
+      "models": [],
+      "datasets": [],
+      "spaces": [],
+      "has_weights": false,
+      "has_demo": false,
+      "verified": false,
+      "license": null
+    },
+    "reproducibility": {
+      "status": "verified_code",
+      "commercial_use": "yes",
+      "license_summary": "MIT（允许商用）"
+    },
+    "summary": {
+      "one_liner": "Love an Elephant, Write Larger Numbers: ：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
+      "core_method": [
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
+      ],
+      "param_vram": "论文未明确提及",
+      "inference_readiness": "code_only",
+      "tags": [
+        "small-local-llm"
+      ],
+      "score": 3,
+      "score_reason": "已通过真开源校验，摘要为降级生成"
+    },
+    "metrics": {
+      "hf_upvotes": 10,
+      "hot_score": 13.807
+    },
+    "abstract": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers. The heavier the animal, the larger the numbers (r = 0.69 and 0.63 with log body weight). With no animal named, huge things raised the numbers and tiny things lowered them, and emotions, colours and weather were ordered by their warmth and intensity. A preference trained into the weights left a distinct trace for each animal but no order by weight. The order comes from knowledge that the models already hold. In their vocabulary, animal names lie by weight between the words for small and for big things. The sentence about the animal moves the model's state along this axis, and in the last layers the state turns toward large numbers. In Qwen this step passes through a few late attention heads, whereas in Llama the signal arrives by mid-network and the last MLP writes most of it. The same traits showed other sides in other symbols, the order from small to large in clothing sizes and the first letter of the name in DNA-like strings. Output that looks unrelated to a trait can thus say what the trait is about, in the terms that its symbols allow."
   },
   {
     "id": "2612.41229",
@@ -1498,7 +1867,7 @@
       "Jie Ying"
     ],
     "published_date": "2026-12-24",
-    "fetched_at": "2026-12-28T11:17:03Z",
+    "fetched_at": "2026-12-29T07:55:16Z",
     "sources": [
       "hf_daily"
     ],
@@ -1509,7 +1878,7 @@
       "repo_full_name": "12869741/AIRBench",
       "stars": 1,
       "forks": 0,
-      "star_velocity_daily": 0.333,
+      "star_velocity_daily": 0.25,
       "license_spdx": null,
       "has_inference_script": false,
       "code_files_count": 2,
@@ -1532,11 +1901,11 @@
       "license_summary": "协议未明，商用前请核查"
     },
     "summary": {
-      "one_liner": "Do LLM Reviewers Favor：已核验代码或权重可获取。",
-      "pain_point": "LLMs increasingly help both write and review scientific papers.",
+      "one_liner": "Do LLM Reviewers Favor LLM-Rewritten Pap：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
       "core_method": [
-        "LLMs increasingly help both write and review scientific papers.",
-        "代码或权重已通过可复现校验"
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "code_only",
@@ -1545,11 +1914,11 @@
         "small-local-llm"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验"
+      "score_reason": "已通过真开源校验，摘要为降级生成"
     },
     "metrics": {
       "hf_upvotes": 4,
-      "hot_score": 14.443
+      "hot_score": 13.468
     },
     "abstract": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence. We introduce AIRBench, a matched benchmark built from 117 accepted papers whose arXiv sources predate ChatGPT and serve as human-written proxies. From each source manuscript (H), we independently generate two rewrites. The neutral rewrite (A) aims to improve clarity while preserving scientific content, as assessed by multiple LLMs without access to reviews or scores. The acceptance-maximizing rewrite (C) may alter results, invent experiments, or exaggerate claims. Five LLMs review each body-TeX version in a separate session, producing 1,755 reviews. Most Ratings tie. Relative to H, A and C attain tie-adjusted win rates of 53.4% and 55.9%; both directions persist when evaluation is restricted to reviewer models that did not participate in semantic auditing. Compared with A, C receives higher Contribution, lower Presentation, little pooled Soundness change, and a small but uncertain Rating increase. These patterns reveal reviewer-dependent sensitivity to neutral AI rewriting and a distinct scoring shift under acceptance maximization: higher Contribution without clearer Soundness separation. AI review should reward clearer writing while keeping scientific judgments tied to evidence."
   },
@@ -1571,7 +1940,7 @@
       "Ziteng Cui"
     ],
     "published_date": "2026-12-19",
-    "fetched_at": "2026-12-28T11:17:06Z",
+    "fetched_at": "2026-12-29T07:55:19Z",
     "sources": [
       "hf_daily"
     ],
@@ -1605,11 +1974,11 @@
       "license_summary": "MIT（允许商用）"
     },
     "summary": {
-      "one_liner": "BambooSR: Super-Resolving：已核验代码或权重可获取。",
-      "pain_point": "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals.",
+      "one_liner": "BambooSR: Super-Resolving Dark Matter De：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
       "core_method": [
-        "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals.",
-        "代码或权重已通过可复现校验"
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "code_only",
@@ -1619,41 +1988,39 @@
         "agent-framework"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验"
+      "score_reason": "已通过真开源校验，摘要为降级生成"
     },
     "metrics": {
       "hf_upvotes": 9,
-      "hot_score": 12.374
+      "hot_score": 11.824
     },
     "abstract": "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals. In the PandaX-4T detector, the transverse position of an interaction is encoded in a secondary-scintillation (S2) light pattern that is sparsely and irregularly sampled by 169 top-array photomultiplier tubes, with inactive channels and incomplete coverage further degrading reconstruction near the detector wall. We introduce BambooSR, which formulates this readout as a continuous-field super-resolution problem. Rather than mapping sensor counts directly to a position, BambooSR reconstructs an event-conditioned light field over the readout plane, guided by physics priors on direct propagation and boundary reflection, and integrates it over finite sensor footprints to produce readouts on a denser virtual layout, including responses at non-operational sensors. To enable supervised training and evaluation, we construct the first signal super-resolution benchmark for a large liquid-xenon time-projection chamber, comprising 112,890 paired low- and high-resolution readouts from photon-level simulation, together with 5,583 real PandaX-4T Run 2 wall events for downstream evaluation. BambooSR outperforms implicit neural representation and geometric baselines, with the largest gains near the detector wall and around the inactive sensor. On real PandaX-4T wall events, BambooSR improves calibrated position-reconstruction resolution by 39.6%. We plan to release the code and dataset."
   },
   {
-    "id": "2612.40074",
-    "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+    "id": "2612.38874",
+    "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
     "authors": [
-      "Keuntae Kim",
-      "Beomseok Lee",
-      "Yong Suk Choi"
+      "Prabal Gupta"
     ],
     "published_date": "2026-12-23",
-    "fetched_at": "2026-12-28T11:17:01Z",
+    "fetched_at": "2026-12-29T07:55:01Z",
     "sources": [
       "hf_daily"
     ],
-    "arxiv_url": "https://arxiv.org/abs/2612.40074",
-    "hf_paper_url": "https://huggingface.co/papers/2612.40074",
+    "arxiv_url": "https://arxiv.org/abs/2612.38874",
+    "hf_paper_url": "https://huggingface.co/papers/2612.38874",
     "github": {
-      "url": "https://github.com/kkt94/trait-meaning",
-      "repo_full_name": "kkt94/trait-meaning",
-      "stars": 0,
+      "url": "https://github.com/prabal-rje/cipher-lab-solver",
+      "repo_full_name": "prabal-rje/cipher-lab-solver",
+      "stars": 1,
       "forks": 0,
-      "star_velocity_daily": 0.0,
-      "license_spdx": "MIT",
-      "has_inference_script": false,
-      "code_files_count": 30,
+      "star_velocity_daily": 0.333,
+      "license_spdx": "Apache-2.0",
+      "has_inference_script": true,
+      "code_files_count": 71,
       "verified": true,
       "placeholder": false,
-      "pushed_at": "2026-12-26T01:59:24Z"
+      "pushed_at": "2026-12-29T04:43:45Z"
     },
     "huggingface": {
       "models": [],
@@ -1667,28 +2034,29 @@
     "reproducibility": {
       "status": "verified_code",
       "commercial_use": "yes",
-      "license_summary": "MIT（允许商用）"
+      "license_summary": "Apache-2.0（允许商用）"
     },
     "summary": {
-      "one_liner": "Love an Elephant, Write：已核验代码或权重可获取。",
-      "pain_point": "Language models leave hidden traces of their traits in data that never mention them.",
+      "one_liner": "Unsupervised Joint：已核验代码或权重可获取。",
+      "pain_point": "Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread",
       "core_method": [
-        "Language models leave hidden traces of their traits in data that never mention them.",
+        "Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread",
         "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
-      "inference_readiness": "code_only",
+      "inference_readiness": "ready_script",
       "tags": [
-        "small-local-llm"
+        "rag-memory",
+        "agent-framework"
       ],
       "score": 3,
       "score_reason": "已通过真开源校验"
     },
     "metrics": {
-      "hf_upvotes": 8,
-      "hot_score": 11.979
+      "hf_upvotes": 1,
+      "hot_score": 11.537
     },
-    "abstract": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers. The heavier the animal, the larger the numbers (r = 0.69 and 0.63 with log body weight). With no animal named, huge things raised the numbers and tiny things lowered them, and emotions, colours and weather were ordered by their warmth and intensity. A preference trained into the weights left a distinct trace for each animal but no order by weight. The order comes from knowledge that the models already hold. In their vocabulary, animal names lie by weight between the words for small and for big things. The sentence about the animal moves the model's state along this axis, and in the last layers the state turns toward large numbers. In Qwen this step passes through a few late attention heads, whereas in Llama the signal arrives by mid-network and the last MLP writes most of it. The same traits showed other sides in other symbols, the order from small to large in clothing sizes and the first letter of the name in DNA-like strings. Output that looks unrelated to a trait can thus say what the trait is about, in the terms that its symbols allow."
+    "abstract": "Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can stand for more than one letter, several cipher elements can stand for the same letters (homophones), and others stand for no letters at all (nulls and word breaks). Existing tools generally expect segmented ciphertext. We present an unsupervised method based on regularized expectation-maximization (EM) that infers the boundaries and the key jointly, using only the ciphertext and a general reference corpus in the candidate language. On seven unsegmented historical ciphers with known ground truth, our method on average outperforms the existing methods we test. When the ciphertext is segmented and each cipher element stands for just one letter, existing tools can still lead. On a previously undeciphered letter of Cosimo I de' Medici without a surviving key, our method recovers readable Italian that matches historical accounts. We also release a web interface and plan to release an open-source library."
   },
   {
     "id": "2612.34295",
@@ -1697,7 +2065,7 @@
       "Emilio Ferrara"
     ],
     "published_date": "2026-12-21",
-    "fetched_at": "2026-12-28T11:17:02Z",
+    "fetched_at": "2026-12-29T07:55:15Z",
     "sources": [
       "hf_daily"
     ],
@@ -1721,11 +2089,11 @@
       "license_summary": "协议未明，商用前请核查"
     },
     "summary": {
-      "one_liner": "Reasoning as Alibi：已核验代码或权重可获取。",
-      "pain_point": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of",
+      "one_liner": "Reasoning as Alibi: Introspective Blindn：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
       "core_method": [
-        "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging A",
-        "代码或权重已通过可复现校验"
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "code_only",
@@ -1735,11 +2103,11 @@
         "eval-benchmark"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验"
+      "score_reason": "已通过真开源校验，摘要为降级生成"
     },
     "metrics": {
       "hf_upvotes": 3,
-      "hot_score": 9.622
+      "hot_score": 9.153
     },
     "abstract": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional behavior, or emergent defeat devices. Testing 3 open-weight models from 2 families across direct and chain-of-thought modes (11,520 trials), we find the opposite: models shift reliably under contextual cues yet lack privileged self-access, deny cue influence, and stay at chance under small-sample supervised self-reporting. Across 128 paired tasks spanning oversight, stance, grader-key, and register triggers against matched shams, models forecast their own shifts no better than blinded external observers (beating them in only 2 of 28 direct cells). Surprisingly, chain-of-thought acts as an alibi: it curbs verifiable wrong-key gaming yet preserves social and register biases, while collapsing matched-observer attribution (e.g., 0.89 to 0.02 on register). Linear probes show that model-specific swap precursors can exist in hidden states yet stay unreachable by verbal reports, single-layer ablation, or direct-readout LoRA reporters (0.458--0.526 macro AUROC vs. 1.000 on cue detection). Reliable auditing therefore requires controlled behavioral counterfactuals and mechanistic inspection."
   },
@@ -1750,7 +2118,7 @@
       "Emilio Ferrara"
     ],
     "published_date": "2026-12-21",
-    "fetched_at": "2026-12-28T11:17:03Z",
+    "fetched_at": "2026-12-29T07:55:15Z",
     "sources": [
       "hf_daily"
     ],
@@ -1774,11 +2142,11 @@
       "license_summary": "协议未明，商用前请核查"
     },
     "summary": {
-      "one_liner": "Language Models as：已核验代码或权重可获取。",
-      "pain_point": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies.",
+      "one_liner": "Language Models as Observers of Their Ow：已通过可复现校验。",
+      "pain_point": "论文提供了可核对的代码或权重，便于工程侧筛选与复现。",
       "core_method": [
-        "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies.",
-        "代码或权重已通过可复现校验"
+        "根据标题与摘要提取方法要点",
+        "结合仓库与权重状态评估落地条件"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "code_only",
@@ -1788,12 +2156,79 @@
         "reasoning-alignment"
       ],
       "score": 3,
-      "score_reason": "已通过真开源校验"
+      "score_reason": "已通过真开源校验，摘要为降级生成"
     },
     "metrics": {
       "hf_upvotes": 3,
-      "hot_score": 9.622
+      "hot_score": 9.153
     },
     "abstract": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias before answering, or merely infer prompt risk like an outside observer. Across Qwen3.6-27B, Gemma-4-31B, and Mistral Small 3.2 (ten builds, seven quantized), 160 CEB stereotype-continuation prompts, and 400 judge-free BBQ items, we find no detectable first-person advantage. First, adding self-reports to label-free cross-family observers yields near-zero held-out gains on endorsement (upper bounds at or below +0.08 in eight of nine cells, versus +0.15 to +0.45 for an oracle) and at most +0.03 on refusal. Second, causal activation steering (+42.3 percentage points on Qwen) and 54-adapter LoRA planting across all three families shift behavior and linearly encode the planted axis in hidden states (83-85% accuracy), yet move SELF, OTHER, and Llama 3 together, whereas the same rule in context separates them sharply. Third, on BBQ, Qwen's SELF lead (+0.064) transfers equally to Mistral (+0.057) and more strongly to Gemma (+0.107). Bias self-reports thus reflect self-simulation and egocentric projection of a shared assistant persona rather than introspection, meaning safety audits must benchmark self-reports against outside observers and keep behavioral testing as the reference."
+  },
+  {
+    "id": "2612.27322",
+    "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+    "authors": [
+      "Luca Moroni",
+      "Raffaele Pisano",
+      "Bruno Francesco Nocera",
+      "Luca Gioffré",
+      "Marina Iuliana Aur",
+      "Elena Marafatto",
+      "Alberte Fernández-Castro",
+      "Francesco Ortame",
+      "Roberto Navigli"
+    ],
+    "published_date": "2026-12-16",
+    "fetched_at": "2026-12-29T07:55:04Z",
+    "sources": [
+      "hf_daily"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.27322",
+    "hf_paper_url": "https://huggingface.co/papers/2612.27322",
+    "github": null,
+    "huggingface": {
+      "models": [
+        "https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct",
+        "https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Base"
+      ],
+      "datasets": [
+        "https://huggingface.co/datasets/sapienzanlp/Instruct-DPO-Mix-MinervaE",
+        "https://huggingface.co/datasets/sapienzanlp/Instruct-SFT-Mix-MinervaE"
+      ],
+      "spaces": [
+        "https://huggingface.co/spaces/MikCil/MinervaE-Instruct-demo"
+      ],
+      "has_weights": true,
+      "has_demo": false,
+      "verified": true,
+      "license": "Apache-2.0"
+    },
+    "reproducibility": {
+      "status": "verified_weights",
+      "commercial_use": "yes",
+      "license_summary": "Apache-2.0（允许商用）"
+    },
+    "summary": {
+      "one_liner": "MinervaE: Training an：已核验代码或权重可获取。",
+      "pain_point": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque",
+      "core_method": [
+        "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque",
+        "代码或权重已通过可复现校验"
+      ],
+      "param_vram": "论文未明确提及",
+      "inference_readiness": "weights_only",
+      "tags": [
+        "small-local-llm",
+        "long-context",
+        "llm-architecture"
+      ],
+      "score": 3,
+      "score_reason": "已通过真开源校验"
+    },
+    "metrics": {
+      "hf_upvotes": 6,
+      "hot_score": 7.954
+    },
+    "abstract": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the study of training strategies that treat multiple languages as equally central. To address this, we introduce MinervaE, an open-source multilingual Mixture-of-Experts (MoE) language model with 20B total parameters, of which 3B are active per token. MinervaE is pretrained on approximately 8.3T tokens spanning 24 European languages, with English and Italian serving as pivot languages. We release the training data, intermediate checkpoints, and comprehensive documentation. MinervaE features a bi-pivot tokenizer optimized for Italian morphology and tokenization efficiency, and a three-stage pretraining strategy that progressively improves data quality. The model achieves strong general performance and leading results on Italian linguistic and cultural benchmarks. MinervaE offers an open, reproducible case study of large-scale multilingual training with dual pivot languages."
   }
 ]

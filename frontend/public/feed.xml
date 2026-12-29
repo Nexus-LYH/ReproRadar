@@ -2,175 +2,217 @@
 <rss version="2.0">
   <channel>
     <title>PaperRadar · LLM &amp; Agent 可复现论文与开源权重雷达</title>
-    <link>https://paperradar.apps.grok.bot/</link>
+    <link>https://nexus-lyh.github.io/ReproRadar/</link>
     <description>过滤空壳仓库，追踪可复现的 LLM 与 Agent 论文。</description>
+    <item>
+      <title>3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements</title>
+      <link>https://arxiv.org/abs/2612.41291</link>
+      <guid isPermaLink="false">2612.41291</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <description>3DGameAgentBench: Evaluating Coding Agen：已通过可复现校验。 | verified_code | https://arxiv.org/abs/2612.41291</description>
+    </item>
     <item>
       <title>RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
       <link>https://arxiv.org/abs/2612.41450</link>
       <guid isPermaLink="false">2612.41450</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>RSIBench: Can AI Agents：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.41450</description>
-    </item>
-    <item>
-      <title>3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements</title>
-      <link>https://arxiv.org/abs/2612.41291</link>
-      <guid isPermaLink="false">2612.41291</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>3DGameAgentBench：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.41291</description>
-    </item>
-    <item>
-      <title>The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache</title>
-      <link>https://arxiv.org/abs/2612.40502</link>
-      <guid isPermaLink="false">2612.40502</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The 2KB Token: Attending：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.40502</description>
-    </item>
-    <item>
-      <title>Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</title>
-      <link>https://arxiv.org/abs/2612.41432</link>
-      <guid isPermaLink="false">2612.41432</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Looped Weight-Space：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.41432</description>
+      <description>RSIBench: Can AI Agents Improve Their Ow：已通过可复现校验。 | verified_both | https://arxiv.org/abs/2612.41450</description>
     </item>
     <item>
       <title>One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction</title>
       <link>https://arxiv.org/abs/2612.41456</link>
       <guid isPermaLink="false">2612.41456</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>One Native MLLM to Unify：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.41456</description>
+      <description>One Native MLLM to Unify Streaming Spati：已通过可复现校验。 | verified_both | https://arxiv.org/abs/2612.41456</description>
+    </item>
+    <item>
+      <title>The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache</title>
+      <link>https://arxiv.org/abs/2612.40502</link>
+      <guid isPermaLink="false">2612.40502</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The 2KB Token: Attending Directly to a S：已通过可复现校验。 | verified_both | https://arxiv.org/abs/2612.40502</description>
+    </item>
+    <item>
+      <title>Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</title>
+      <link>https://arxiv.org/abs/2612.41432</link>
+      <guid isPermaLink="false">2612.41432</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Looped Weight-Space Programming: LLM-Wri：已通过可复现校验。 | verified_code | https://arxiv.org/abs/2612.41432</description>
     </item>
     <item>
       <title>Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule</title>
       <link>https://arxiv.org/abs/2612.34357</link>
       <guid isPermaLink="false">2612.34357</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Angle-Scheduled Muon：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.34357</description>
-    </item>
-    <item>
-      <title>WAM Beats VLA on Most Tasks in a Controlled Comparison</title>
-      <link>https://arxiv.org/abs/2612.41454</link>
-      <guid isPermaLink="false">2612.41454</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>WAM Beats VLA on Most Tasks：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.41454</description>
-    </item>
-    <item>
-      <title>CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows</title>
-      <link>https://arxiv.org/abs/2612.41332</link>
-      <guid isPermaLink="false">2612.41332</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CADFlow: Evaluating：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.41332</description>
-    </item>
-    <item>
-      <title>NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale</title>
-      <link>https://arxiv.org/abs/2612.41334</link>
-      <guid isPermaLink="false">2612.41334</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>NumericBridge: Mitigating：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.41334</description>
+      <description>Angle-Scheduled Muon: Replacing Implicit：已通过可复现校验。 | verified_code | https://arxiv.org/abs/2612.34357</description>
     </item>
     <item>
       <title>Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training</title>
       <link>https://arxiv.org/abs/2612.37545</link>
       <guid isPermaLink="false">2612.37545</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Basil 1B: Building a：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.37545</description>
+      <description>Basil 1B: Building a Reasoning Diffusion：已通过可复现校验。 | verified_both | https://arxiv.org/abs/2612.37545</description>
+    </item>
+    <item>
+      <title>NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale</title>
+      <link>https://arxiv.org/abs/2612.41334</link>
+      <guid isPermaLink="false">2612.41334</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>NumericBridge: Mitigating Numerical Disc：已通过可复现校验。 | verified_code | https://arxiv.org/abs/2612.41334</description>
+    </item>
+    <item>
+      <title>Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents</title>
+      <link>https://arxiv.org/abs/2612.41890</link>
+      <guid isPermaLink="false">2612.41890</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Chronicle: A Unified Data,：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.41890</description>
     </item>
     <item>
       <title>WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?</title>
       <link>https://arxiv.org/abs/2612.40532</link>
       <guid isPermaLink="false">2612.40532</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>WEDex: Can Frontier Models：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.40532</description>
-    </item>
-    <item>
-      <title>MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?</title>
-      <link>https://arxiv.org/abs/2612.35130</link>
-      <guid isPermaLink="false">2612.35130</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>MetaEDA-Bench: Can AI：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.35130</description>
+      <description>WEDex: Can Frontier Models Control Two D：已通过可复现校验。 | verified_code | https://arxiv.org/abs/2612.40532</description>
     </item>
     <item>
       <title>Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech</title>
       <link>https://arxiv.org/abs/2612.27098</link>
       <guid isPermaLink="false">2612.27098</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Skydive Duo: Bridge, Don't：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.27098</description>
+      <description>Skydive Duo: Bridge, Don't Swallow -- Di：已通过可复现校验。 | verified_both | https://arxiv.org/abs/2612.27098</description>
+    </item>
+    <item>
+      <title>MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?</title>
+      <link>https://arxiv.org/abs/2612.35130</link>
+      <guid isPermaLink="false">2612.35130</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>MetaEDA-Bench: Can AI Agents Build the T：已通过可复现校验。 | verified_code | https://arxiv.org/abs/2612.35130</description>
+    </item>
+    <item>
+      <title>Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance</title>
+      <link>https://arxiv.org/abs/2612.42483</link>
+      <guid isPermaLink="false">2612.42483</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Team Agents for Multi-User：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.42483</description>
     </item>
     <item>
       <title>Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies</title>
       <link>https://arxiv.org/abs/2612.39241</link>
       <guid isPermaLink="false">2612.39241</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Don't Just Flag Errors：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.39241</description>
-    </item>
-    <item>
-      <title>R^2: Geometric Regressors Are Effective Point Cloud Registration Learners</title>
-      <link>https://arxiv.org/abs/2612.37025</link>
-      <guid isPermaLink="false">2612.37025</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>R^2: Geometric Regressors：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.37025</description>
-    </item>
-    <item>
-      <title>UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation</title>
-      <link>https://arxiv.org/abs/2612.37753</link>
-      <guid isPermaLink="false">2612.37753</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>UniVA-Skill: A Full-Stack：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.37753</description>
+      <description>Don't Just Flag Errors, Show Models a Wa：已通过可复现校验。 | verified_code | https://arxiv.org/abs/2612.39241</description>
     </item>
     <item>
       <title>UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs</title>
       <link>https://arxiv.org/abs/2612.40750</link>
       <guid isPermaLink="false">2612.40750</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>UniLatent: Scalable Latent：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.40750</description>
+      <description>UniLatent: Scalable Latent Alignment Acr：已通过可复现校验。 | verified_both | https://arxiv.org/abs/2612.40750</description>
+    </item>
+    <item>
+      <title>UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation</title>
+      <link>https://arxiv.org/abs/2612.37753</link>
+      <guid isPermaLink="false">2612.37753</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>UniVA-Skill: A Full-Stack Agent Harness ：已通过可复现校验。 | verified_code | https://arxiv.org/abs/2612.37753</description>
+    </item>
+    <item>
+      <title>R^2: Geometric Regressors Are Effective Point Cloud Registration Learners</title>
+      <link>https://arxiv.org/abs/2612.37025</link>
+      <guid isPermaLink="false">2612.37025</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>R^2: Geometric Regressors Are Effective ：已通过可复现校验。 | verified_code | https://arxiv.org/abs/2612.37025</description>
+    </item>
+    <item>
+      <title>Improving Generalist Policies via Contrastive Flow at Test-Time</title>
+      <link>https://arxiv.org/abs/2612.27445</link>
+      <guid isPermaLink="false">2612.27445</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Improving Generalist：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.27445</description>
+    </item>
+    <item>
+      <title>TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose</title>
+      <link>https://arxiv.org/abs/2612.44071</link>
+      <guid isPermaLink="false">2612.44071</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>TouchOrPose: Auditing：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.44071</description>
     </item>
     <item>
       <title>TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models</title>
       <link>https://arxiv.org/abs/2612.35525</link>
       <guid isPermaLink="false">2612.35525</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>TRACER: Temporal：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.35525</description>
+      <description>TRACER: Temporal Response-Aware Calibrat：已通过可复现校验。 | verified_both | https://arxiv.org/abs/2612.35525</description>
+    </item>
+    <item>
+      <title>BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests</title>
+      <link>https://arxiv.org/abs/2612.40707</link>
+      <guid isPermaLink="false">2612.40707</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>BenchSage: Building：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.40707</description>
+    </item>
+    <item>
+      <title>Code2World2Action: Code-Guided World Action Models</title>
+      <link>https://arxiv.org/abs/2612.42338</link>
+      <guid isPermaLink="false">2612.42338</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Code2World2Action:：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.42338</description>
     </item>
     <item>
       <title>From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf</title>
       <link>https://arxiv.org/abs/2612.40954</link>
       <guid isPermaLink="false">2612.40954</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>From Policies to Systems：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.40954</description>
-    </item>
-    <item>
-      <title>Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites</title>
-      <link>https://arxiv.org/abs/2612.41229</link>
-      <guid isPermaLink="false">2612.41229</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Do LLM Reviewers Favor：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.41229</description>
-    </item>
-    <item>
-      <title>BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation</title>
-      <link>https://arxiv.org/abs/2612.31909</link>
-      <guid isPermaLink="false">2612.31909</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>BambooSR: Super-Resolving：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.31909</description>
+      <description>From Policies to Systems: Characterizing：已通过可复现校验。 | verified_code | https://arxiv.org/abs/2612.40954</description>
     </item>
     <item>
       <title>Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait</title>
       <link>https://arxiv.org/abs/2612.40074</link>
       <guid isPermaLink="false">2612.40074</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Love an Elephant, Write：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.40074</description>
+      <description>Love an Elephant, Write Larger Numbers: ：已通过可复现校验。 | verified_code | https://arxiv.org/abs/2612.40074</description>
+    </item>
+    <item>
+      <title>Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites</title>
+      <link>https://arxiv.org/abs/2612.41229</link>
+      <guid isPermaLink="false">2612.41229</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Do LLM Reviewers Favor LLM-Rewritten Pap：已通过可复现校验。 | verified_code | https://arxiv.org/abs/2612.41229</description>
+    </item>
+    <item>
+      <title>BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation</title>
+      <link>https://arxiv.org/abs/2612.31909</link>
+      <guid isPermaLink="false">2612.31909</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <description>BambooSR: Super-Resolving Dark Matter De：已通过可复现校验。 | verified_code | https://arxiv.org/abs/2612.31909</description>
+    </item>
+    <item>
+      <title>Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers</title>
+      <link>https://arxiv.org/abs/2612.38874</link>
+      <guid isPermaLink="false">2612.38874</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Unsupervised Joint：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.38874</description>
     </item>
     <item>
       <title>Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices</title>
       <link>https://arxiv.org/abs/2612.34295</link>
       <guid isPermaLink="false">2612.34295</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Reasoning as Alibi：已核验代码或权重可获取。 | verified_weights | https://arxiv.org/abs/2612.34295</description>
+      <description>Reasoning as Alibi: Introspective Blindn：已通过可复现校验。 | verified_weights | https://arxiv.org/abs/2612.34295</description>
     </item>
     <item>
       <title>Language Models as Observers of Their Own Bias</title>
       <link>https://arxiv.org/abs/2612.34280</link>
       <guid isPermaLink="false">2612.34280</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Language Models as：已核验代码或权重可获取。 | verified_weights | https://arxiv.org/abs/2612.34280</description>
+      <description>Language Models as Observers of Their Ow：已通过可复现校验。 | verified_weights | https://arxiv.org/abs/2612.34280</description>
+    </item>
+    <item>
+      <title>MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages</title>
+      <link>https://arxiv.org/abs/2612.27322</link>
+      <guid isPermaLink="false">2612.27322</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>MinervaE: Training an：已核验代码或权重可获取。 | verified_weights | https://arxiv.org/abs/2612.27322</description>
     </item>
   </channel>
 </rss>
