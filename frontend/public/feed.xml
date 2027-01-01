@@ -5,11 +5,11 @@
     <link>https://nexus-lyh.github.io/ReproRadar/</link>
     <description>过滤空壳仓库，追踪可复现的 LLM 与 Agent 论文。</description>
     <item>
-      <title>PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models</title>
-      <link>https://arxiv.org/abs/2612.47191</link>
-      <guid isPermaLink="false">2612.47191</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <description>PreciseGen: Enabling：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.47191</description>
+      <title>SkyCUA: Towards Real-Time Computer-Use Agents</title>
+      <link>https://arxiv.org/abs/2612.48821</link>
+      <guid isPermaLink="false">2612.48821</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>SkyCUA: Towards Real-Time：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.48821</description>
     </item>
     <item>
       <title>Omni Agents' Last Exam</title>
@@ -19,25 +19,18 @@
       <description>Omni Agents' Last Exam：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.48994</description>
     </item>
     <item>
-      <title>SkyCUA: Towards Real-Time Computer-Use Agents</title>
-      <link>https://arxiv.org/abs/2612.48821</link>
-      <guid isPermaLink="false">2612.48821</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-      <description>SkyCUA: Towards Real-Time：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.48821</description>
+      <title>Paidex: Dense Interaction Caption is All You Need</title>
+      <link>https://arxiv.org/abs/2612.44304</link>
+      <guid isPermaLink="false">2612.44304</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paidex: Dense Interaction：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.44304</description>
     </item>
     <item>
-      <title>ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection</title>
-      <link>https://arxiv.org/abs/2612.47029</link>
-      <guid isPermaLink="false">2612.47029</guid>
+      <title>PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models</title>
+      <link>https://arxiv.org/abs/2612.47191</link>
+      <guid isPermaLink="false">2612.47191</guid>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <description>ForenEvolve:：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.47029</description>
-    </item>
-    <item>
-      <title>CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation</title>
-      <link>https://arxiv.org/abs/2612.48799</link>
-      <guid isPermaLink="false">2612.48799</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CineLong: Consistent：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.48799</description>
+      <description>PreciseGen: Enabling：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.47191</description>
     </item>
     <item>
       <title>WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations</title>
@@ -47,11 +40,11 @@
       <description>WoRV-0: Native Robot：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.47164</description>
     </item>
     <item>
-      <title>WorldBind: Surfel-Anchored Memory for Persistent World Generation</title>
-      <link>https://arxiv.org/abs/2612.47186</link>
-      <guid isPermaLink="false">2612.47186</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <description>WorldBind: Surfel-Anchored：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.47186</description>
+      <title>DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation</title>
+      <link>https://arxiv.org/abs/2612.47762</link>
+      <guid isPermaLink="false">2612.47762</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>DofiAvatar: Towards：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.47762</description>
     </item>
     <item>
       <title>Reelvolve: Recursively Self-Evolving Code-Video Agents</title>
@@ -61,6 +54,13 @@
       <description>Reelvolve: Recursively：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.45391</description>
     </item>
     <item>
+      <title>CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation</title>
+      <link>https://arxiv.org/abs/2612.48799</link>
+      <guid isPermaLink="false">2612.48799</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CineLong: Consistent：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.48799</description>
+    </item>
+    <item>
       <title>VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout</title>
       <link>https://arxiv.org/abs/2612.46430</link>
       <guid isPermaLink="false">2612.46430</guid>
@@ -68,11 +68,39 @@
       <description>VisualFD-27k: Building：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.46430</description>
     </item>
     <item>
-      <title>PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps</title>
-      <link>https://arxiv.org/abs/2612.43639</link>
-      <guid isPermaLink="false">2612.43639</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>PointmapVLA: Scaling Robot：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.43639</description>
+      <title>From Pixels to Sounds -- Towards Native Omni-Modal Understanding</title>
+      <link>https://arxiv.org/abs/2612.46057</link>
+      <guid isPermaLink="false">2612.46057</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>From Pixels to Sounds --：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.46057</description>
+    </item>
+    <item>
+      <title>webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?</title>
+      <link>https://arxiv.org/abs/2612.44359</link>
+      <guid isPermaLink="false">2612.44359</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>webProgramBench: Can Coding：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.44359</description>
+    </item>
+    <item>
+      <title>WorldBind: Surfel-Anchored Memory for Persistent World Generation</title>
+      <link>https://arxiv.org/abs/2612.47186</link>
+      <guid isPermaLink="false">2612.47186</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>WorldBind: Surfel-Anchored：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.47186</description>
+    </item>
+    <item>
+      <title>Weight-Space Programming as Compilation</title>
+      <link>https://arxiv.org/abs/2612.46094</link>
+      <guid isPermaLink="false">2612.46094</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Weight-Space Programming as：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.46094</description>
+    </item>
+    <item>
+      <title>Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation</title>
+      <link>https://arxiv.org/abs/2612.49296</link>
+      <guid isPermaLink="false">2612.49296</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Dropout Forcing: Unbiased：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.49296</description>
     </item>
     <item>
       <title>PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State</title>
@@ -82,18 +110,18 @@
       <description>PanoExchange: Consistent：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.47118</description>
     </item>
     <item>
-      <title>FlashLVSM: A Constant-Time View-Synthesis Transformer</title>
-      <link>https://arxiv.org/abs/2612.46632</link>
-      <guid isPermaLink="false">2612.46632</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <description>FlashLVSM: A Constant-Time：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.46632</description>
+      <title>ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?</title>
+      <link>https://arxiv.org/abs/2612.47693</link>
+      <guid isPermaLink="false">2612.47693</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>ByteHand: How Many Bytes Do：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.47693</description>
     </item>
     <item>
-      <title>DesignX: Coding and Generation for Recommendation-Based Visual Design</title>
-      <link>https://arxiv.org/abs/2612.43775</link>
-      <guid isPermaLink="false">2612.43775</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>DesignX: Coding and：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.43775</description>
+      <title>Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?</title>
+      <link>https://arxiv.org/abs/2612.45939</link>
+      <guid isPermaLink="false">2612.45939</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Does Looping Really Reduce：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.45939</description>
     </item>
     <item>
       <title>Instant-RUA: Less Reasoning through Skill and Program Reuse</title>
@@ -110,60 +138,11 @@
       <description>TOWER: A Physically：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.47800</description>
     </item>
     <item>
-      <title>Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models</title>
-      <link>https://arxiv.org/abs/2606.31093</link>
-      <guid isPermaLink="false">2606.31093</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Omni-Flow: A Decoupled：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2606.31093</description>
-    </item>
-    <item>
-      <title>Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?</title>
-      <link>https://arxiv.org/abs/2612.45939</link>
-      <guid isPermaLink="false">2612.45939</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Does Looping Really Reduce：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.45939</description>
-    </item>
-    <item>
-      <title>GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts</title>
-      <link>https://arxiv.org/abs/2612.41775</link>
-      <guid isPermaLink="false">2612.41775</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <description>GeoExperts: Scaling Global：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.41775</description>
-    </item>
-    <item>
-      <title>Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input</title>
-      <link>https://arxiv.org/abs/2612.46915</link>
-      <guid isPermaLink="false">2612.46915</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Think Long, Read Once:：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.46915</description>
-    </item>
-    <item>
-      <title>Hidden in the Picture: Can Agents Secretly Communicate Through Images?</title>
-      <link>https://arxiv.org/abs/2612.46990</link>
-      <guid isPermaLink="false">2612.46990</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Hidden in the Picture: Can：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.46990</description>
-    </item>
-    <item>
-      <title>DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos</title>
-      <link>https://arxiv.org/abs/2612.41409</link>
-      <guid isPermaLink="false">2612.41409</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>DaCapo: Unified Real-Time：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.41409</description>
-    </item>
-    <item>
-      <title>Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention</title>
-      <link>https://arxiv.org/abs/2612.44220</link>
-      <guid isPermaLink="false">2612.44220</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Improving Audio Grounding：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.44220</description>
-    </item>
-    <item>
-      <title>MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps</title>
-      <link>https://arxiv.org/abs/2612.45578</link>
-      <guid isPermaLink="false">2612.45578</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-      <description>MapNavBench: Diagnosing：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.45578</description>
+      <title>PAMPA: Photos And Multilingual Polygon Annotations</title>
+      <link>https://arxiv.org/abs/2612.48898</link>
+      <guid isPermaLink="false">2612.48898</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>PAMPA: Photos And：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.48898</description>
     </item>
     <item>
       <title>BlenderWorks: Can Multimodal Agents Do Real Work in Blender?</title>
@@ -173,6 +152,20 @@
       <description>BlenderWorks: Can：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.43824</description>
     </item>
     <item>
+      <title>Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery</title>
+      <link>https://arxiv.org/abs/2612.48191</link>
+      <guid isPermaLink="false">2612.48191</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Force-guided flow matching：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.48191</description>
+    </item>
+    <item>
+      <title>Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention</title>
+      <link>https://arxiv.org/abs/2612.44220</link>
+      <guid isPermaLink="false">2612.44220</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Improving Audio Grounding：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.44220</description>
+    </item>
+    <item>
       <title>Dory2.0 4B: A Looped Language Model That Teaches Itself</title>
       <link>https://arxiv.org/abs/2612.47240</link>
       <guid isPermaLink="false">2612.47240</guid>
@@ -180,39 +173,46 @@
       <description>Dory2.0 4B: A Looped：已核验代码或权重可获取。 | verified_weights | https://arxiv.org/abs/2612.47240</description>
     </item>
     <item>
-      <title>Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging</title>
-      <link>https://arxiv.org/abs/2612.45362</link>
-      <guid isPermaLink="false">2612.45362</guid>
+      <title>RoboVIF: Do Robots Follow What They Are Shown?</title>
+      <link>https://arxiv.org/abs/2612.35352</link>
+      <guid isPermaLink="false">2612.35352</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>RoboVIF: Do Robots Follow：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.35352</description>
+    </item>
+    <item>
+      <title>When Offline Evaluation Picks the Wrong In-Context Agent</title>
+      <link>https://arxiv.org/abs/2612.45616</link>
+      <guid isPermaLink="false">2612.45616</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Astreon: Sensor-Agnostic：已核验代码或权重可获取。 | verified_weights | https://arxiv.org/abs/2612.45362</description>
+      <description>When Offline Evaluation：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.45616</description>
     </item>
     <item>
-      <title>MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory</title>
-      <link>https://arxiv.org/abs/2612.46914</link>
-      <guid isPermaLink="false">2612.46914</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <description>MnemBound:：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.46914</description>
-    </item>
-    <item>
-      <title>Discovering Efficient Formulas from Code World Models</title>
-      <link>https://arxiv.org/abs/2612.47064</link>
-      <guid isPermaLink="false">2612.47064</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Discovering Efficient：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.47064</description>
-    </item>
-    <item>
-      <title>MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing</title>
-      <link>https://arxiv.org/abs/2612.41708</link>
-      <guid isPermaLink="false">2612.41708</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <description>MoganOCR-TR and：已核验代码或权重可获取。 | verified_both | https://arxiv.org/abs/2612.41708</description>
-    </item>
-    <item>
-      <title>PAMPA: Photos And Multilingual Polygon Annotations</title>
-      <link>https://arxiv.org/abs/2612.48898</link>
-      <guid isPermaLink="false">2612.48898</guid>
+      <title>Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions</title>
+      <link>https://arxiv.org/abs/2612.49042</link>
+      <guid isPermaLink="false">2612.49042</guid>
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-      <description>PAMPA: Photos And：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.48898</description>
+      <description>Asking or Confirming? How：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.49042</description>
+    </item>
+    <item>
+      <title>DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models</title>
+      <link>https://arxiv.org/abs/2612.29415</link>
+      <guid isPermaLink="false">2612.29415</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>DuplexKV: Understanding and：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.29415</description>
+    </item>
+    <item>
+      <title>Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP</title>
+      <link>https://arxiv.org/abs/2612.44631</link>
+      <guid isPermaLink="false">2612.44631</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Analysing foreign：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.44631</description>
+    </item>
+    <item>
+      <title>CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards</title>
+      <link>https://arxiv.org/abs/2612.36549</link>
+      <guid isPermaLink="false">2612.36549</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CIPS: Correct-Incorrect：已核验代码或权重可获取。 | verified_code | https://arxiv.org/abs/2612.36549</description>
     </item>
   </channel>
 </rss>
