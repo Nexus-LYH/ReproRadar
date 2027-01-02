@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T07:54:44Z",
+  "generated_at": "2027-01-02T07:32:45Z",
   "total_papers": 30,
-  "verified_weights_count": 9,
-  "commercial_ok_count": 18,
+  "verified_weights_count": 8,
+  "commercial_ok_count": 19,
   "tags": [
     {
       "slug": "agent-framework",
@@ -12,12 +12,12 @@
     {
       "slug": "reasoning-alignment",
       "label": "推理与对齐",
-      "count": 16
+      "count": 14
     },
     {
       "slug": "llm-architecture",
       "label": "基础模型与架构",
-      "count": 9
+      "count": 6
     },
     {
       "slug": "long-context",
@@ -32,17 +32,17 @@
     {
       "slug": "inference-opt",
       "label": "推理加速与压缩优化",
-      "count": 4
+      "count": 3
     },
     {
       "slug": "small-local-llm",
       "label": "端侧与本地小模型",
-      "count": 6
+      "count": 8
     },
     {
       "slug": "eval-benchmark",
       "label": "评测与基准测试",
-      "count": 15
+      "count": 14
     }
   ]
 }

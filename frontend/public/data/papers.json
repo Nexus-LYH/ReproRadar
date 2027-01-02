@@ -15,7 +15,7 @@
       "Wenjun Zeng"
     ],
     "published_date": "2026-12-30",
-    "fetched_at": "2027-01-01T07:54:26Z",
+    "fetched_at": "2027-01-02T07:32:37Z",
     "sources": [
       "hf_daily"
     ],
@@ -24,9 +24,9 @@
     "github": {
       "url": "https://github.com/Accio-org/SkyCUA",
       "repo_full_name": "Accio-org/SkyCUA",
-      "stars": 347,
-      "forks": 23,
-      "star_velocity_daily": 347.0,
+      "stars": 1309,
+      "forks": 84,
+      "star_velocity_daily": 654.5,
       "license_spdx": "Apache-2.0",
       "has_inference_script": true,
       "code_files_count": 72,
@@ -36,10 +36,13 @@
     },
     "huggingface": {
       "models": [
-        "https://huggingface.co/Accio-Lab/SkyCUA-27B"
+        "https://huggingface.co/Accio-Lab/SkyCUA-27B",
+        "https://huggingface.co/maternion/SkyCUA-27B-UD-GGUF",
+        "https://huggingface.co/dbirks/SkyCUA-27B-NVFP4"
       ],
       "datasets": [
-        "https://huggingface.co/datasets/Accio-Lab/SkyCUA-Data"
+        "https://huggingface.co/datasets/Accio-Lab/SkyCUA-Data",
+        "https://huggingface.co/datasets/dave1368/skycua-reproduction-dossier"
       ],
       "spaces": [],
       "has_weights": true,
@@ -70,10 +73,78 @@
       "score_reason": "已通过真开源校验"
     },
     "metrics": {
-      "hf_upvotes": 51,
-      "hot_score": 53.345
+      "hf_upvotes": 97,
+      "hot_score": 56.739
     },
     "abstract": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast policy can act without generating a rationale. Third, fast-slow collaboration routes difficult steps to the frozen model to act and leave a short plan for subsequent fast steps. SkyCUA reduces response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, it consistently reduces inference time and outperforms native reasoning on most multi-step benchmarks."
+  },
+  {
+    "id": "2612.49288",
+    "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+    "authors": [
+      "Chong Zeng",
+      "Xuanda Yang",
+      "Lvmin Zhang",
+      "Miloš Hašan",
+      "Maneesh Agrawala"
+    ],
+    "published_date": "2026-12-30",
+    "fetched_at": "2027-01-02T07:32:15Z",
+    "sources": [
+      "hf_daily"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.49288",
+    "hf_paper_url": "https://huggingface.co/papers/2612.49288",
+    "github": {
+      "url": "https://github.com/iamNCJ/MatDuet",
+      "repo_full_name": "iamNCJ/MatDuet",
+      "stars": 119,
+      "forks": 11,
+      "star_velocity_daily": 39.667,
+      "license_spdx": "AGPL-3.0",
+      "has_inference_script": false,
+      "code_files_count": 14,
+      "verified": true,
+      "placeholder": false,
+      "pushed_at": "2027-01-01T02:57:33Z"
+    },
+    "huggingface": {
+      "models": [],
+      "datasets": [],
+      "spaces": [
+        "https://huggingface.co/spaces/jiangjin/Awesome-Multimodal-Agentic-Coding",
+        "https://huggingface.co/spaces/townbox/MatDuet"
+      ],
+      "has_weights": false,
+      "has_demo": true,
+      "verified": true,
+      "license": null
+    },
+    "reproducibility": {
+      "status": "verified_both",
+      "commercial_use": "restricted",
+      "license_summary": "AGPL-3.0（受限或非商用）"
+    },
+    "summary": {
+      "one_liner": "MatDuet: Agentic Procedural：已核验代码或权重可获取。",
+      "pain_point": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise",
+      "core_method": [
+        "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial",
+        "代码或权重已通过可复现校验"
+      ],
+      "param_vram": "论文未明确提及",
+      "inference_readiness": "demo_only",
+      "tags": [
+        "agent-framework"
+      ],
+      "score": 3,
+      "score_reason": "已通过真开源校验"
+    },
+    "metrics": {
+      "hf_upvotes": 1,
+      "hot_score": 35.296
+    },
+    "abstract": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and continuous parameter fitting. We introduce MatDuet, which generates executable procedural shader programs from an image of a material and/or a text prompt. In our full pipeline, a finetuned video generator acts as a \"virtual gonioreflectometer\", converting the image or text prompt into an 81-frame sequence under prescribed illuminations and viewpoints. From this sequence, we select six frontal relightings and six oblique views that instantiate a plausible target material. MatDuet then alternates discrete and continuous optimization. A coding agent writes an executable Blender program and declares its continuous parameters, which a differentiable renderer fits to the virtual gonioreflectometer relightings while holding the program fixed. The resulting program, its rendered images, matching scores, and visual critique are fed back to the coding agent, allowing fitting residuals to guide subsequent program revisions. The output is resolution-independent Blender source code whose structure and parameters remain available for rendering and editing. Across synthetic materials, authored Blender and Substance materials, and real photographs, MatDuet reduces LPIPS by 9.3-26.1% relative to the strongest baseline on each dataset. Ablations analyze input augmentation, agentic search, differentiable refinement, and test-time scaling. Our code, data, and additional results are available at https://matduet-agent.github.io/."
   },
   {
     "id": "2612.48994",
@@ -100,7 +171,7 @@
       "Jiaheng Liu"
     ],
     "published_date": "2026-12-30",
-    "fetched_at": "2027-01-01T07:54:31Z",
+    "fetched_at": "2027-01-02T07:32:41Z",
     "sources": [
       "hf_daily"
     ],
@@ -111,13 +182,13 @@
       "repo_full_name": "NJU-LINK/OmniALE",
       "stars": 17,
       "forks": 0,
-      "star_velocity_daily": 17.0,
+      "star_velocity_daily": 8.5,
       "license_spdx": null,
       "has_inference_script": false,
-      "code_files_count": 1142,
+      "code_files_count": 1141,
       "verified": true,
       "placeholder": false,
-      "pushed_at": "2026-12-31T05:05:47Z"
+      "pushed_at": "2027-01-01T18:14:56Z"
     },
     "huggingface": {
       "models": [],
@@ -125,7 +196,8 @@
         "https://huggingface.co/datasets/NJU-LINK/OmniALE"
       ],
       "spaces": [
-        "https://huggingface.co/spaces/VIDraft/AI-Model-Market"
+        "https://huggingface.co/spaces/VIDraft/AI-Model-Market",
+        "https://huggingface.co/spaces/rafathasan/AI-Model-Market"
       ],
       "has_weights": false,
       "has_demo": false,
@@ -155,8 +227,8 @@
       "score_reason": "已通过真开源校验"
     },
     "metrics": {
-      "hf_upvotes": 94,
-      "hot_score": 36.454
+      "hf_upvotes": 107,
+      "hot_score": 32.648
     },
     "abstract": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omni Agents' Last Exam (OmniALE), a benchmark of 88 long-horizon professional audio-visual tasks across 8 domains, where both sound and vision are essential to delivering production-ready artifacts. All agents operate in a unified GPU environment with professional media software and 24 local specialist models. Host-side verifiers grade deliverables via integrity checks, project re-rendering, deterministic metrics, and multimodal judging. Across three rounds of 17 frontier model-harness configurations, top-ranked Claude Opus 5.6 averages only 62.34/100; 70.5% of zero scores stem from missing deliverables or failed verification gates, while perception and understanding remain the leading error source."
   },
@@ -182,7 +254,7 @@
       "Zhiheng Ma"
     ],
     "published_date": "2026-12-28",
-    "fetched_at": "2027-01-01T07:54:22Z",
+    "fetched_at": "2027-01-02T07:32:33Z",
     "sources": [
       "hf_daily"
     ],
@@ -191,9 +263,9 @@
     "github": {
       "url": "https://github.com/primotion-ai/Paidex",
       "repo_full_name": "primotion-ai/Paidex",
-      "stars": 132,
+      "stars": 133,
       "forks": 1,
-      "star_velocity_daily": 18.857,
+      "star_velocity_daily": 16.625,
       "license_spdx": null,
       "has_inference_script": true,
       "code_files_count": 366,
@@ -236,81 +308,9 @@
     },
     "metrics": {
       "hf_upvotes": 6,
-      "hot_score": 33.745
+      "hot_score": 31.56
     },
     "abstract": "What limits the scalability of dexterous manipulation pretraining from egocentric human demonstrations? A single task description can span many hand movements, allowing a policy to predict actions from visual cues alone. More videos may reinforce these shortcuts and limit generalization. We introduce Paidex, a vision-language-action model pretrained on approximately 200,000 hours of egocentric human demonstrations. We align hand trajectories with automatically generated Dense Interaction Captions describing the scene and each hand's actions and targets. These captions distinguish actions within a scene and link similar skills across scenes. To help preserve the backbone's vision-language capabilities, we extend next-token prediction to discrete actions and jointly train a continuous action expert via flow matching. Our progress model, Yuheng, guides reinforcement learning by scoring how much each action segment advances the task. Paidex achieves 50.3% success on HandsOn Core-50 versus 43.0% for TouchWAM. On DexJoCo-X Training v1, Paidex averages 70.67% success across seven hands versus 41.62% for Being-H0.5 with FAAS. On Bench2Dex, Paidex earns a composite score of 72.32 and achieves 61.62% success in the Full setting, comparable to the 61.54% reported for GPT-6 Astra with in-context learning and a 10times execution budget. Across six real-world tasks, Paidex averages 28.3% success with 10 demonstrations per task, compared with 10.0% for π_{0.5} with 50. After fine-tuning on 50 demonstrations per task and reinforcement learning on autonomous and expert-corrected rollouts, Paidex reaches 66.7%, 56.7 percentage points above the same π_{0.5} baseline."
-  },
-  {
-    "id": "2612.47191",
-    "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
-    "authors": [
-      "Yawen Luo",
-      "Nanxuan Zhao",
-      "Ziwen Chen",
-      "Difan Liu",
-      "Haitian Zheng",
-      "Krishna Kumar Singh",
-      "Yiran Xu",
-      "Tianfan Xue"
-    ],
-    "published_date": "2026-12-29",
-    "fetched_at": "2027-01-01T07:54:44Z",
-    "sources": [
-      "hf_daily"
-    ],
-    "arxiv_url": "https://arxiv.org/abs/2612.47191",
-    "hf_paper_url": "https://huggingface.co/papers/2612.47191",
-    "github": {
-      "url": "https://github.com/luo0207/PreciseGen",
-      "repo_full_name": "luo0207/PreciseGen",
-      "stars": 27,
-      "forks": 0,
-      "star_velocity_daily": 13.5,
-      "license_spdx": "Apache-2.0",
-      "has_inference_script": true,
-      "code_files_count": 189,
-      "verified": true,
-      "placeholder": false,
-      "pushed_at": "2026-12-30T08:23:57Z"
-    },
-    "huggingface": {
-      "models": [],
-      "datasets": [
-        "https://huggingface.co/datasets/yawenluo/PreciseGen360K"
-      ],
-      "spaces": [],
-      "has_weights": false,
-      "has_demo": false,
-      "verified": false,
-      "license": null
-    },
-    "reproducibility": {
-      "status": "verified_code",
-      "commercial_use": "yes",
-      "license_summary": "Apache-2.0（允许商用）"
-    },
-    "summary": {
-      "one_liner": "PreciseGen: Enabling：已核验代码或权重可获取。",
-      "pain_point": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation",
-      "core_method": [
-        "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and prec",
-        "代码或权重已通过可复现校验"
-      ],
-      "param_vram": "论文未明确提及",
-      "inference_readiness": "ready_script",
-      "tags": [
-        "reasoning-alignment",
-        "long-context",
-        "llm-architecture"
-      ],
-      "score": 3,
-      "score_reason": "已通过真开源校验"
-    },
-    "metrics": {
-      "hf_upvotes": 46,
-      "hot_score": 33.656
-    },
-    "abstract": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and captions to guide visual token generation. Since the generation tower struggles to directly interpret and follow textual coordinates, we introduce two coarse-to-fine designs to faithfully execute this plan. First, Region-Aware Routing Attention routes each object caption solely to visual tokens within its planned box during joint attention, enabling token-level localization. Second, since visual tokens are downsampled patches, boundary tokens mix inside and outside pixels, leaving exact box edges ambiguous under token-level routing. Boundary-Aligned RoPE therefore shifts the RoPE position indices of these boundary tokens to the box edges when attending to their corresponding object caption, injecting precise boundary information for sub-token alignment. Notably, both designs require no additional trainable parameters or modules. Furthermore, we construct PreciseGen360K, a high-quality dataset providing bounding boxes and descriptions for individual objects in generation and target objects in editing. Extensive experiments demonstrate that PreciseGen significantly boosts fine-grained visual synthesis in UMMs, paving the way for highly controllable and interactive generation systems. Code and dataset are available on our project page: https://luo0207.github.io/PreciseGen/"
   },
   {
     "id": "2612.47164",
@@ -333,7 +333,7 @@
       "Yunsung Lee"
     ],
     "published_date": "2026-12-29",
-    "fetched_at": "2027-01-01T07:54:29Z",
+    "fetched_at": "2027-01-02T07:32:39Z",
     "sources": [
       "hf_daily"
     ],
@@ -342,9 +342,9 @@
     "github": {
       "url": "https://github.com/worv-ai/WoRV-0",
       "repo_full_name": "worv-ai/WoRV-0",
-      "stars": 10,
+      "stars": 11,
       "forks": 1,
-      "star_velocity_daily": 5.0,
+      "star_velocity_daily": 3.667,
       "license_spdx": "Apache-2.0",
       "has_inference_script": true,
       "code_files_count": 36,
@@ -355,14 +355,17 @@
     "huggingface": {
       "models": [
         "https://huggingface.co/worv-ai/WoRV-0-9B",
-        "https://huggingface.co/worv-ai/WoRV-0-9B-Base"
+        "https://huggingface.co/worv-ai/WoRV-0-9B-Base",
+        "https://huggingface.co/Xylolabs/WoRV-0-9B-GSQ-RCO-GGUF",
+        "https://huggingface.co/Xylolabs/WoRV-0-9B-EXL3"
       ],
       "datasets": [
         "https://huggingface.co/datasets/worv-ai/WoRV-0-RoboMME",
         "https://huggingface.co/datasets/worv-ai/WoRV-0-LIBERO"
       ],
       "spaces": [
-        "https://huggingface.co/spaces/VIDraft/AI-Model-Market"
+        "https://huggingface.co/spaces/VIDraft/AI-Model-Market",
+        "https://huggingface.co/spaces/rafathasan/AI-Model-Market"
       ],
       "has_weights": true,
       "has_demo": false,
@@ -392,10 +395,87 @@
       "score_reason": "已通过真开源校验"
     },
     "metrics": {
-      "hf_upvotes": 108,
-      "hot_score": 29.948
+      "hf_upvotes": 119,
+      "hot_score": 27.922
     },
     "abstract": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observes, remembers and decides throughout each demonstration. After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split and reaches 71.5% success on LIBERO-PRO. WoRV-0 uses about 1/82 of the robot training GPU-hours and 1/84 of the model time per LIBERO-PRO episode reported for PEAR. Our model weights, code, and data are available at https://worv-ai.github.io/worv-0"
+  },
+  {
+    "id": "2612.44359",
+    "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+    "authors": [
+      "Xuanwang Zhang",
+      "Yuteng Han",
+      "Xinyu Liu",
+      "Junze Zhu",
+      "Kaiyuan Peng",
+      "Yumeng Zhang",
+      "Kunze Meng",
+      "Yanquan Chen",
+      "Mingyu Pei",
+      "Zheng Ma",
+      "Lewei Lu",
+      "Zhen Wu",
+      "Xinyu Dai"
+    ],
+    "published_date": "2026-12-29",
+    "fetched_at": "2027-01-02T07:32:22Z",
+    "sources": [
+      "hf_daily"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.44359",
+    "hf_paper_url": "https://huggingface.co/papers/2612.44359",
+    "github": {
+      "url": "https://github.com/NJUNLP/webProgramBench",
+      "repo_full_name": "NJUNLP/webProgramBench",
+      "stars": 21,
+      "forks": 1,
+      "star_velocity_daily": 3.5,
+      "license_spdx": "MIT",
+      "has_inference_script": true,
+      "code_files_count": 802,
+      "verified": true,
+      "placeholder": false,
+      "pushed_at": "2026-12-29T10:50:41Z"
+    },
+    "huggingface": {
+      "models": [],
+      "datasets": [],
+      "spaces": [
+        "https://huggingface.co/spaces/tardellirs/paper-pulse",
+        "https://huggingface.co/spaces/jiangjin/Awesome-Multimodal-Agentic-Coding"
+      ],
+      "has_weights": false,
+      "has_demo": false,
+      "verified": false,
+      "license": null
+    },
+    "reproducibility": {
+      "status": "verified_code",
+      "commercial_use": "yes",
+      "license_summary": "MIT（允许商用）"
+    },
+    "summary": {
+      "one_liner": "webProgramBench: Can Coding：已核验代码或权重可获取。",
+      "pain_point": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge",
+      "core_method": [
+        "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet buildin",
+        "代码或权重已通过可复现校验"
+      ],
+      "param_vram": "论文未明确提及",
+      "inference_readiness": "ready_script",
+      "tags": [
+        "eval-benchmark",
+        "agent-framework"
+      ],
+      "score": 3,
+      "score_reason": "已通过真开源校验"
+    },
+    "metrics": {
+      "hf_upvotes": 25,
+      "hot_score": 27.061
+    },
+    "abstract": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for shortcut solutions that pass evaluation. To address these limitations, we introduce webProgramBench, the first execution-based benchmark for evaluating whether LLMs can reconstruct real-world live applications from scratch through black-box interaction. webProgramBench requires agents to actively explore a live reference application and reconstruct its behavior in a deployable implementation, without access to its source code. To evaluate task performance, we introduce a novel cross-layer protocol that jointly verifies interface, service, and persistence behavior, preventing frontend-only mocks from passing. The benchmark comprises 40 real-world applications spanning six domains, with reference implementations totaling 18,510,582 lines of code. To scale this evaluation, our fully automated pipeline generates 14,302 verified executable tests with 526,229 assertions. Our experiments across five leading LLMs show that frontier LLMs remain far from complete real-world application reconstruction. None of the five models reaches the 95% test pass rate required for near-complete reconstruction on any application. Together, these results establish webProgramBench as a rigorous benchmark for measuring LLM capabilities in autonomous, closed-loop software engineering."
   },
   {
     "id": "2612.47762",
@@ -413,7 +493,7 @@
       "Han Zhang"
     ],
     "published_date": "2026-12-30",
-    "fetched_at": "2027-01-01T07:54:20Z",
+    "fetched_at": "2027-01-02T07:32:31Z",
     "sources": [
       "hf_daily"
     ],
@@ -422,9 +502,9 @@
     "github": {
       "url": "https://github.com/dofiavatar/dofiavatar.github.io",
       "repo_full_name": "dofiavatar/dofiavatar.github.io",
-      "stars": 15,
+      "stars": 16,
       "forks": 0,
-      "star_velocity_daily": 7.5,
+      "star_velocity_daily": 5.333,
       "license_spdx": null,
       "has_inference_script": true,
       "code_files_count": 3,
@@ -465,234 +545,9 @@
     },
     "metrics": {
       "hf_upvotes": 7,
-      "hot_score": 29.329
+      "hot_score": 26.85
     },
     "abstract": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-driven animation and text-guided motion across real humans, virtual characters, and animals, with a 4-step 14B model for offline generation and a 5B model for real-time streaming. Our training pipeline combines curated data, progressive fine-tuning, and preference optimization to improve visual fidelity and motion quality before distillation. For streaming generation, Diffusion Forcing adaptation followed by Rolling Forcing distillation enables few-step generation with self-generated history. In addition, hardware-specific training and inference optimizations on Huawei Ascend accelerators further reduce resource requirements. On a single Ascend 910B4, DofiAvatar-5B generates 832x480 video at 24 FPS with a real-time factor of 0.85 and an estimated cost of $0.005 per generated video minute. This cost is 6-34 times lower than those of the evaluated real-time configurations. Automatic and human evaluations on public and in-house datasets demonstrate strong visual quality, natural motion, and instruction following."
-  },
-  {
-    "id": "2612.45391",
-    "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-    "authors": [
-      "Merrick Lei",
-      "Yujia Zhang",
-      "Longbin Ji",
-      "Kaifei Wang",
-      "Xiaodi Li",
-      "Le Wang",
-      "Quande Liu",
-      "Xi Chen"
-    ],
-    "published_date": "2026-12-28",
-    "fetched_at": "2027-01-01T07:54:39Z",
-    "sources": [
-      "hf_daily"
-    ],
-    "arxiv_url": "https://arxiv.org/abs/2612.45391",
-    "hf_paper_url": "https://huggingface.co/papers/2612.45391",
-    "github": {
-      "url": "https://github.com/merrick-lei/reelvolve",
-      "repo_full_name": "merrick-lei/reelvolve",
-      "stars": 23,
-      "forks": 1,
-      "star_velocity_daily": 3.286,
-      "license_spdx": "Apache-2.0",
-      "has_inference_script": true,
-      "code_files_count": 80,
-      "verified": true,
-      "placeholder": false,
-      "pushed_at": "2027-01-01T07:40:11Z"
-    },
-    "huggingface": {
-      "models": [],
-      "datasets": [],
-      "spaces": [],
-      "has_weights": false,
-      "has_demo": false,
-      "verified": false,
-      "license": null
-    },
-    "reproducibility": {
-      "status": "verified_code",
-      "commercial_use": "yes",
-      "license_summary": "Apache-2.0（允许商用）"
-    },
-    "summary": {
-      "one_liner": "Reelvolve: Recursively：已核验代码或权重可获取。",
-      "pain_point": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models",
-      "core_method": [
-        "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models",
-        "代码或权重已通过可复现校验"
-      ],
-      "param_vram": "论文未明确提及",
-      "inference_readiness": "ready_script",
-      "tags": [
-        "agent-framework",
-        "llm-architecture",
-        "eval-benchmark"
-      ],
-      "score": 3,
-      "score_reason": "已通过真开源校验"
-    },
-    "metrics": {
-      "hf_upvotes": 79,
-      "hot_score": 29.04
-    },
-    "abstract": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for recursively self-evolving code-video agents. Reelvolve extends the role of code from expressing creative intent for individual scenes to supporting controlled experiments on video generation and encoding evolvable production strategies shared across tasks. This allows the division of control between code and the video model to evolve with experience. Within a hierarchical program evolution space, the agent uses evidence from its own experiments to choose the granularity of its revisions. It can refine behavioral instructions, develop reusable tools, or restructure workflows to jointly improve scene construction and video conditioning. Through dual inheritance of programs and knowledge, Reelvolve preserves both validated production capabilities and insights gained during exploration. We further introduce CVRSI-Bench to evaluate recursive self-improvement in code-video agents. Experiments show that Reelvolve improves both spatiotemporal control and video quality through evolution. Its overall score exceeds that of the initial agent by 7.1% with MiniMax H3 and 6.0% with Seedance 2.5. Project page: https://reelvolve.github.io/"
-  },
-  {
-    "id": "2612.48799",
-    "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
-    "authors": [
-      "Minghong Cai",
-      "Zhenhao Yang",
-      "Kaixin Ding",
-      "Xiao Fu",
-      "Peiwen Sun",
-      "Yilei Jiang",
-      "Yuang Ai",
-      "Jiadi You",
-      "Xuyuan Xiong",
-      "Kaiqi Liu",
-      "Chuang Yu",
-      "Xiangyu Yue"
-    ],
-    "published_date": "2026-12-30",
-    "fetched_at": "2027-01-01T07:54:27Z",
-    "sources": [
-      "hf_daily"
-    ],
-    "arxiv_url": "https://arxiv.org/abs/2612.48799",
-    "hf_paper_url": "https://huggingface.co/papers/2612.48799",
-    "github": {
-      "url": "https://github.com/onevfall/CineLong",
-      "repo_full_name": "onevfall/CineLong",
-      "stars": 9,
-      "forks": 0,
-      "star_velocity_daily": 9.0,
-      "license_spdx": null,
-      "has_inference_script": true,
-      "code_files_count": 50,
-      "verified": true,
-      "placeholder": false,
-      "pushed_at": "2026-12-31T06:17:53Z"
-    },
-    "huggingface": {
-      "models": [
-        "https://huggingface.co/onevfall/CineLong"
-      ],
-      "datasets": [],
-      "spaces": [
-        "https://huggingface.co/spaces/hugging-apps/cinelong"
-      ],
-      "has_weights": true,
-      "has_demo": true,
-      "verified": true,
-      "license": null
-    },
-    "reproducibility": {
-      "status": "verified_both",
-      "commercial_use": "unknown",
-      "license_summary": "协议未明，商用前请核查"
-    },
-    "summary": {
-      "one_liner": "CineLong: Consistent：已核验代码或权重可获取。",
-      "pain_point": "Generating coherent long-form audio-visual narratives requires preserving character and scene identities while maintaining the continuity of motion and sound across shots",
-      "core_method": [
-        "Generating coherent long-form audio-visual narratives requires preserving character and scene identities while maintaining the continuity of",
-        "代码或权重已通过可复现校验"
-      ],
-      "param_vram": "论文未明确提及",
-      "inference_readiness": "ready_script",
-      "tags": [
-        "rag-memory",
-        "agent-framework"
-      ],
-      "score": 3,
-      "score_reason": "已通过真开源校验"
-    },
-    "metrics": {
-      "hf_upvotes": 7,
-      "hot_score": 28.246
-    },
-    "abstract": "Generating coherent long-form audio-visual narratives requires preserving character and scene identities while maintaining the continuity of motion and sound across shots. This calls for training data annotations that connect local events across a narrative and a memory mechanism that retrieves useful context from an expanding, imperfect generation history. To this end, we construct CineLong-709K, a long-video dataset comprising 708,794 videos totaling approximately 20k hours, with individual sequences lasting up to 148 seconds. Its global-to-local annotations link persistent identities to local events, dialogue, and cross-chunk dependencies. Building on this dataset, we propose CineLong, a framework for long-horizon audio-visual generation that combines long-term memory for recalling characters, voices, and scenes with short-term memory for continuing ongoing actions and speech. At inference, a Goal-Driven Memory Agent (GDMA) uses the target prompt to select relevant historical chunks and the most useful keyframe within each of their shots, retaining the associated audio as context. To improve robustness, Audio-Visual Error Recycling (AVER) introduces model-derived visual and acoustic errors into memory during training. On CineLong-Bench, CineLong outperforms existing baselines in subject and background recall, cross-chunk audio continuity, and script adherence, while maintaining competitive visual quality."
-  },
-  {
-    "id": "2612.46430",
-    "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
-    "authors": [
-      "Kuang Wang",
-      "Yunxin Li",
-      "Zhaokai Sun",
-      "Zhenyu Liu",
-      "Yitian Rong",
-      "Longteng Zhao",
-      "Taihua Chen",
-      "Xuanyu Zhang",
-      "Yunrong Ma",
-      "Shuhan Zhang",
-      "Zhengjun Yue",
-      "Baotian Hu",
-      "Min Zhang",
-      "Haizhou Li"
-    ],
-    "published_date": "2026-12-29",
-    "fetched_at": "2027-01-01T07:54:37Z",
-    "sources": [
-      "hf_daily"
-    ],
-    "arxiv_url": "https://arxiv.org/abs/2612.46430",
-    "hf_paper_url": "https://huggingface.co/papers/2612.46430",
-    "github": {
-      "url": "https://github.com/SLAI-AITP-Team/VisualFD-27K",
-      "repo_full_name": "SLAI-AITP-Team/VisualFD-27K",
-      "stars": 25,
-      "forks": 1,
-      "star_velocity_daily": 1.562,
-      "license_spdx": null,
-      "has_inference_script": true,
-      "code_files_count": 26,
-      "verified": true,
-      "placeholder": false,
-      "pushed_at": "2026-12-30T11:23:43Z"
-    },
-    "huggingface": {
-      "models": [],
-      "datasets": [
-        "https://huggingface.co/datasets/HIT-TMG/VisualFD-27k"
-      ],
-      "spaces": [],
-      "has_weights": false,
-      "has_demo": false,
-      "verified": true,
-      "license": null
-    },
-    "reproducibility": {
-      "status": "verified_both",
-      "commercial_use": "unknown",
-      "license_summary": "协议未明，商用前请核查"
-    },
-    "summary": {
-      "one_liner": "VisualFD-27k: Building：已核验代码或权重可获取。",
-      "pain_point": "Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently",
-      "core_method": [
-        "Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently",
-        "代码或权重已通过可复现校验"
-      ],
-      "param_vram": "论文未明确提及",
-      "inference_readiness": "ready_script",
-      "tags": [
-        "eval-benchmark",
-        "reasoning-alignment",
-        "rag-memory"
-      ],
-      "score": 3,
-      "score_reason": "已通过真开源校验"
-    },
-    "metrics": {
-      "hf_upvotes": 27,
-      "hot_score": 27.969
-    },
-    "abstract": "Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently. Yet large-scale open datasets that capture the continuous alignment between ongoing speech and evolving visual scenes remain scarce. To bridge this gap, we introduce VisualFD, a scalable framework for synthesizing audio-visual full-duplex dialogue from real-world videos. We curate videos suitable for sustained interaction from 1.7 million source videos and leverage 620K user personas to construct role-specific hierarchical visual contexts. Streaming Causal Vision-Speech Rollout then combines these contexts with synthesized speech timing to synchronize dialogue with the unfolding video, grounding each participant's decisions in what they have seen and heard so far. The resulting VisualFD-27k comprises 27.3K hours of full-duplex interaction across nearly 600K dialogues grounded in 300K real-world videos, with balanced coverage of Chinese and English. Beyond scale, VisualFD-27k captures how visual events reshape ongoing dialogue through interruptions and mid-utterance self-revisions. These behaviors occur in 80.8% of dialogues, with 95.5% of interruptions visually grounded. To evaluate this capability, we introduce VisualFD-Bench, a benchmark for visually grounded full-duplex interaction, and fine-tune MiniCPM-o 4.5 on VisualFD-27k. On our benchmark, the fine-tuned model better tracks evolving user intent (70% to 81%), alongside improved real-time self-revision capabilities, with gains in both success rate (8.16% to 15.31%) and revision quality (1.94 to 2.21). Beyond our benchmark, the model demonstrates strong cross-task generalization, improving accuracy across all four streaming video benchmarks (gains of 16.89% on OVO-Bench) and raising the overall score for speech-only full-duplex interaction on HumDial-FDBench by an average of 11.00 points across both languages."
   },
   {
     "id": "2612.46057",
@@ -710,7 +565,7 @@
       "Xun Yang"
     ],
     "published_date": "2026-12-29",
-    "fetched_at": "2027-01-01T07:54:19Z",
+    "fetched_at": "2027-01-02T07:32:31Z",
     "sources": [
       "hf_daily"
     ],
@@ -719,9 +574,9 @@
     "github": {
       "url": "https://github.com/BeierLab/NEO-Omni",
       "repo_full_name": "BeierLab/NEO-Omni",
-      "stars": 24,
+      "stars": 27,
       "forks": 0,
-      "star_velocity_daily": 2.667,
+      "star_velocity_daily": 2.7,
       "license_spdx": null,
       "has_inference_script": true,
       "code_files_count": 15,
@@ -768,157 +623,86 @@
     },
     "metrics": {
       "hf_upvotes": 9,
-      "hot_score": 26.987
+      "hot_score": 25.7
     },
     "abstract": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders, how to capture fine-grained temporal and semantic relationships within a native architecture remains underexplored. We introduce NEO-Omni, a native omni-modal model that enables cross-modal interactions to emerge directly from audio, visual, and textual tokens within a unified encoder-free backbone. We further interleave audio and video tokens in temporal order and extend Native RoPE to align them on a shared timeline. With an estimated 81B additional training tokens, NEO-Omni develops auditory perception from scratch through a progressive training recipe, advancing from speech-text alignment to general audio understanding and audio-visual reasoning. We evaluate NEO-Omni at two scales, 2B and 9B, across diverse multimodal tasks. NEO-Omni-9B outperforms the encoder-free Gemma 4 12B Unified on all 10 audio and audio-video understanding benchmarks by an average of 9.58 points. Even the compact NEO-Omni-2B surpasses it on 8 of 10 benchmarks, including all 6 audio-video benchmarks. NEO-Omni-9B also remains competitive with similarly sized encoder-based dense models, highlighting the potential of native omni-modal modeling."
   },
   {
-    "id": "2612.44359",
-    "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+    "id": "2612.48799",
+    "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
     "authors": [
-      "Xuanwang Zhang",
-      "Yuteng Han",
-      "Xinyu Liu",
-      "Junze Zhu",
-      "Kaiyuan Peng",
-      "Yumeng Zhang",
-      "Kunze Meng",
-      "Yanquan Chen",
-      "Mingyu Pei",
-      "Zheng Ma",
-      "Lewei Lu",
-      "Zhen Wu",
-      "Xinyu Dai"
+      "Minghong Cai",
+      "Zhenhao Yang",
+      "Kaixin Ding",
+      "Xiao Fu",
+      "Peiwen Sun",
+      "Yilei Jiang",
+      "Yuang Ai",
+      "Jiadi You",
+      "Xuyuan Xiong",
+      "Kaiqi Liu",
+      "Chuang Yu",
+      "Xiangyu Yue"
     ],
-    "published_date": "2026-12-29",
-    "fetched_at": "2027-01-01T07:54:07Z",
+    "published_date": "2026-12-30",
+    "fetched_at": "2027-01-02T07:32:38Z",
     "sources": [
       "hf_daily"
     ],
-    "arxiv_url": "https://arxiv.org/abs/2612.44359",
-    "hf_paper_url": "https://huggingface.co/papers/2612.44359",
+    "arxiv_url": "https://arxiv.org/abs/2612.48799",
+    "hf_paper_url": "https://huggingface.co/papers/2612.48799",
     "github": {
-      "url": "https://github.com/NJUNLP/webProgramBench",
-      "repo_full_name": "NJUNLP/webProgramBench",
-      "stars": 16,
-      "forks": 1,
-      "star_velocity_daily": 3.2,
-      "license_spdx": "MIT",
-      "has_inference_script": true,
-      "code_files_count": 802,
-      "verified": true,
-      "placeholder": false,
-      "pushed_at": "2026-12-29T10:50:41Z"
-    },
-    "huggingface": {
-      "models": [],
-      "datasets": [],
-      "spaces": [],
-      "has_weights": false,
-      "has_demo": false,
-      "verified": false,
-      "license": null
-    },
-    "reproducibility": {
-      "status": "verified_code",
-      "commercial_use": "yes",
-      "license_summary": "MIT（允许商用）"
-    },
-    "summary": {
-      "one_liner": "webProgramBench: Can Coding：已核验代码或权重可获取。",
-      "pain_point": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge",
-      "core_method": [
-        "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet buildin",
-        "代码或权重已通过可复现校验"
-      ],
-      "param_vram": "论文未明确提及",
-      "inference_readiness": "ready_script",
-      "tags": [
-        "eval-benchmark",
-        "agent-framework"
-      ],
-      "score": 3,
-      "score_reason": "已通过真开源校验"
-    },
-    "metrics": {
-      "hf_upvotes": 11,
-      "hot_score": 26.481
-    },
-    "abstract": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for shortcut solutions that pass evaluation. To address these limitations, we introduce webProgramBench, the first execution-based benchmark for evaluating whether LLMs can reconstruct real-world live applications from scratch through black-box interaction. webProgramBench requires agents to actively explore a live reference application and reconstruct its behavior in a deployable implementation, without access to its source code. To evaluate task performance, we introduce a novel cross-layer protocol that jointly verifies interface, service, and persistence behavior, preventing frontend-only mocks from passing. The benchmark comprises 40 real-world applications spanning six domains, with reference implementations totaling 18,510,582 lines of code. To scale this evaluation, our fully automated pipeline generates 14,302 verified executable tests with 526,229 assertions. Our experiments across five leading LLMs show that frontier LLMs remain far from complete real-world application reconstruction. None of the five models reaches the 95% test pass rate required for near-complete reconstruction on any application. Together, these results establish webProgramBench as a rigorous benchmark for measuring LLM capabilities in autonomous, closed-loop software engineering."
-  },
-  {
-    "id": "2612.47186",
-    "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
-    "authors": [
-      "Zijie Wu",
-      "Wenbo Hu",
-      "Wangbo Yu",
-      "Kunhao Liu",
-      "Menghan Xia",
-      "Ying Shan",
-      "Xiang Bai"
-    ],
-    "published_date": "2026-12-29",
-    "fetched_at": "2027-01-01T07:54:36Z",
-    "sources": [
-      "hf_daily"
-    ],
-    "arxiv_url": "https://arxiv.org/abs/2612.47186",
-    "hf_paper_url": "https://huggingface.co/papers/2612.47186",
-    "github": {
-      "url": "https://github.com/TencentARC/WorldBind",
-      "repo_full_name": "TencentARC/WorldBind",
+      "url": "https://github.com/onevfall/CineLong",
+      "repo_full_name": "onevfall/CineLong",
       "stars": 9,
-      "forks": 1,
+      "forks": 0,
       "star_velocity_daily": 4.5,
       "license_spdx": null,
       "has_inference_script": true,
-      "code_files_count": 171,
+      "code_files_count": 50,
       "verified": true,
       "placeholder": false,
-      "pushed_at": "2026-12-31T08:09:36Z"
+      "pushed_at": "2026-12-31T06:17:53Z"
     },
     "huggingface": {
       "models": [
-        "https://huggingface.co/TencentARC/WorldBind-Fast",
-        "https://huggingface.co/TencentARC/WorldBind-Base"
+        "https://huggingface.co/onevfall/CineLong"
       ],
       "datasets": [],
       "spaces": [
-        "https://huggingface.co/spaces/hugging-apps/worldbind"
+        "https://huggingface.co/spaces/hugging-apps/cinelong"
       ],
       "has_weights": true,
       "has_demo": true,
       "verified": true,
-      "license": "Apache-2.0"
+      "license": null
     },
     "reproducibility": {
       "status": "verified_both",
-      "commercial_use": "yes",
-      "license_summary": "Apache-2.0（允许商用）"
+      "commercial_use": "unknown",
+      "license_summary": "协议未明，商用前请核查"
     },
     "summary": {
-      "one_liner": "WorldBind: Surfel-Anchored：已核验代码或权重可获取。",
-      "pain_point": "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations",
+      "one_liner": "CineLong: Consistent：已核验代码或权重可获取。",
+      "pain_point": "Generating coherent long-form audio-visual narratives requires preserving character and scene identities while maintaining the continuity of motion and sound across shots",
       "core_method": [
-        "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observat",
+        "Generating coherent long-form audio-visual narratives requires preserving character and scene identities while maintaining the continuity of",
         "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "ready_script",
       "tags": [
         "rag-memory",
-        "reasoning-alignment",
-        "eval-benchmark"
+        "agent-framework"
       ],
       "score": 3,
       "score_reason": "已通过真开源校验"
     },
     "metrics": {
-      "hf_upvotes": 14,
-      "hot_score": 25.954
+      "hf_upvotes": 7,
+      "hot_score": 24.853
     },
-    "abstract": "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting, whereas retrieval-based memories lack consistent 3D surface alignment across novel views and accumulate drifted revisit observations that contaminate future rollouts. We present WorldBind, a video world model equipped with a hybrid surfel-anchored memory that couples explicit 3D surfel geometry with historical keyframe textures. Rather than relying on metric 3D alignment, our approach tracks surface correspondences in 2D space, updates 3D surfel geometry only when multi-view rays are consistent, and anchors appearance to trusted earlier keyframes, which are backward-warped through surfel depth to synthesize geometrically aligned conditioning views. Across controlled memory corruptions, multi-cycle revisits, and long-horizon roaming benchmarks, WorldBind suppresses closed-loop drift, maintains a compact memory footprint, and outperforms existing explicit 3D and retrieval-based systems."
+    "abstract": "Generating coherent long-form audio-visual narratives requires preserving character and scene identities while maintaining the continuity of motion and sound across shots. This calls for training data annotations that connect local events across a narrative and a memory mechanism that retrieves useful context from an expanding, imperfect generation history. To this end, we construct CineLong-709K, a long-video dataset comprising 708,794 videos totaling approximately 20k hours, with individual sequences lasting up to 148 seconds. Its global-to-local annotations link persistent identities to local events, dialogue, and cross-chunk dependencies. Building on this dataset, we propose CineLong, a framework for long-horizon audio-visual generation that combines long-term memory for recalling characters, voices, and scenes with short-term memory for continuing ongoing actions and speech. At inference, a Goal-Driven Memory Agent (GDMA) uses the target prompt to select relevant historical chunks and the most useful keyframe within each of their shots, retaining the associated audio as context. To improve robustness, Audio-Visual Error Recycling (AVER) introduces model-derived visual and acoustic errors into memory during training. On CineLong-Bench, CineLong outperforms existing baselines in subject and background recall, cross-chunk audio continuity, and script adherence, while maintaining competitive visual quality."
   },
   {
     "id": "2612.46094",
@@ -927,7 +711,7 @@
       "Ahmed Bahloul"
     ],
     "published_date": "2026-12-29",
-    "fetched_at": "2027-01-01T07:54:17Z",
+    "fetched_at": "2027-01-02T07:32:30Z",
     "sources": [
       "hf_daily"
     ],
@@ -936,9 +720,9 @@
     "github": {
       "url": "https://github.com/ahmedehabb/wsp-compiler",
       "repo_full_name": "ahmedehabb/wsp-compiler",
-      "stars": 17,
+      "stars": 19,
       "forks": 2,
-      "star_velocity_daily": 4.25,
+      "star_velocity_daily": 3.8,
       "license_spdx": "MIT",
       "has_inference_script": true,
       "code_files_count": 78,
@@ -978,8 +762,8 @@
       "score_reason": "已通过真开源校验"
     },
     "metrics": {
-      "hf_upvotes": 4,
-      "hot_score": 25.709
+      "hf_upvotes": 5,
+      "hot_score": 24.533
     },
     "abstract": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees. We introduce wsp-compiler, an open-source framework for deterministic weight-space programming that separates writing readable Python logic from generating PyTorch weights, using neither gradient descent nor LLM-written floats. From a compilation perspective, the main WSP tasks reduce to simple deterministic operations: splicing, fingerprinting, AST lowering, and pruning. On eight WeightBench tasks, wsp-compiler reaches a 0.962 mean score with zero interference and zero forward passes, outperforming frontier LLM baselines, while matching or exceeding prior baselines across six control and game benchmarks. Beyond existing benchmarks, the compiler produces formally verified looped Transformers (including exact A* search, plain Python programs, and a 3-layer RISC CPU) whose compiled FFN rules can be symbolically decompiled back into readable form. It further bridges compilation with gradient-based learning in both directions: backpropagating through frozen compiled planners so a small vision network learns obstacles and terrain without terrain labels, and compiling nonlinear backpropagation with momentum itself into a frozen Transformer's forward pass. Finally, extending splicing to a pretrained LLM (Qwen2.5-0.5B) yields a single-neuron safety LoRA that refuses 99% of unseen biosecurity prompts while leaving normal text generation intact."
   },
@@ -998,7 +782,7 @@
       "Bo Zheng"
     ],
     "published_date": "2026-12-30",
-    "fetched_at": "2027-01-01T07:54:06Z",
+    "fetched_at": "2027-01-02T07:32:21Z",
     "sources": [
       "hf_daily"
     ],
@@ -1007,9 +791,9 @@
     "github": {
       "url": "https://github.com/Zanue/Dropout-Forcing",
       "repo_full_name": "Zanue/Dropout-Forcing",
-      "stars": 10,
+      "stars": 11,
       "forks": 0,
-      "star_velocity_daily": 1.667,
+      "star_velocity_daily": 1.571,
       "license_spdx": "Apache-2.0",
       "has_inference_script": true,
       "code_files_count": 43,
@@ -1047,80 +831,10 @@
       "score_reason": "已通过真开源校验"
     },
     "metrics": {
-      "hf_upvotes": 6,
-      "hot_score": 24.597
+      "hf_upvotes": 9,
+      "hot_score": 23.805
     },
     "abstract": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization method for long-horizon video generation. Directly dropping a fixed subset of historical key-value (KV) tokens during training fails in practice: keeping the mask fixed across denoising steps permanently excludes the same historical tokens, while removing keys alters the softmax denominator and biases attention weights. To overcome both issues,  resamples random masks at each denoising step and replaces KV dropping with unbiased historical value dropout. It keeps all keys intact in the softmax to preserve original attention weights while applying standard inverted dropout exclusively to historical values, thereby preserving the expected attention output. Furthermore, we find that a model trained this way becomes naturally robust to incomplete history, allowing us to directly drop historical KV tokens at inference to both accelerate generation and further boost performance. Across Self Forcing, Causal Forcing, and LongLive,  consistently improves visual quality, motion dynamics, and temporal stability at 60- and 240-second horizons, while reducing per-chunk inference latency by 11.1\\%."
-  },
-  {
-    "id": "2612.47118",
-    "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
-    "authors": [
-      "Haowen Sun",
-      "Yiwei Zhang",
-      "Ruian Zeng",
-      "Yanran Zhang",
-      "Wenzhao Zheng",
-      "Jie Zhou",
-      "Yap-Peng Tan",
-      "Jiwen Lu"
-    ],
-    "published_date": "2026-12-29",
-    "fetched_at": "2027-01-01T07:54:43Z",
-    "sources": [
-      "hf_daily"
-    ],
-    "arxiv_url": "https://arxiv.org/abs/2612.47118",
-    "hf_paper_url": "https://huggingface.co/papers/2612.47118",
-    "github": {
-      "url": "https://github.com/sunboy0617/PanoExchange",
-      "repo_full_name": "sunboy0617/PanoExchange",
-      "stars": 28,
-      "forks": 3,
-      "star_velocity_daily": 0.438,
-      "license_spdx": null,
-      "has_inference_script": true,
-      "code_files_count": 308,
-      "verified": true,
-      "placeholder": false,
-      "pushed_at": "2026-12-30T04:14:00Z"
-    },
-    "huggingface": {
-      "models": [],
-      "datasets": [],
-      "spaces": [],
-      "has_weights": false,
-      "has_demo": false,
-      "verified": false,
-      "license": null
-    },
-    "reproducibility": {
-      "status": "verified_code",
-      "commercial_use": "unknown",
-      "license_summary": "协议未明，商用前请核查"
-    },
-    "summary": {
-      "one_liner": "PanoExchange: Consistent：已核验代码或权重可获取。",
-      "pain_point": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints",
-      "core_method": [
-        "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints",
-        "代码或权重已通过可复现校验"
-      ],
-      "param_vram": "论文未明确提及",
-      "inference_readiness": "ready_script",
-      "tags": [
-        "rag-memory",
-        "agent-framework",
-        "reasoning-alignment"
-      ],
-      "score": 3,
-      "score_reason": "已通过真开源校验"
-    },
-    "metrics": {
-      "hf_upvotes": 6,
-      "hot_score": 24.359
-    },
-    "abstract": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents' observations. We use panoramic video since it provides context in all viewing directions while retaining the 2D frame structure used by pretrained video generators. Based on this insight, we present PanoExchange, a two-stage framework for joint panoramic and perspective video generation. We first use depth-guided scene alignment to project the initial observations into a sparse panorama and complete it to initialize the shared panoramic state. During joint generation, we propose PanoExchange Attention for bidirectional feature exchange based on geometry-guided token correspondences, allowing the perspective streams to contribute local evidence and retrieve evolving panoramic context. We further construct the PanoXAgent dataset through an agentic pipeline, pairing synchronized perspective and panoramic videos with camera poses, actions, and text annotations across three levels of camera motion. Quantitative and qualitative results demonstrate the effectiveness of PanoExchange in generating high-quality multi-agent videos with improved consistency in jointly visible regions."
   },
   {
     "id": "2612.47693",
@@ -1130,7 +844,7 @@
       "Kyoung Mu Lee"
     ],
     "published_date": "2026-12-30",
-    "fetched_at": "2027-01-01T07:54:10Z",
+    "fetched_at": "2027-01-02T07:32:24Z",
     "sources": [
       "hf_daily"
     ],
@@ -1139,9 +853,9 @@
     "github": {
       "url": "https://github.com/dqj5182/ByteHand_RELEASE",
       "repo_full_name": "dqj5182/ByteHand_RELEASE",
-      "stars": 7,
+      "stars": 9,
       "forks": 1,
-      "star_velocity_daily": 7.0,
+      "star_velocity_daily": 4.5,
       "license_spdx": null,
       "has_inference_script": false,
       "code_files_count": 3,
@@ -1181,7 +895,7 @@
     },
     "metrics": {
       "hf_upvotes": 0,
-      "hot_score": 22.996
+      "hot_score": 21.212
     },
     "abstract": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of learned parameters, the space required to decode the weights and compute a prediction can itself account for a substantial fraction of a small model. We propose ByteHand, a method for 2D hand pose estimation from a single 64 X 64 RGB hand image. ByteHand predicts 21 joint locations under a shared storage budget for code and weights. To represent many hand orientations with few parameters, we reuse each appearance filter across rotations and reflections through circular correlation. We then score fingers individually and refine joint locations in local bone coordinates. On FreiHAND, PCK@0.1 measures the percentage of joints localized within 10% of the crop width. ByteHand scores 33.07% in 1,017 bytes and 55.44% in 16,374 bytes."
   },
@@ -1201,7 +915,7 @@
       "Yu Cheng"
     ],
     "published_date": "2026-12-29",
-    "fetched_at": "2027-01-01T07:54:34Z",
+    "fetched_at": "2027-01-02T07:32:43Z",
     "sources": [
       "hf_daily"
     ],
@@ -1210,9 +924,9 @@
     "github": {
       "url": "https://github.com/Lankshdj/Loop",
       "repo_full_name": "Lankshdj/Loop",
-      "stars": 6,
+      "stars": 7,
       "forks": 0,
-      "star_velocity_daily": 0.25,
+      "star_velocity_daily": 0.28,
       "license_spdx": null,
       "has_inference_script": true,
       "code_files_count": 245,
@@ -1258,7 +972,7 @@
     },
     "metrics": {
       "hf_upvotes": 21,
-      "hot_score": 21.64
+      "hot_score": 20.771
     },
     "abstract": "Looped Transformers repeatedly apply a shared block of layers per token, which inherently entails parameter reuse. Although recent looped LLMs report higher accuracy alongside shorter Chain-of-Thought (CoT) responses, prior studies do not isolate the effect of parameter reuse, leaving open whether parameter reuse itself yields these gains. Across six open-weight models under an identical long-CoT SFT setup, we test this directly by comparing weight-tied (Shared) pretrained looped models against their untied (Expanded) counterparts, alongside Vanilla, Shared-loop, and untied (Growth) variants on standard backbones. Our analysis observes no accuracy gain or CoT reduction from parameter reuse alone: when per-token computation is strictly matched, untied models outperform Shared in accuracy across all comparison pairs, produce shorter overall responses, and match or exceed its shortening on matched EOS-terminated common-correct traces. Contrary to the common intuition that parameter reuse itself shortens CoT, our results indicate that these accuracy gains and length reductions are driven by the compute scaling that typically accompanies looping. Further analysis of the shortened outputs shows that compute scaling reduces average CoT length primarily as a byproduct of accuracy gains, as long incorrect attempts flip into shorter correct solutions, while also yielding a smaller reduction on matched common-correct traces. Overall, parameter reuse itself yields no observed benefit beyond saving memory; rather, looping serves as a memory-efficient mechanism that delivers higher accuracy and shorter CoT through compute scaling."
   },
@@ -1280,7 +994,7 @@
       "Boyang Wang"
     ],
     "published_date": "2026-12-29",
-    "fetched_at": "2027-01-01T07:54:30Z",
+    "fetched_at": "2027-01-02T07:32:40Z",
     "sources": [
       "hf_daily"
     ],
@@ -1289,15 +1003,15 @@
     "github": {
       "url": "https://github.com/chenkangjie1123/Instant-RUA",
       "repo_full_name": "chenkangjie1123/Instant-RUA",
-      "stars": 7,
-      "forks": 0,
-      "star_velocity_daily": 2.333,
+      "stars": 8,
+      "forks": 1,
+      "star_velocity_daily": 2.0,
       "license_spdx": "Apache-2.0",
       "has_inference_script": true,
       "code_files_count": 23,
       "verified": true,
       "placeholder": false,
-      "pushed_at": "2027-01-01T06:32:08Z"
+      "pushed_at": "2027-01-02T06:54:37Z"
     },
     "huggingface": {
       "models": [],
@@ -1336,7 +1050,7 @@
     },
     "metrics": {
       "hf_upvotes": 2,
-      "hot_score": 21.136
+      "hot_score": 19.935
     },
     "abstract": "Robot-use agents (RUAs) reduce latency through speculative decoding or by overlapping inference with motion. Yet they may still plan the same task from scratch each time. Instant-RUA shifts the focus from faster reasoning to less reasoning. It reuses successful programs by aligning each contact independently and calls a language model when transfer or local repair fails. With a fixed library and geometric skills, it achieves 4.81x-19.02x speedups over Fast-RUA* across six simulation suites (8.44x pooled) and raises success from 82.6% to 95.9%. On LIBERO, it delivers 2.70x-32.14x speedups over nine RUA baselines while maintaining task success comparable to the state of the art. In a separate test, the robot builds its library online. Including first visits, it achieves a 3.70x speedup over Fast-RUA* with only a slight drop in success from 95.8% to 95.1%. Speedups use wall time on shared successes. We will release our code at https://github.com/chenkangjie1123/Instant-RUA."
   },
@@ -1361,7 +1075,7 @@
       "Shanghang Zhang"
     ],
     "published_date": "2026-12-30",
-    "fetched_at": "2027-01-01T07:54:33Z",
+    "fetched_at": "2027-01-02T07:32:42Z",
     "sources": [
       "hf_daily"
     ],
@@ -1372,7 +1086,7 @@
       "repo_full_name": "tower-benchmark/TOWER",
       "stars": 5,
       "forks": 0,
-      "star_velocity_daily": 0.106,
+      "star_velocity_daily": 0.104,
       "license_spdx": "Apache-2.0",
       "has_inference_script": true,
       "code_files_count": 360,
@@ -1417,8 +1131,8 @@
       "score_reason": "已通过真开源校验"
     },
     "metrics": {
-      "hf_upvotes": 5,
-      "hot_score": 19.852
+      "hf_upvotes": 6,
+      "hot_score": 18.836
     },
     "abstract": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly coupled. We introduce TOWER, a physically grounded benchmark for contact-rich, long-horizon bimanual manipulation, in which actions alter object contacts, structural stability, and the feasibility of subsequent interactions. Built on repeatable Jenga structures, TOWER defines six configurable task families spanning bimanual coordination and tool use across twelve two- and three-layer configurations, with 6,000 teleoperated real and 6,000 scripted simulated demonstrations. A measurement-grounded Real2Sim pipeline calibrates scene geometry, camera views, robot dynamics, and contact friction to construct aligned simulated counterparts for scalable evaluation. Evaluating four policy architectures across 48 paired real-sim settings (960 human-scored rollouts), our progress and disturbance metrics uncover substantial partial completion (11.9%-77.5%) hidden by zero binary task success, lower progress in five of six tasks at greater height, and strong real-sim correspondence (Pearson r = 0.880, normalized MMRV 0.1217). TOWER provides a unified, reproducible testbed for studying how policies respond to interaction-induced structural change and supports systematic policy evaluation across reality and simulation. Project materials are available at https://tower-benchmark.com."
   },
@@ -1435,7 +1149,7 @@
       "Diego Marcos"
     ],
     "published_date": "2026-12-30",
-    "fetched_at": "2027-01-01T07:54:25Z",
+    "fetched_at": "2027-01-02T07:32:36Z",
     "sources": [
       "hf_daily"
     ],
@@ -1446,13 +1160,13 @@
       "repo_full_name": "NoeFlandre/PAMPA",
       "stars": 4,
       "forks": 0,
-      "star_velocity_daily": 0.058,
+      "star_velocity_daily": 0.057,
       "license_spdx": "MIT",
       "has_inference_script": true,
-      "code_files_count": 841,
+      "code_files_count": 857,
       "verified": true,
       "placeholder": false,
-      "pushed_at": "2027-01-01T04:23:22Z"
+      "pushed_at": "2027-01-02T04:32:00Z"
     },
     "huggingface": {
       "models": [],
@@ -1494,93 +1208,9 @@
     },
     "metrics": {
       "hf_upvotes": 7,
-      "hot_score": 19.668
+      "hot_score": 18.397
     },
     "abstract": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their vocabulary and geographic coverage. We introduce PAMPA, an open, multilingual release of 118M geolocated texts describing the Earth's surface. Its first component is a corpus of 99.9M sentences in 88 languages tied to 2.60M OpenStreetMap polygons, drawn from websites, Wikipedia and Wikivoyage articles along with mappers' descriptions. All sentences carry two land-use relevance labels from two small language models, chosen on a human-annotated benchmark, together with an English translation when not already in English and an embedding when the sentence is relevant for land use. Its second component describes 8.9M geotagged photos from eight online platforms through 17.8M captions from two vision-language models, along with their embeddings. On a spatially held-out set, text predicts EUNIS habitats and ESA WorldCover classes better than baselines that ignore the text in most settings considered. We also find that sentences labeled as relevant for land use carry more signal than others while translating text barely impacts performance. PAMPA is designed as a training dataset for geospatial VLMs with a broader open vocabulary and geographic coverage than existing datasets."
-  },
-  {
-    "id": "2612.43824",
-    "title": "BlenderWorks: Can Multimodal Agents Do Real Work in Blender?",
-    "authors": [
-      "Tianfei Ren",
-      "Minhao Jing",
-      "Haodong Li",
-      "Yiran Zhu",
-      "Zhen Fang",
-      "Bo Zhao",
-      "Xiuyang Wu",
-      "Chenxi Sun",
-      "Hai Huang",
-      "Yan Feng",
-      "Hengyi Wang",
-      "Xinge Peng",
-      "Yongxuan Lv",
-      "Ruibing Wang",
-      "Yuzhu Wang",
-      "Yao Zhang",
-      "Lin Chen",
-      "Zehui Chen",
-      "Jie Huang",
-      "Feng Zhao"
-    ],
-    "published_date": "2026-12-27",
-    "fetched_at": "2027-01-01T07:54:38Z",
-    "sources": [
-      "hf_daily"
-    ],
-    "arxiv_url": "https://arxiv.org/abs/2612.43824",
-    "hf_paper_url": "https://huggingface.co/papers/2612.43824",
-    "github": {
-      "url": "https://github.com/nopnor/BlenderWorks",
-      "repo_full_name": "nopnor/BlenderWorks",
-      "stars": 6,
-      "forks": 0,
-      "star_velocity_daily": 1.5,
-      "license_spdx": null,
-      "has_inference_script": false,
-      "code_files_count": 11,
-      "verified": true,
-      "placeholder": false,
-      "pushed_at": "2026-12-29T07:21:04Z"
-    },
-    "huggingface": {
-      "models": [],
-      "datasets": [
-        "https://huggingface.co/datasets/rentianfei122/BlenderWorks"
-      ],
-      "spaces": [],
-      "has_weights": false,
-      "has_demo": false,
-      "verified": false,
-      "license": null
-    },
-    "reproducibility": {
-      "status": "verified_code",
-      "commercial_use": "unknown",
-      "license_summary": "协议未明，商用前请核查"
-    },
-    "summary": {
-      "one_liner": "BlenderWorks: Can：已核验代码或权重可获取。",
-      "pain_point": "Multimodal coding agents can already generate plausible 3D assets and scenes in Blender, but whether they can handle real production work remains unclear",
-      "core_method": [
-        "Multimodal coding agents can already generate plausible 3D assets and scenes in Blender, but whether they can handle real production work re",
-        "代码或权重已通过可复现校验"
-      ],
-      "param_vram": "论文未明确提及",
-      "inference_readiness": "code_only",
-      "tags": [
-        "llm-architecture",
-        "eval-benchmark",
-        "agent-framework"
-      ],
-      "score": 3,
-      "score_reason": "已通过真开源校验"
-    },
-    "metrics": {
-      "hf_upvotes": 5,
-      "hot_score": 18.764
-    },
-    "abstract": "Multimodal coding agents can already generate plausible 3D assets and scenes in Blender, but whether they can handle real production work remains unclear. A working 3D project is far more than a convincing render: favorable camera angles can hide geometric errors, non-rigid motion, or unintended edits to intact components. We introduce BlenderWorks, a benchmark grounded in real engineering practice for end-to-end 3D work in Blender. Comprising 67 tasks curated from measured drawings, technical manuals, and patents, it spans three core workflows: from-scratch construction (Build), procedural and driven animation (Animate), and scene diagnosis and repair (Revise). To verify open-ended scenes with exact 3D precision, we propose a two-stage Bind-then-Probe protocol: a Bind stage maps custom-named objects and hierarchies to semantic parts; a Probe stage then runs 505 executable checks on 3D geometry, kinematics, baseline preservation, and orthographic form. Benchmarking 8 frontier models shows that GPT-6.2 Sol leads at 81.4%, followed by GPT-6.1 Sol (79.6%) and Kimi K3.1 Pro (71.5%). However, even the strongest models solve fewer than half of the tasks completely (49.3%), struggling with cross-view 3D coherence, rigid-body motion, and non-destructive editing. By separating plausible visuals from working deliverables, BlenderWorks offers a diagnostic testbed for reliable 3D engineering."
   },
   {
     "id": "2612.48191",
@@ -1595,7 +1225,7 @@
       "Xiaonan Wang"
     ],
     "published_date": "2026-12-30",
-    "fetched_at": "2027-01-01T07:54:09Z",
+    "fetched_at": "2027-01-02T07:32:24Z",
     "sources": [
       "hf_daily"
     ],
@@ -1604,7 +1234,7 @@
     "github": {
       "url": "https://github.com/littlepeachs/CatPass",
       "repo_full_name": "littlepeachs/CatPass",
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
       "star_velocity_daily": 1.0,
       "license_spdx": null,
@@ -1648,152 +1278,222 @@
       "score_reason": "已通过真开源校验"
     },
     "metrics": {
-      "hf_upvotes": 4,
-      "hot_score": 17.575
+      "hf_upvotes": 5,
+      "hot_score": 18.003
     },
     "abstract": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a physics-in-the-loop generative framework trained on CatPass-239k, comprising 239,000 periodic climbing-image nudged elastic band (CI-NEB) pathways spanning 3,296 exposed intermetallic facets, four adsorption-site modes, 88 templates, and 55 elements. Extending weight-tied looping from reasoning and structural-biology transformers, CatPass-Unified (13.26M parameters) runs two flow-matching passes through one shared O(3)-equivariant (l_max = 2) Flow-DiT backbone, querying a frozen interatomic potential between passes so online forces resolve metallic geometry-energy decoupling, lowering validation median barrier error from 0.335 to 0.106 eV across passes and to 0.050 eV after single-step refinement. By pairing 3D saddle physics with ~100 ms throughput, CatPass-Unified expands the accuracy-speed Pareto frontier, achieving 0.070 eV four-domain out-of-distribution median error (44.0% lower MAE and 69.7% lower MedAE than the best direct predictor), 0.125 eV zero-shot error on external DFT pathways, and 609-fold screening speedup over historical CI-NEB production. Across 64 panels, multi-site CatPass-Unified recovers 90.2% of lowest-barrier catalysts at a 20% budget, orders multistep networks (Spearman rho = 0.926-0.980), reproduces selected literature DFT rankings, ranks Ni55Co10Fe35 first among tested oxygen-evolution alloys, and retrieves all three leading methane-cracking catalysts in the Top 50 of 783 candidates (rho = +0.850 across nine tested catalysts)."
   },
   {
-    "id": "2612.44220",
-    "title": "Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention",
+    "id": "2612.49973",
+    "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
     "authors": [
-      "Jun-Chuan Chiew",
-      "Ching-Chun Huang",
-      "Chien-Yi Wang",
-      "Yi-Hsuan Tsai",
-      "Wei-Chen Chiu"
+      "Cai Xu",
+      "Zheyuan Yang",
+      "Yilun Zhao"
     ],
-    "published_date": "2026-12-28",
-    "fetched_at": "2027-01-01T07:54:41Z",
+    "published_date": "2026-12-31",
+    "fetched_at": "2027-01-02T07:32:18Z",
     "sources": [
       "hf_daily"
     ],
-    "arxiv_url": "https://arxiv.org/abs/2612.44220",
-    "hf_paper_url": "https://huggingface.co/papers/2612.44220",
+    "arxiv_url": "https://arxiv.org/abs/2612.49973",
+    "hf_paper_url": "https://huggingface.co/papers/2612.49973",
     "github": {
-      "url": "https://github.com/kyoyachuan/CATI",
-      "repo_full_name": "kyoyachuan/CATI",
-      "stars": 3,
-      "forks": 0,
-      "star_velocity_daily": 0.045,
-      "license_spdx": "MIT",
+      "url": "https://github.com/SlowGuess/Abforge",
+      "repo_full_name": "SlowGuess/Abforge",
+      "stars": 0,
+      "forks": 1,
+      "star_velocity_daily": 0.0,
+      "license_spdx": "Apache-2.0",
       "has_inference_script": true,
-      "code_files_count": 149,
+      "code_files_count": 381,
       "verified": true,
       "placeholder": false,
-      "pushed_at": "2026-12-29T09:50:33Z"
+      "pushed_at": "2027-01-02T04:04:27Z"
     },
     "huggingface": {
       "models": [
-        "https://huggingface.co/kyoyachuan/MISA_CATI"
+        "https://huggingface.co/SlowGuess/ABForge-Qwen3-8B-Task1",
+        "https://huggingface.co/SlowGuess/ABForge-Qwen3-8B-Task2",
+        "https://huggingface.co/SlowGuess/ABForge-Qwen3-8B-RL",
+        "https://huggingface.co/SlowGuess/ABForge-Qwen3-8B"
       ],
       "datasets": [
-        "https://huggingface.co/datasets/kyoyachuan/CATI_audio"
+        "https://huggingface.co/datasets/SlowGuess/abforge-data"
       ],
-      "spaces": [],
-      "has_weights": false,
+      "spaces": [
+        "https://huggingface.co/spaces/tardellirs/paper-pulse"
+      ],
+      "has_weights": true,
       "has_demo": false,
-      "verified": false,
+      "verified": true,
       "license": "Apache-2.0"
     },
     "reproducibility": {
-      "status": "verified_code",
+      "status": "verified_both",
       "commercial_use": "yes",
-      "license_summary": "MIT / Apache-2.0（允许商用）"
+      "license_summary": "Apache-2.0 / Apache-2.0（允许商用）"
     },
     "summary": {
-      "one_liner": "Improving Audio Grounding：已核验代码或权重可获取。",
-      "pain_point": "Referring Audio-Visual Segmentation (Ref-AVS) aims to segment object described by natural-language expressions in audio-visual scenes",
+      "one_liner": "ABForge: Advancing：已核验代码或权重可获取。",
+      "pain_point": "Ablation studies test which components of a method are responsible for its results",
       "core_method": [
-        "Referring Audio-Visual Segmentation (Ref-AVS) aims to segment object described by natural-language expressions in audio-visual scenes",
+        "Ablation studies test which components of a method are responsible for its results",
         "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "ready_script",
       "tags": [
         "reasoning-alignment",
-        "llm-architecture"
-      ],
-      "score": 3,
-      "score_reason": "已通过真开源校验"
-    },
-    "metrics": {
-      "hf_upvotes": 2,
-      "hot_score": 14.998
-    },
-    "abstract": "Referring Audio-Visual Segmentation (Ref-AVS) aims to segment object described by natural-language expressions in audio-visual scenes. A central challenge is audio grounding: even when expressions require acoustic evidence (e.g., the loudest sounding object), models may ignore audio by simply exploiting spurious visual-text correlations. To mitigate shortcut learning in Ref-AVS, we propose CATI, a data-centric counterfactual augmentation pipeline that re-pairs acoustic states with matched expressions via Counterfactual Audio-Text Intervention with three functional stages: isolating sound sources, intervening on acoustic attributes (e.g., volume), and recombining them with matched expressions to form counterfactual training samples. This process is designed to reduce reliance on spurious visual-text shortcuts by generating intervention-inspired training samples. To learn from the intervened data without sacrificing performance on standard tasks, we propose MISA, an audio-video MLLM-based segmentation framework. MISA aligns acoustic representations with language instructions, ensuring sensitivity to subtle acoustic cues in counterfactual scenarios while preserving robust multimodal behavior. To diagnose modality reliance, we introduce C-Ref-AVSBench, which splits test expressions into Audio-Centric, AV-Grounded, and Visual-Centric subsets. Experiments show that CATI and MISA consistently improve Audio-Centric performance, indicating more reliable use of the audio modality. Because a counterfactual pair requires several concurrent separable sources, the gains concentrate in the categories where such scenes are common, without degrading the other subsets. Project page: https://kyoyachuan.github.io/CATI/."
-  },
-  {
-    "id": "2612.47240",
-    "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
-    "authors": [
-      "Faisal Ladhak",
-      "Shantanu Acharya",
-      "Adi Renduchintala",
-      "Brian Chmiel",
-      "Santiago Akle Serano",
-      "Simeng Sun",
-      "Krishna C Puvvada",
-      "Boris Ginsburg"
-    ],
-    "published_date": "2026-12-29",
-    "fetched_at": "2027-01-01T07:54:42Z",
-    "sources": [
-      "hf_daily"
-    ],
-    "arxiv_url": "https://arxiv.org/abs/2612.47240",
-    "hf_paper_url": "https://huggingface.co/papers/2612.47240",
-    "github": null,
-    "huggingface": {
-      "models": [
-        "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-        "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
-        "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
-        "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF"
-      ],
-      "datasets": [],
-      "spaces": [
-        "https://huggingface.co/spaces/VIDraft/AI-Model-Market",
-        "https://huggingface.co/spaces/paulccg/which-gguf",
-        "https://huggingface.co/spaces/Rights4AI/AI-Model-Market",
-        "https://huggingface.co/spaces/ginigen-ai/edge-ai-news",
-        "https://huggingface.co/spaces/paulccg/nemotron-dory2-gguf",
-        "https://huggingface.co/spaces/dev72372672/which-gguf-quant-fits-my-gpu",
-        "https://huggingface.co/spaces/safrano9999/dory-2-0-4b",
-        "https://huggingface.co/spaces/apathy-exe/NVIDIA-Nemotron-Labs-Dory2.0-4B"
-      ],
-      "has_weights": true,
-      "has_demo": false,
-      "verified": true,
-      "license": null
-    },
-    "reproducibility": {
-      "status": "verified_weights",
-      "commercial_use": "unknown",
-      "license_summary": "协议未明，商用前请核查"
-    },
-    "summary": {
-      "one_liner": "Dory2.0 4B: A Looped：已核验代码或权重可获取。",
-      "pain_point": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token",
-      "core_method": [
-        "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token",
-        "代码或权重已通过可复现校验"
-      ],
-      "param_vram": "论文未明确提及",
-      "inference_readiness": "weights_only",
-      "tags": [
-        "rag-memory",
-        "inference-opt",
         "eval-benchmark"
       ],
       "score": 3,
       "score_reason": "已通过真开源校验"
     },
     "metrics": {
-      "hf_upvotes": 11,
-      "hot_score": 14.029
+      "hf_upvotes": 28,
+      "hot_score": 16.648
     },
-    "abstract": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding parameters. Its looping mechanism includes an adaptive-delta update that learns how far each token's hidden state moves in each loop, and loop conditioning that tells the recurrent block its position within the requested loop count. We also introduce depth distillation, a post-training stage in which the model at more loops serves as a teacher for itself at fewer loops, improving the average score at every loop count, with the largest gain at one loop. Across 13 benchmarks, increasing the loop count from one to four raises Dory2.0's average score from 43.3 to 58.6, on par with a model that has almost 9x as many total parameters, while reducing output length by 44%. To improve inference efficiency, we apply last-loop KV caching, which keeps attention KV memory at its one-loop size, and self-speculative decoding, which achieves up to 1.78x the decode throughput of standard four-loop decoding using the same checkpoint. We release Dory2.0 weights in BF16, NVFP4, and GGUF formats."
+    "abstract": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ablation specifications from papers, recovering the baselines and protocols that ablation sections leave out, and synthesizes reasoning traces with an audit loop: a generator that sees only the task input drafts an answer, and an auditor that sees the full paper critiques it. We train Qwen-3-8B on these traces with SFT and then GRPO with task-specific rewards, yielding ABForge-8B. To evaluate both tasks, we introduce Ablation-Eval, a benchmark of 1,000 expert-annotated instances with target-specific rubrics. On a 200-instance evaluation subset, ABForge-8B improves objective identification from 45.8 to 59.2 and experiment synthesis from 51.8 to 67.8, outperforming all evaluated open-source models released before it, including much larger ones. It also improves over the base model on the external AbGen and AblationBench benchmarks. Removing the audit loop lowers experiment synthesis by 10.3 points. These results point to paper-grounded post-training as a path toward LLMs that design reliable experiments."
+  },
+  {
+    "id": "2612.47348",
+    "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+    "authors": [
+      "Yuen Chen",
+      "Hari Sundaram",
+      "Han Zhao"
+    ],
+    "published_date": "2026-12-29",
+    "fetched_at": "2027-01-02T07:32:19Z",
+    "sources": [
+      "hf_daily"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.47348",
+    "hf_paper_url": "https://huggingface.co/papers/2612.47348",
+    "github": {
+      "url": "https://github.com/chenyuen0103/causalmix-benchmark",
+      "repo_full_name": "chenyuen0103/causalmix-benchmark",
+      "stars": 1,
+      "forks": 0,
+      "star_velocity_daily": 0.059,
+      "license_spdx": "MIT",
+      "has_inference_script": false,
+      "code_files_count": 30,
+      "verified": true,
+      "placeholder": false,
+      "pushed_at": "2027-01-01T00:26:04Z"
+    },
+    "huggingface": {
+      "models": [],
+      "datasets": [
+        "https://huggingface.co/datasets/chenyuen0103/causalmixv1"
+      ],
+      "spaces": [
+        "https://huggingface.co/spaces/chenyuen0103/causalmix"
+      ],
+      "has_weights": false,
+      "has_demo": false,
+      "verified": true,
+      "license": null
+    },
+    "reproducibility": {
+      "status": "verified_both",
+      "commercial_use": "yes",
+      "license_summary": "MIT（允许商用）"
+    },
+    "summary": {
+      "one_liner": "CausalMix: Benchmarking：已核验代码或权重可获取。",
+      "pain_point": "Classical causal discovery methods infer structure from numerical data",
+      "core_method": [
+        "Classical causal discovery methods infer structure from numerical data",
+        "代码或权重已通过可复现校验"
+      ],
+      "param_vram": "论文未明确提及",
+      "inference_readiness": "code_only",
+      "tags": [
+        "eval-benchmark",
+        "small-local-llm",
+        "reasoning-alignment"
+      ],
+      "score": 3,
+      "score_reason": "已通过真开源校验"
+    },
+    "metrics": {
+      "hf_upvotes": 3,
+      "hot_score": 13.508
+    },
+    "abstract": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the model used. We formalize hybrid causal discovery as graph recovery from semantic information, numerical evidence, or both. To measure the contribution of each source, we introduce CausalMix, a simulation and evaluation suite that lets us vary one source while holding the other fixed.\n  We benchmark seven LLMs on 31 causal graphs. Adding samples to metadata raises GPT-6-Astra's mean directed-edge F_1 from 53.32% to 62.63%, above the 59.48% achieved by GIES, the strongest data-only method evaluated on every graph. On the 21 graphs where both methods use the same full sample budget, GPT-6-Astra trails GIES with metadata alone (59.18% versus 69.61%) but outperforms it with samples (74.65%). GPT-6-Astra leads on small graphs and rivals classical methods on mid-sized graphs. Its accuracy drops sharply on large graphs, where only one of 11 full-budget prompts fits its context window.\n  To understand how GPT-6-Astra uses numerical evidence, we examine its predictions when labels are hidden or misleading. With anonymous labels, interventional samples help GPT-6-Astra distinguish cause from effect. When we change causal relationships but keep variable names fixed, GPT-6-Astra rejects most obsolete edges yet recovers only 52.13% of new edges. These findings motivate four open problems in building models that can reason over large datasets and recognize when numerical evidence warrants revising prior knowledge."
+  },
+  {
+    "id": "2612.39189",
+    "title": "MetaEnv: Learning to Build an Agent-Native World",
+    "authors": [
+      "Zihao Li",
+      "Sirui Chen",
+      "Xuying Ning",
+      "Tianxin Wei",
+      "Xiyuan Yang",
+      "Jingrui He"
+    ],
+    "published_date": "2026-12-23",
+    "fetched_at": "2027-01-02T07:32:18Z",
+    "sources": [
+      "hf_daily"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.39189",
+    "hf_paper_url": "https://huggingface.co/papers/2612.39189",
+    "github": {
+      "url": "https://github.com/Violet24K/MetaEnv",
+      "repo_full_name": "Violet24K/MetaEnv",
+      "stars": 1,
+      "forks": 0,
+      "star_velocity_daily": 0.083,
+      "license_spdx": "Apache-2.0",
+      "has_inference_script": false,
+      "code_files_count": 85,
+      "verified": true,
+      "placeholder": false,
+      "pushed_at": "2026-12-23T02:57:17Z"
+    },
+    "huggingface": {
+      "models": [],
+      "datasets": [],
+      "spaces": [
+        "https://huggingface.co/spaces/tardellirs/paper-pulse"
+      ],
+      "has_weights": false,
+      "has_demo": false,
+      "verified": false,
+      "license": null
+    },
+    "reproducibility": {
+      "status": "verified_code",
+      "commercial_use": "yes",
+      "license_summary": "Apache-2.0（允许商用）"
+    },
+    "summary": {
+      "one_liner": "MetaEnv: Learning to Build：已核验代码或权重可获取。",
+      "pain_point": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents",
+      "core_method": [
+        "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents",
+        "代码或权重已通过可复现校验"
+      ],
+      "param_vram": "论文未明确提及",
+      "inference_readiness": "code_only",
+      "tags": [
+        "eval-benchmark",
+        "agent-framework",
+        "rag-memory"
+      ],
+      "score": 3,
+      "score_reason": "已通过真开源校验"
+    },
+    "metrics": {
+      "hf_upvotes": 47,
+      "hot_score": 12.944
+    },
+    "abstract": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraints of AI agents. As an initial step toward realizing this paradigm in existing human-oriented environments, we introduce MetaEnv, an experience-guided framework that uses shared human-centered conventions to motivate experience transfer across environments. MetaEnv draws on adaptation experience at two complementary levels: it distills general principles reflecting differences between agents and humans in their capabilities and constraints, and retrieves environment-specific experiences based on similarity to the target environment, combining experience with local exploration to construct environment-specific adapters. Theoretically, we analyze the gain from experience transfer and the expressiveness of MetaEnv adapters. We evaluate MetaEnv across a diverse set of benchmarks spanning various real-world scenarios. Compared with a range of baselines, MetaEnv consistently achieves state-of-the-art performance."
   },
   {
     "id": "2612.35352",
@@ -1804,7 +1504,7 @@
       "Yang Gao"
     ],
     "published_date": "2026-12-21",
-    "fetched_at": "2027-01-01T07:54:16Z",
+    "fetched_at": "2027-01-02T07:32:29Z",
     "sources": [
       "hf_daily"
     ],
@@ -1815,7 +1515,7 @@
       "repo_full_name": "robovif/robovif",
       "stars": 8,
       "forks": 0,
-      "star_velocity_daily": 0.381,
+      "star_velocity_daily": 0.364,
       "license_spdx": "MIT",
       "has_inference_script": true,
       "code_files_count": 426,
@@ -1860,9 +1560,132 @@
     },
     "metrics": {
       "hf_upvotes": 1,
-      "hot_score": 12.184
+      "hot_score": 11.666
     },
     "abstract": "A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cumbersome to express in words. We formally study visual instruction following (VIF): inferring the task requirements conveyed by a visual demonstration and fulfilling them in the agent's own environment. A robot can complete a familiar task without following the demonstration at all. The real test is whether changing the demonstration changes its behavior as intended---and whether that intent survives a change of scene. This calls for a benchmark that systematically varies both visual instructions and execution environments. We therefore introduce RoboVIF, a benchmark designed to put these abilities to the test across diverse robotic manipulation tasks. RoboVIF covers 22 robotic manipulation families of tasks, with over 10M distinct missions. By design, we pair each execution environment with multiple distinct visual instructions that specify different missions, so RoboVIF tests whether a policy follows the specified intent rather than relying on environment cues. RoboVIF also enables the robotics community to separately evaluate generalization to unseen environments and to missions not encountered during training. With evaluations of representative robot policies, RoboVIF provides the community with a shared testbed for advancing visual instruction following toward more general embodied intelligence."
+  },
+  {
+    "id": "2612.48018",
+    "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+    "authors": [
+      "Arya Fayyazi",
+      "Saeid Shokoufa",
+      "Seyedarmin Azizi",
+      "Erfan Baghaei Portaghloo",
+      "Mehdi Kamal",
+      "Massoud Pedram"
+    ],
+    "published_date": "2026-12-30",
+    "fetched_at": "2027-01-02T07:32:17Z",
+    "sources": [
+      "hf_daily"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.48018",
+    "hf_paper_url": "https://huggingface.co/papers/2612.48018",
+    "github": null,
+    "huggingface": {
+      "models": [],
+      "datasets": [
+        "https://huggingface.co/datasets/Afayyazi/RII-benchmarks"
+      ],
+      "spaces": [],
+      "has_weights": false,
+      "has_demo": false,
+      "verified": true,
+      "license": null
+    },
+    "reproducibility": {
+      "status": "verified_weights",
+      "commercial_use": "unknown",
+      "license_summary": "协议未明，商用前请核查"
+    },
+    "summary": {
+      "one_liner": "Remembering Can Cause：已核验代码或权重可获取。",
+      "pain_point": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one",
+      "core_method": [
+        "When a fact changes within a text, a language model should give the latest value, but it often gives an old one",
+        "代码或权重已通过可复现校验"
+      ],
+      "param_vram": "论文未明确提及",
+      "inference_readiness": "code_only",
+      "tags": [
+        "rag-memory",
+        "small-local-llm",
+        "eval-benchmark"
+      ],
+      "score": 3,
+      "score_reason": "已通过真开源校验"
+    },
+    "metrics": {
+      "hf_upvotes": 1,
+      "hot_score": 10.891
+    },
+    "abstract": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the competing memories that it brings up. We turn this principle into retrieval-induced inhibition (RII), a change to the attention of a trained model that needs no further training and no labels. Some attention heads look back at what followed the current words when they last appeared. While the model reads, RII records what these heads look at, and then lowers later attention to it. When every key in a list is updated 24 times, accuracy rises from 0.017 to 0.733 for Qwen2.5-7B and from 0.457 to 0.664 for Qwen2.5-72B. On questions about revised facts, RII improves ten of fourteen models, by up to 0.48. The gains extend to paraphrased updates and to benchmarks made by others, and exceed those of published training-free methods. The cost falls on valid facts that resemble the changed ones. A check without labels warns of models in which RII would also inhibit current values. Code: https://github.com/AryaFayyazi/RII."
+  },
+  {
+    "id": "2612.49042",
+    "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+    "authors": [
+      "Zihan Chen",
+      "Di Zhu",
+      "Zixuan Li",
+      "Lei Nico Zheng"
+    ],
+    "published_date": "2026-12-30",
+    "fetched_at": "2027-01-02T07:32:25Z",
+    "sources": [
+      "hf_daily"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.49042",
+    "hf_paper_url": "https://huggingface.co/papers/2612.49042",
+    "github": {
+      "url": "https://github.com/ZihanChen1995/asking-or-confirming",
+      "repo_full_name": "ZihanChen1995/asking-or-confirming",
+      "stars": 0,
+      "forks": 0,
+      "star_velocity_daily": 0.0,
+      "license_spdx": "MIT",
+      "has_inference_script": false,
+      "code_files_count": 8,
+      "verified": true,
+      "placeholder": false,
+      "pushed_at": "2027-01-02T01:01:51Z"
+    },
+    "huggingface": {
+      "models": [],
+      "datasets": [],
+      "spaces": [],
+      "has_weights": false,
+      "has_demo": false,
+      "verified": false,
+      "license": null
+    },
+    "reproducibility": {
+      "status": "verified_code",
+      "commercial_use": "yes",
+      "license_summary": "MIT（允许商用）"
+    },
+    "summary": {
+      "one_liner": "Asking or Confirming? How：已核验代码或权重可获取。",
+      "pain_point": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified",
+      "core_method": [
+        "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified",
+        "代码或权重已通过可复现校验"
+      ],
+      "param_vram": "论文未明确提及",
+      "inference_readiness": "code_only",
+      "tags": [
+        "eval-benchmark",
+        "agent-framework"
+      ],
+      "score": 3,
+      "score_reason": "已通过真开源校验"
+    },
+    "metrics": {
+      "hf_upvotes": 1,
+      "hot_score": 10.891
+    },
+    "abstract": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first option in 59% of the questions. They answer something else in 31% and leave 10% open. For general users, the three shares are 33%, 46% and 21%. We then give a sample of the same questions to LLM-based user simulators. People often leave the menu: they type their own answer or give none. Developers do so in 17% of the sampled questions and general users in 34%. Three Claude models acting as the user do so in at most 4%, even when told how often people do. This accounts for most of their surplus of first options. Once on the menu, Claude Opus 5.6 takes the first option about as often as people. The assistant bias of simulated users looks like siding with the agent, but it is mostly a user who never walks away. Asked for probabilities instead of an answer, Opus predicts which option a person will take better than fixed answer rates do. When an agent asks several questions at once, people mostly leave or keep the menu for all of them. A user simulator should therefore decide about the menu first, mostly once for all questions asked together, and only then choose options. The probabilities also rank an agent's interruptions by how likely a different answer is. Skipping the lowest-ranked quarter keeps 91% (developers) and 85% (general users) of those with a different answer. Evaluations with simulated users should report two baselines that need no model: the first-option rule and fixed answer rates."
   },
   {
     "id": "2612.45616",
@@ -1871,7 +1694,7 @@
       "Bahiskara Ananda Arryanto"
     ],
     "published_date": "2026-12-28",
-    "fetched_at": "2027-01-01T07:54:21Z",
+    "fetched_at": "2027-01-02T07:32:32Z",
     "sources": [
       "hf_daily"
     ],
@@ -1922,38 +1745,39 @@
     },
     "metrics": {
       "hf_upvotes": 3,
-      "hot_score": 11.371
+      "hot_score": 10.722
     },
     "abstract": "Agents that learn in context, including AI scientists, are often evaluated offline, where each candidate reads a fixed history collected by someone else and is scored on its next decision. Once deployed, however, it must act in closed loop and read its own trajectories. We ask when such fixed-history evaluation still picks the best deployed agent, and show that it can fail even when its rankings look highly reliable. Offline tests measure how well an agent uses given evidence, not whether it collects informative evidence or reads its own noisy histories accurately. We formalize this closed-loop gap, split it into missing evidence and misread evidence, and bound it by how far the agent's own histories diverge from the logged ones. Across four settings, offline selection can fail under identifiable conditions. In one of three BoxingGym environments (peregrines), the LLM picked by our fixed-history variant (Qwen3 32B) incurs 1.7 times the error of the online pick (Phi-4) on 300 new tasks for this pair. In a constructed Dark Room task, an offline-picked Decision-Pretrained Transformer loses 0.51 more (0-1 scale) because it rarely explores the rare-goal region (7% of rare tasks). Fine-tuned LLMs on fault localization show a 0.24 gap across all six seeds, though below the corrected significance bar. By contrast, 15 off-the-shelf open LLMs and a bandit pool show no failure (gaps at most 0.03). Replaying an adaptive online check, successive halving at 10% of full online evaluation cost, avoids the fault-localization failure and picks a near-best agent."
   },
   {
-    "id": "2612.49042",
-    "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+    "id": "2612.51117",
+    "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
     "authors": [
-      "Zihan Chen",
-      "Di Zhu",
-      "Zixuan Li",
-      "Lei Nico Zheng"
+      "Zixiang Xu",
+      "Yuyang Peng",
+      "Chenxiao Yu",
+      "Jiate Li",
+      "Yue Zhao"
     ],
-    "published_date": "2026-12-30",
-    "fetched_at": "2027-01-01T07:54:11Z",
+    "published_date": "2026-12-31",
+    "fetched_at": "2027-01-02T07:32:44Z",
     "sources": [
-      "hf_daily"
+      "arxiv"
     ],
-    "arxiv_url": "https://arxiv.org/abs/2612.49042",
-    "hf_paper_url": "https://huggingface.co/papers/2612.49042",
+    "arxiv_url": "https://arxiv.org/abs/2612.51117",
+    "hf_paper_url": "https://huggingface.co/papers/2612.51117",
     "github": {
-      "url": "https://github.com/ZihanChen1995/asking-or-confirming",
-      "repo_full_name": "ZihanChen1995/asking-or-confirming",
+      "url": "https://github.com/xzx34/State-Tracking-MLLM",
+      "repo_full_name": "xzx34/State-Tracking-MLLM",
       "stars": 0,
       "forks": 0,
       "star_velocity_daily": 0.0,
       "license_spdx": "MIT",
       "has_inference_script": false,
-      "code_files_count": 8,
+      "code_files_count": 21,
       "verified": true,
       "placeholder": false,
-      "pushed_at": "2026-12-30T07:01:26Z"
+      "pushed_at": "2027-01-01T22:40:52Z"
     },
     "huggingface": {
       "models": [],
@@ -1970,17 +1794,18 @@
       "license_summary": "MIT（允许商用）"
     },
     "summary": {
-      "one_liner": "Asking or Confirming? How：已核验代码或权重可获取。",
-      "pain_point": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified",
+      "one_liner": "Understanding State：已核验代码或权重可获取。",
+      "pain_point": "State tracking asks a model to answer questions about the state that a sequence of updates produces",
       "core_method": [
-        "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified",
+        "State tracking asks a model to answer questions about the state that a sequence of updates produces",
         "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
       "inference_readiness": "code_only",
       "tags": [
-        "eval-benchmark",
-        "agent-framework"
+        "reasoning-alignment",
+        "long-context",
+        "llm-architecture"
       ],
       "score": 3,
       "score_reason": "已通过真开源校验"
@@ -1989,36 +1814,35 @@
       "hf_upvotes": 0,
       "hot_score": 10.345
     },
-    "abstract": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first option in 59% of the questions. They answer something else in 31% and leave 10% open. For general users, the three shares are 33%, 46% and 21%. We then give a sample of the same questions to LLM-based user simulators. People often leave the menu: they type their own answer or give none. Developers do so in 17% of the sampled questions and general users in 34%. Three Claude models acting as the user do so in at most 4%, even when told how often people do. This accounts for most of their surplus of first options. Once on the menu, Claude Opus 5.6 takes the first option about as often as people. The assistant bias of simulated users looks like siding with the agent, but it is mostly a user who never walks away. Asked for probabilities instead of an answer, Opus predicts which option a person will take better than fixed answer rates do. When an agent asks several questions at once, people mostly leave or keep the menu for all of them. A user simulator should therefore decide about the menu first, mostly once for all questions asked together, and only then choose options. The probabilities also rank an agent's interruptions by how likely a different answer is. Skipping the lowest-ranked quarter keeps 91% (developers) and 85% (general users) of those with a different answer. Evaluations with simulated users should report two baselines that need no model: the first-option rule and fixed answer rates."
+    "abstract": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the final state is reached, the answer distribution depends on that state alone. We also introduce a controlled test using matched histories that add the same two edges to a graph in opposite orders while keeping the final graph, question, candidate answers, and input modality fixed. We measure the correct-answer margin, the advantage in log-likelihood of the correct answer over the strongest other candidate answer. From its change when updates are reversed, we subtract that for a matched control, a question of the same type about a property the updates leave unchanged. When the update histories result in the complete graph on four nodes, all seven models we tested violate final-state sufficiency because their margins depend on the update order. For Qwen3-VL-8B and Gemma-4-12B, the two models analyzed in detail, accuracy is perfect under both orders in four of the eight combinations of model, question type, and input modality. In three of the four, the correct-answer margin still depends on the order. For Gemma-4-12B, this dependence extends to larger graphs across four non-complete graph families. In an interpretability analysis of both models, activation patching replaces the hidden state at the final prompt token with that from the other history. It transfers 80 to 96 percent of the order effect from one history to the other. Evaluations of state tracking should therefore compare the correct-answer margin across orders that reach the same state, even when accuracy is perfect."
   },
   {
-    "id": "2612.29415",
-    "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+    "id": "2612.51079",
+    "title": "When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas",
     "authors": [
-      "Jungwon Choi",
-      "Saehoon Kim",
-      "Byungseok Roh",
-      "Juho Lee"
+      "Y. Santhosh Ashish",
+      "Ireddi Rakshitha",
+      "Yashwanth Devavarapu"
     ],
-    "published_date": "2026-12-17",
-    "fetched_at": "2027-01-01T07:54:12Z",
+    "published_date": "2026-12-31",
+    "fetched_at": "2027-01-02T07:32:45Z",
     "sources": [
-      "hf_daily"
+      "arxiv"
     ],
-    "arxiv_url": "https://arxiv.org/abs/2612.29415",
-    "hf_paper_url": "https://huggingface.co/papers/2612.29415",
+    "arxiv_url": "https://arxiv.org/abs/2612.51079",
+    "hf_paper_url": "https://huggingface.co/papers/2612.51079",
     "github": {
-      "url": "https://github.com/jungwon-choi/DuplexKV",
-      "repo_full_name": "jungwon-choi/DuplexKV",
-      "stars": 8,
+      "url": "https://github.com/SanthoshAshish/delta-crdt-mobile-sync",
+      "repo_full_name": "SanthoshAshish/delta-crdt-mobile-sync",
+      "stars": 0,
       "forks": 0,
-      "star_velocity_daily": 0.571,
+      "star_velocity_daily": 0.0,
       "license_spdx": null,
-      "has_inference_script": true,
-      "code_files_count": 53,
+      "has_inference_script": false,
+      "code_files_count": 26,
       "verified": true,
       "placeholder": false,
-      "pushed_at": "2026-12-22T23:19:23Z"
+      "pushed_at": "2026-12-31T17:13:10Z"
     },
     "huggingface": {
       "models": [],
@@ -2035,27 +1859,91 @@
       "license_summary": "协议未明，商用前请核查"
     },
     "summary": {
-      "one_liner": "DuplexKV: Understanding and：已核验代码或权重可获取。",
-      "pain_point": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than o",
+      "one_liner": "When Does Scheduling Help?：已核验代码或权重可获取。",
+      "pain_point": "Phones and other battery-powered devices that share data without a dependable network must decide when to send as well as what",
       "core_method": [
-        "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, s",
+        "Phones and other battery-powered devices that share data without a dependable network must decide when to send as well as what",
         "代码或权重已通过可复现校验"
       ],
       "param_vram": "论文未明确提及",
-      "inference_readiness": "ready_script",
+      "inference_readiness": "code_only",
       "tags": [
-        "small-local-llm",
         "rag-memory",
-        "long-context"
+        "agent-framework"
       ],
       "score": 3,
       "score_reason": "已通过真开源校验"
     },
     "metrics": {
       "hf_upvotes": 0,
-      "hot_score": 9.919
+      "hot_score": 10.345
     },
-    "abstract": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency and accumulated attention but also on its content and on whether the token belongs to the user or to the agent. Eviction under a budget can also leave the model taking the turn while the reply loses its content, a failure that the next-token loss tracks poorly because the loss scores a given reply token by token rather than the reply that the model generates under eviction. We propose DuplexKV, a lightweight L_0-Gate trained jointly with the backbone under a fixed cache budget with an L_0-regularized objective and combined with attention and recency at inference, together with Judged Eviction Tuning (JET), which tunes the gate on an LLM judge's verdicts about the replies the model generates. On the user interruption task of Full-Duplex-Bench, DuplexKV with JET attains the highest judge score among prior eviction policies on both backbones even at small budgets, responding to almost every interruption, and its advantage grows as conversations become longer."
+    "abstract": "Phones and other battery-powered devices that share data without a dependable network must decide when to send as well as what. Delta-state CRDTs reduce what replicas exchange but leave the timing open. We compare four ways to choose it: immediate synchronization, a fixed period that counts contacts, a rule-based controller (BW-$δ$Sync) that reads bandwidth, connectivity, battery, pending size and urgency, and an agent on each device that learns its own period. A simulator models five replicas sharing a grow-only set in five synthetic scenarios with 200 seeds each; devices switch off at empty battery, and senders learn a receiver's state only from acknowledgements and received data. Under the same compression policy, the rules saved no bytes over immediate synchronization. In four scenarios they used 9-13% less modelled energy per delivered megabyte without compression and 15-23% less with it, but in every scenario some fixed period delivered as much within 30 ticks (to within two points) without the rules being measurably cheaper. Most of the saving came from starting fewer transmissions. In a follow-up experiment on new seeds, the learning agent, which replays its own log to find the period that would have worked best, improved on the rules in all five scenarios and on average stayed within two points of the best fixed period's delivery without knowing the scenario. A random choice of period did about as well where contacts were frequent; learning changed the outcome mainly where they were rare. Adaptivity should therefore be tested against simple and random baselines before it is credited. The findings are limited to this simulator, whose links never fail, and make no claim about deployed systems."
+  },
+  {
+    "id": "2612.41929",
+    "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+    "authors": [
+      "Xu Wang",
+      "Haojie Chen",
+      "Lingzhuo Liu",
+      "Qiudan Zhang",
+      "Yun Zhang"
+    ],
+    "published_date": "2026-12-25",
+    "fetched_at": "2027-01-02T07:32:16Z",
+    "sources": [
+      "hf_daily"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.41929",
+    "hf_paper_url": "https://huggingface.co/papers/2612.41929",
+    "github": {
+      "url": "https://github.com/CCSunrain/ACGaussian",
+      "repo_full_name": "CCSunrain/ACGaussian",
+      "stars": 2,
+      "forks": 0,
+      "star_velocity_daily": 0.25,
+      "license_spdx": "MIT",
+      "has_inference_script": false,
+      "code_files_count": 80,
+      "verified": true,
+      "placeholder": false,
+      "pushed_at": "2026-12-30T18:27:13Z"
+    },
+    "huggingface": {
+      "models": [],
+      "datasets": [],
+      "spaces": [],
+      "has_weights": false,
+      "has_demo": false,
+      "verified": false,
+      "license": null
+    },
+    "reproducibility": {
+      "status": "verified_code",
+      "commercial_use": "yes",
+      "license_summary": "MIT（允许商用）"
+    },
+    "summary": {
+      "one_liner": "ACGaussian:：已核验代码或权重可获取。",
+      "pain_point": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth",
+      "core_method": [
+        "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as ",
+        "代码或权重已通过可复现校验"
+      ],
+      "param_vram": "论文未明确提及",
+      "inference_readiness": "code_only",
+      "tags": [
+        "rag-memory"
+      ],
+      "score": 3,
+      "score_reason": "已通过真开源校验"
+    },
+    "metrics": {
+      "hf_upvotes": 0,
+      "hot_score": 10.306
+    },
+    "abstract": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, whereas generic vector codecs ignore the 3D structure shared by feature rows. In this paper, we develop ACGaussian, a post-hoc codec that reconstructs a semantic vector for every original Gaussian while leaving the geometry and downstream rendering interface unchanged. Concretely, we design a regional sharing strategy that exploits training-view mask proposals and alpha contributions to identify 3D shared regions. Concurrently, an independent pointwise autoencoder is employed to project source features into a low-dimensional latent space. Afterwards, we develop a semantic- and render-aware rate-distortion optimization to construct a structured dictionary comprising shared bases, assignment indices, and residual codewords for efficient compression. Unlike conventional generic vector codecs, our sharing strategy is constrained by both 3D adjacency and mask proposal support, thereby ensuring semantic consistency. Experiments on 3D-OVS show that our method reduces a lifted 3DGS carrier from 625.9 to 0.8 MB while retaining an mIoU of 86.2, compared with 86.7 for the source field."
   },
   {
     "id": "2612.44631",
@@ -2065,7 +1953,7 @@
       "Cédric Bonhomme"
     ],
     "published_date": "2026-12-28",
-    "fetched_at": "2027-01-01T07:54:13Z",
+    "fetched_at": "2027-01-02T07:32:27Z",
     "sources": [
       "hf_daily"
     ],
@@ -2075,7 +1963,7 @@
       "url": "https://github.com/adulau/fimi-misp-paper",
       "repo_full_name": "adulau/fimi-misp-paper",
       "stars": 0,
-      "forks": 1,
+      "forks": 0,
       "star_velocity_daily": 0.0,
       "license_spdx": "CC-BY-4.0",
       "has_inference_script": false,
@@ -2116,10 +2004,76 @@
       "score_reason": "已通过真开源校验"
     },
     "metrics": {
-      "hf_upvotes": 0,
-      "hot_score": 9.091
+      "hf_upvotes": 1,
+      "hot_score": 9.647
     },
     "abstract": "This paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign information manipulation and interference (FIMI) and disinformation. Evidence that a message circulated may tell us little about who coordinated its spread or what effect it had. The MISP standard lets analysts record these as separate questions and link each assessment to the evidence that supports or challenges it. Recent additions to MISP and its data libraries support this work from initial collection through review, correction and sharing with partners. We map guidance from the European External Action Service to MISP records and illustrate their use with examples from the Mueller report and VIGINUM's investigation of Rokh Solis. In a fictional case, we test whether a partner can trace a correction back to the original assessment and a reviewer's objection. In MISP 3.0.2, the Event JSON export preserved both source links and the link to the original assessment. The tested STIX 2.1 conversion lost all three. These results show why analysts need to check that recipients can reconstruct the reasoning behind a shared assessment."
+  },
+  {
+    "id": "2612.29415",
+    "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+    "authors": [
+      "Jungwon Choi",
+      "Saehoon Kim",
+      "Byungseok Roh",
+      "Juho Lee"
+    ],
+    "published_date": "2026-12-17",
+    "fetched_at": "2027-01-02T07:32:26Z",
+    "sources": [
+      "hf_daily"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.29415",
+    "hf_paper_url": "https://huggingface.co/papers/2612.29415",
+    "github": {
+      "url": "https://github.com/jungwon-choi/DuplexKV",
+      "repo_full_name": "jungwon-choi/DuplexKV",
+      "stars": 8,
+      "forks": 0,
+      "star_velocity_daily": 0.533,
+      "license_spdx": null,
+      "has_inference_script": true,
+      "code_files_count": 53,
+      "verified": true,
+      "placeholder": false,
+      "pushed_at": "2026-12-22T23:19:23Z"
+    },
+    "huggingface": {
+      "models": [],
+      "datasets": [],
+      "spaces": [],
+      "has_weights": false,
+      "has_demo": false,
+      "verified": false,
+      "license": null
+    },
+    "reproducibility": {
+      "status": "verified_code",
+      "commercial_use": "unknown",
+      "license_summary": "协议未明，商用前请核查"
+    },
+    "summary": {
+      "one_liner": "DuplexKV: Understanding and：已核验代码或权重可获取。",
+      "pain_point": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than o",
+      "core_method": [
+        "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, s",
+        "代码或权重已通过可复现校验"
+      ],
+      "param_vram": "论文未明确提及",
+      "inference_readiness": "ready_script",
+      "tags": [
+        "small-local-llm",
+        "rag-memory",
+        "long-context"
+      ],
+      "score": 3,
+      "score_reason": "已通过真开源校验"
+    },
+    "metrics": {
+      "hf_upvotes": 0,
+      "hot_score": 9.536
+    },
+    "abstract": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency and accumulated attention but also on its content and on whether the token belongs to the user or to the agent. Eviction under a budget can also leave the model taking the turn while the reply loses its content, a failure that the next-token loss tracks poorly because the loss scores a given reply token by token rather than the reply that the model generates under eviction. We propose DuplexKV, a lightweight L_0-Gate trained jointly with the backbone under a fixed cache budget with an L_0-regularized objective and combined with attention and recency at inference, together with Judged Eviction Tuning (JET), which tunes the gate on an LLM judge's verdicts about the replies the model generates. On the user interruption task of Full-Duplex-Bench, DuplexKV with JET attains the highest judge score among prior eviction policies on both backbones even at small budgets, responding to almost every interruption, and its advantage grows as conversations become longer."
   },
   {
     "id": "2612.36549",
@@ -2130,7 +2084,7 @@
       "Martin J. Menten"
     ],
     "published_date": "2026-12-22",
-    "fetched_at": "2027-01-01T07:54:23Z",
+    "fetched_at": "2027-01-02T07:32:34Z",
     "sources": [
       "hf_daily"
     ],
@@ -2139,15 +2093,15 @@
     "github": {
       "url": "https://github.com/aweers/cips",
       "repo_full_name": "aweers/cips",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
-      "star_velocity_daily": 0.0,
+      "star_velocity_daily": 0.01,
       "license_spdx": "Apache-2.0",
       "has_inference_script": true,
       "code_files_count": 1264,
       "verified": true,
       "placeholder": false,
-      "pushed_at": "2026-09-25T23:35:23Z"
+      "pushed_at": "2027-01-02T06:41:34Z"
     },
     "huggingface": {
       "models": [],
@@ -2181,7 +2135,7 @@
     },
     "metrics": {
       "hf_upvotes": 3,
-      "hot_score": 8.339
+      "hot_score": 9.403
     },
     "abstract": "Reinforcement learning with verifiable rewards (RLVR) is a simple and effective recipe for improving the reasoning capabilities of large language models, but its sequence-level rewards provide only a coarse signal for credit assignment. Cheaper alternatives to process reward models and Monte Carlo sampling use the likelihood of the correct answer as a prefix-level signal, but this likelihood also reflects spurious context and answer syntax rather than reasoning progress alone. We introduce the correct-incorrect prefix score (CIPS), which uses the likelihood of plausible incorrect answers from the same rollout group as a control for these effects. A prefix counts as progress only if it raises the likelihood of correct answers relative to incorrect ones. We show that CIPS is robust to spurious prefix content, retains the prompt-difficulty information of the group-mean baseline, and additionally distinguishes rollouts within a group and along the reasoning trace. Used as a prefix-dependent baseline in place of the group mean, CIPS requires neither a learned reward model nor additional rollouts. For many model scales, two model families, and multiple reasoning tasks, CIPS consistently outperforms outcome-only training and prior dense-credit methods. Additionally, with essentially unchanged step time, it reaches the final performance of Dr. GRPO with about 25% shorter training time. The code is available at https://github.com/aweers/cips."
   }
